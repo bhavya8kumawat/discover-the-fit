@@ -43,7 +43,7 @@ flowchart LR
 ## Features
 
 **Website (`web/`)**
-- Interactive home screen: a swipeable style deck that tilts with the cursor and fans out on hover, a rotating headline word, one-click style searches, live counts of looks and headlines, and a scrolling strip of images from the review pipeline
+- Interactive home screen: a floating Pinterest-style collage of outfit photos that drifts with the cursor (parallax) and lifts on hover to show each look's aesthetic, a rotating headline word, one-click style searches and live counts of looks and headlines
 - Masonry inspiration feed with search and filters by category (including Indian ethnic, saree, lehenga and Indo-Western), aesthetic, season and occasion
 - Trending aesthetics and style stories that filter the feed
 - Save looks and organise them into moodboards (stored in the browser with `localStorage`)

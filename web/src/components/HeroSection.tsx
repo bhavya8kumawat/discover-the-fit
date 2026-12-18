@@ -1,42 +1,48 @@
-import { lazy, Suspense, useCallback, useEffect, useRef, useState } from 'react';
-import type { PointerEvent as ReactPointerEvent } from 'react';
-import { ArrowRight, ChevronLeft, ChevronRight, LoaderCircle, Search, Sparkles } from 'lucide-react';
+import { lazy, Suspense, useEffect, useState } from 'react';
+import { ArrowRight, LoaderCircle, Search, Sparkles } from 'lucide-react';
 import {
   CATEGORIES,
-  HERO_COLLAGE_IMAGES,
   INSPIRATIONS,
   NEWS,
   PIPELINE_INSPIRATIONS,
 } from '@/data/content';
 import BaddieStories from './BaddieStories';
 import type { BaddieStory } from '@/data/content';
+import type { Inspiration } from '@/types';
 
 const ThreeDHero = lazy(() => import('./ThreeDHero'));
 
 // Words that rotate in the headline: "Your style. Your ___."
-const ROTATING_WORDS = ['discovery.', 'saree.', 'streetwear.', 'moodboard.', 'vintage.', 'Y2K.'];
+const ROTATING_WORDS = ['discovery.', 'streetwear.', 'moodboard.', 'vintage.', 'aesthetic.', 'Y2K.'];
 
 // Quick searches under the search bar. Clicking one filters the feed.
-const QUICK_SEARCHES = ['Saree', 'Streetwear', 'Minimal', 'Vintage', 'Y2K', 'Summer'];
+const QUICK_SEARCHES = ['Streetwear', 'Old Money', 'Y2K', 'Minimal', 'Coquette', 'Vintage', 'Saree'];
 
-// The style deck uses the hand-picked Pexels photos; each card gets a short label.
-const DECK_LABELS = [
-  'Heritage glow',
-  'Bridal lehenga',
-  'City-light saree',
-  'Street saree',
-  'Easy kurti',
-  'Wedding pink',
-  'Indo-western',
-  'Noir drape',
+// Western outfit pins for the floating Pinterest-style collage (hand-picked Pexels photos).
+const PIN_IDS = [
+  'pink-baddie-1', 'i1', 'i8', 'i33', 'i22', 'i30',
+  'cute-coquette-1', 'i9', 'i35', 'i21', 'i12', 'i39',
 ];
-const DECK = HERO_COLLAGE_IMAGES.slice(0, DECK_LABELS.length).map((photo, i) => ({
-  ...photo,
-  label: DECK_LABELS[i],
-}));
+const PINS = PIN_IDS.map((id) => INSPIRATIONS.find((item) => item.id === id)).filter(
+  (item): item is Inspiration => Boolean(item),
+);
 
-// A strip of images from the Python review pipeline scrolls along the bottom.
-const STRIP = PIPELINE_INSPIRATIONS.slice(0, 16);
+// Position, size, tilt and parallax depth of each pin. The first six sit on the
+// right and are fully interactive; the rest float softly behind the text.
+const PIN_LAYOUT = [
+  { pos: 'left-[50%] top-[15%] h-[30%] w-[14.5%]', rotate: -5, depth: 26 },
+  { pos: 'left-[65.5%] top-[11%] h-[32%] w-[15%]', rotate: 3, depth: 40 },
+  { pos: 'left-[82%] top-[16%] h-[30%] w-[15%]', rotate: -3, depth: 22 },
+  { pos: 'left-[52%] top-[49%] h-[33%] w-[14%]', rotate: 4, depth: 34 },
+  { pos: 'left-[67%] top-[47%] h-[36%] w-[15.5%]', rotate: -2, depth: 46 },
+  { pos: 'left-[84%] top-[50%] h-[31%] w-[14%]', rotate: 5, depth: 28 },
+  { pos: 'left-[-3%] top-[10%] h-[34%] w-[16%]', rotate: -6, depth: 12 },
+  { pos: 'left-[16%] top-[-6%] h-[30%] w-[15%]', rotate: 4, depth: 10 },
+  { pos: 'left-[33%] top-[2%] h-[28%] w-[14%]', rotate: -3, depth: 14 },
+  { pos: 'left-[-4%] bottom-[4%] h-[36%] w-[16%]', rotate: 5, depth: 10 },
+  { pos: 'left-[17%] bottom-[-8%] h-[34%] w-[15%]', rotate: -4, depth: 16 },
+  { pos: 'left-[35%] bottom-[2%] h-[30%] w-[13%]', rotate: 6, depth: 12 },
+];
 
 const STATS = [
   { value: INSPIRATIONS.length + PIPELINE_INSPIRATIONS.length, label: 'looks to explore' },
@@ -104,119 +110,67 @@ function RotatingWord({ paused }: { paused: boolean }) {
   );
 }
 
-// A fanned stack of photo cards. It auto-advances, tilts towards the pointer,
-// and can be controlled with the arrows, the dots, a click on the front card or the keyboard.
-function StyleDeck({ reducedMotion }: { reducedMotion: boolean }) {
-  const [active, setActive] = useState(0);
-  const [hovered, setHovered] = useState(false);
-  const [tilt, setTilt] = useState({ x: 0, y: 0 });
-  const ref = useRef<HTMLDivElement>(null);
-
-  const go = useCallback((step: number) => {
-    setActive((i) => (i + step + DECK.length) % DECK.length);
-  }, []);
-
-  useEffect(() => {
-    if (hovered || reducedMotion) return;
-    const timer = setInterval(() => go(1), 3200);
-    return () => clearInterval(timer);
-  }, [hovered, reducedMotion, go]);
-
-  const onPointerMove = (event: ReactPointerEvent<HTMLDivElement>) => {
-    if (reducedMotion || !ref.current) return;
-    const box = ref.current.getBoundingClientRect();
-    const x = (event.clientX - box.left) / box.width - 0.5;
-    const y = (event.clientY - box.top) / box.height - 0.5;
-    setTilt({ x: y * -10, y: x * 12 });
-  };
-
-  const current = DECK[active];
+// One floating photo pin. It bobs gently, drifts with the pointer (parallax)
+// and on hover straightens, lifts forward and shows its title and aesthetic.
+function Pin({
+  item,
+  layout,
+  index,
+  pointer,
+  interactive,
+  reducedMotion,
+  onPick,
+}: {
+  item: Inspiration;
+  layout: (typeof PIN_LAYOUT)[number];
+  index: number;
+  pointer: { x: number; y: number };
+  interactive: boolean;
+  reducedMotion: boolean;
+  onPick: (item: Inspiration) => void;
+}) {
+  const dx = reducedMotion ? 0 : pointer.x * layout.depth;
+  const dy = reducedMotion ? 0 : pointer.y * layout.depth;
 
   return (
     <div
-      ref={ref}
-      className="relative mx-auto w-full max-w-[420px] select-none"
-      onPointerEnter={() => setHovered(true)}
-      onPointerLeave={() => {
-        setHovered(false);
-        setTilt({ x: 0, y: 0 });
-      }}
-      onPointerMove={onPointerMove}
-      onKeyDown={(e) => {
-        if (e.key === 'ArrowRight') go(1);
-        if (e.key === 'ArrowLeft') go(-1);
-      }}
-      tabIndex={0}
-      role="region"
-      aria-roledescription="carousel"
-      aria-label="Style deck"
+      className={`absolute ${layout.pos} hidden lg:block ${interactive ? 'z-20 hover:z-[35]' : 'z-0'}`}
+      style={{ transform: `translate3d(${dx}px, ${dy}px, 0)`, transition: 'transform 0.6s cubic-bezier(.2,.8,.2,1)' }}
     >
       <div
-        className="relative aspect-[4/5] w-full transition-transform duration-300 ease-out [perspective:1200px]"
-        style={{ transform: `rotateX(${tilt.x}deg) rotateY(${tilt.y}deg)` }}
+        className="h-full w-full animate-float"
+        style={{ animationDelay: `${-index * 1.3}s`, animationDuration: `${7 + (index % 4)}s` }}
       >
-        {DECK.map((photo, i) => {
-          // Position relative to the active card: 0 = front, 1 = behind it, etc.
-          const offset = (i - active + DECK.length) % DECK.length;
-          const visible = offset < 4;
-          const fanned = hovered && !reducedMotion;
-          const rotate = offset === 0 ? 0 : (offset % 2 ? 1 : -1) * (fanned ? 7 + offset * 3 : 3 + offset * 2);
-          const shift = fanned ? offset * 34 : offset * 12;
-          return (
-            <button
-              key={photo.url + i}
-              type="button"
-              tabIndex={offset === 0 ? 0 : -1}
-              aria-hidden={offset !== 0}
-              onClick={() => go(1)}
-              className="absolute inset-0 overflow-hidden rounded-[2rem] border-[6px] border-white bg-blush shadow-[0_30px_80px_rgba(73,55,47,0.22)] transition-all duration-700 ease-[cubic-bezier(.2,.8,.2,1)]"
-              style={{
-                zIndex: DECK.length - offset,
-                opacity: visible ? 1 - offset * 0.12 : 0,
-                transform: `translateX(${shift}px) translateY(${offset * 6}px) rotate(${rotate}deg) scale(${1 - offset * 0.05})`,
-                pointerEvents: offset === 0 ? 'auto' : 'none',
-              }}
-            >
-              <img src={photo.url} alt={offset === 0 ? photo.alt : ''} className="h-full w-full object-cover" />
-              <span className="absolute inset-x-0 bottom-0 h-1/3 bg-gradient-to-t from-cocoa-ink/70 to-transparent" />
-            </button>
-          );
-        })}
-
-        <div className="pointer-events-none absolute inset-x-6 bottom-6 z-[60] flex items-end justify-between gap-3 text-left text-white">
-          <div key={current.url} className="animate-fadeUp">
-            <p className="text-[10px] uppercase tracking-widest2 text-white/75">Style deck · {active + 1}/{DECK.length}</p>
-            <p className="font-serif text-2xl italic">{current.label}</p>
-            <p className="text-[11px] text-white/70">Photo by {current.creator} · Pexels</p>
-          </div>
-        </div>
-      </div>
-
-      <div className="mt-6 flex items-center justify-center gap-4">
         <button
-          onClick={() => go(-1)}
-          aria-label="Previous look"
-          className="flex h-10 w-10 items-center justify-center rounded-full border border-cocoa/15 bg-white/80 text-cocoa backdrop-blur transition hover:-translate-x-0.5 hover:border-rose-deep hover:text-rose-deep"
+          type="button"
+          tabIndex={interactive ? 0 : -1}
+          aria-hidden={!interactive}
+          onClick={() => interactive && onPick(item)}
+          aria-label={interactive ? `Explore ${item.aesthetic} looks: ${item.title}` : undefined}
+          className={`group relative block h-full w-full overflow-hidden rounded-[1.4rem] border-[5px] border-white/85 bg-blush shadow-[0_22px_60px_rgba(73,55,47,0.18)] transition-all duration-500 ease-[cubic-bezier(.2,.8,.2,1)] ${
+            interactive
+              ? 'cursor-pointer hover:!rotate-0 hover:scale-[1.08] hover:shadow-[0_35px_90px_rgba(73,55,47,0.35)] focus-visible:!rotate-0 focus-visible:scale-[1.08] focus-visible:outline-none'
+              : 'pointer-events-none'
+          }`}
+          style={{ transform: `rotate(${layout.rotate}deg)` }}
         >
-          <ChevronLeft size={18} aria-hidden />
-        </button>
-        <div className="flex items-center gap-1.5">
-          {DECK.map((photo, i) => (
-            <button
-              key={photo.url + 'dot' + i}
-              onClick={() => setActive(i)}
-              aria-label={`Show look ${i + 1}: ${photo.label}`}
-              aria-current={i === active}
-              className={`h-1.5 rounded-full transition-all duration-500 ${i === active ? 'w-6 bg-rose-deep' : 'w-1.5 bg-cocoa/20 hover:bg-cocoa/40'}`}
-            />
-          ))}
-        </div>
-        <button
-          onClick={() => go(1)}
-          aria-label="Next look"
-          className="flex h-10 w-10 items-center justify-center rounded-full border border-cocoa/15 bg-white/80 text-cocoa backdrop-blur transition hover:translate-x-0.5 hover:border-rose-deep hover:text-rose-deep"
-        >
-          <ChevronRight size={18} aria-hidden />
+          <img
+            src={item.image}
+            alt={interactive ? item.alt : ''}
+            className={`h-full w-full object-cover transition-transform duration-700 group-hover:scale-110 ${interactive ? '' : 'opacity-80 saturate-[0.75]'}`}
+          />
+          {interactive && (
+            <>
+              <span className="absolute inset-0 bg-gradient-to-t from-cocoa-ink/75 via-cocoa-ink/10 to-transparent opacity-0 transition-opacity duration-300 group-hover:opacity-100 group-focus-visible:opacity-100" />
+              <span className="absolute right-2.5 top-2.5 translate-y-[-6px] rounded-full bg-rose-deep px-3 py-1.5 text-[11px] font-semibold text-white opacity-0 shadow-md transition-all duration-300 group-hover:translate-y-0 group-hover:opacity-100 group-focus-visible:translate-y-0 group-focus-visible:opacity-100">
+                Explore
+              </span>
+              <span className="absolute inset-x-3 bottom-3 translate-y-2 text-left text-white opacity-0 transition-all duration-300 group-hover:translate-y-0 group-hover:opacity-100 group-focus-visible:translate-y-0 group-focus-visible:opacity-100">
+                <span className="block text-[9px] uppercase tracking-widest2 text-white/75">{item.aesthetic}</span>
+                <span className="block font-serif text-[15px] leading-tight">{item.title}</span>
+              </span>
+            </>
+          )}
         </button>
       </div>
     </div>
@@ -244,31 +198,63 @@ export default function HeroSection({
 }) {
   const reducedMotion = usePrefersReducedMotion();
   const [spot, setSpot] = useState({ x: 70, y: 40 });
+  const [pointer, setPointer] = useState({ x: 0, y: 0 });
+
+  const pickPin = (item: Inspiration) => {
+    onQueryChange(item.aesthetic);
+    onExplore();
+  };
 
   return (
     <section
       id="top"
-      className="relative min-h-screen overflow-hidden bg-ivory"
+      className="relative min-h-screen overflow-hidden bg-[#f6e9ea]"
       onPointerMove={(e) => {
         if (reducedMotion) return;
         const box = e.currentTarget.getBoundingClientRect();
-        setSpot({ x: ((e.clientX - box.left) / box.width) * 100, y: ((e.clientY - box.top) / box.height) * 100 });
+        const x = (e.clientX - box.left) / box.width;
+        const y = (e.clientY - box.top) / box.height;
+        setSpot({ x: x * 100, y: y * 100 });
+        setPointer({ x: x - 0.5, y: y - 0.5 });
       }}
+      onPointerLeave={() => setPointer({ x: 0, y: 0 })}
     >
       {/* Soft moving colour blobs + a spotlight that follows the pointer */}
       <div className="pointer-events-none absolute inset-0" aria-hidden>
         <div className="absolute -left-32 -top-32 h-[34rem] w-[34rem] animate-blob rounded-full bg-blush-deep/60 blur-3xl" />
         <div className="absolute right-[-10rem] top-[10%] h-[30rem] w-[30rem] animate-blob rounded-full bg-champagne-light/80 blur-3xl [animation-delay:-6s]" />
         <div className="absolute bottom-[-12rem] left-[30%] h-[32rem] w-[32rem] animate-blob rounded-full bg-rose-light/60 blur-3xl [animation-delay:-12s]" />
-        <div
-          className="absolute inset-0 transition-[background] duration-300"
-          style={{ background: `radial-gradient(600px circle at ${spot.x}% ${spot.y}%, rgba(255,255,255,0.55), transparent 60%)` }}
-        />
       </div>
       <HeroScene />
 
-      <div className="relative z-10 mx-auto grid min-h-screen max-w-7xl grid-cols-1 items-center gap-12 px-5 pb-40 pt-28 sm:px-8 lg:grid-cols-[1.1fr_0.9fr] lg:gap-8">
-        <div className="w-full min-w-0 max-w-2xl animate-fadeUp">
+      {/* Floating Pinterest-style collage of Western outfits */}
+      {PINS.map((item, i) => (
+        <Pin
+          key={item.id}
+          item={item}
+          layout={PIN_LAYOUT[i]}
+          index={i}
+          pointer={pointer}
+          interactive={i < 6}
+          reducedMotion={reducedMotion}
+          onPick={pickPin}
+        />
+      ))}
+
+      {/* Wash that keeps the text readable: covers the left on desktop, everything on phones */}
+      <div
+        className="pointer-events-none absolute inset-0 z-[25] bg-[#fbf3f1]/85 lg:z-[15] lg:bg-transparent lg:bg-[linear-gradient(90deg,rgba(251,243,241,0.97)_0%,rgba(251,243,241,0.9)_34%,rgba(251,243,241,0.35)_47%,rgba(251,243,241,0)_56%)]"
+        aria-hidden
+      />
+      <div
+        className="pointer-events-none absolute inset-0 z-[26] transition-[background] duration-300"
+        style={{ background: `radial-gradient(600px circle at ${spot.x}% ${spot.y}%, rgba(255,255,255,0.35), transparent 60%)` }}
+        aria-hidden
+      />
+      <div className="pointer-events-none absolute inset-x-0 bottom-0 z-[26] h-28 bg-gradient-to-t from-ivory to-transparent" aria-hidden />
+
+      <div className="pointer-events-none relative z-30 mx-auto flex min-h-screen max-w-7xl items-center px-5 pb-20 pt-28 sm:px-8">
+        <div className="pointer-events-auto w-full min-w-0 max-w-2xl animate-fadeUp lg:max-w-[46%]">
           <p className="mb-6 inline-flex items-center gap-2 rounded-full border border-cocoa/15 bg-white/70 px-4 py-1.5 text-[10px] font-medium uppercase tracking-widest2 text-cocoa/70 shadow-sm backdrop-blur-md sm:text-[11px]">
             <Sparkles size={12} className="animate-pulse text-rose-deep" aria-hidden />
             DISCOVER THE FIT · fashion discovery
@@ -348,32 +334,35 @@ export default function HeroSection({
             ))}
           </dl>
 
+          {/* On phones the floating collage becomes a small Pinterest-style grid */}
+          <div className="mt-8 columns-3 gap-2 lg:hidden">
+            {PINS.slice(0, 6).map((item, i) => (
+              <button
+                key={item.id}
+                type="button"
+                onClick={() => pickPin(item)}
+                aria-label={`Explore ${item.aesthetic} looks: ${item.title}`}
+                className="group relative mb-2 block w-full overflow-hidden rounded-2xl border-[3px] border-white shadow-md"
+              >
+                <img
+                  src={item.image}
+                  alt={item.alt}
+                  loading="lazy"
+                  className={`w-full object-cover transition-transform duration-500 group-active:scale-105 ${i % 3 === 1 ? 'aspect-[3/5]' : 'aspect-[3/4]'}`}
+                />
+                <span className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-cocoa-ink/70 to-transparent px-2 pb-1.5 pt-6 text-left text-[9px] uppercase tracking-wider text-white">
+                  {item.aesthetic}
+                </span>
+              </button>
+            ))}
+          </div>
+
           <div className="mt-8 max-w-xl rounded-3xl border border-white/70 bg-white/60 p-4 shadow-[0_18px_60px_rgba(73,55,47,0.10)] backdrop-blur-xl">
             <BaddieStories stories={stories} onSelect={onOpenStory} />
           </div>
         </div>
 
-        <div className="min-w-0 px-4 animate-fadeUp [animation-delay:150ms] sm:px-0">
-          <StyleDeck reducedMotion={reducedMotion} />
-        </div>
       </div>
-
-      {/* Images from the Python review pipeline scroll past; hover to pause */}
-      {STRIP.length > 0 && (
-        <div className="group/strip absolute inset-x-0 bottom-0 z-10 overflow-hidden border-t border-white/70 bg-white/40 py-3 backdrop-blur-md" aria-hidden>
-          <div className="flex w-max animate-marquee gap-3 group-hover/strip:[animation-play-state:paused]">
-            {[...STRIP, ...STRIP].map((item, i) => (
-              <img
-                key={`${item.id}-${i}`}
-                src={item.image}
-                alt=""
-                loading="lazy"
-                className="h-16 w-16 rounded-xl object-cover shadow-sm transition-transform duration-300 hover:scale-110 sm:h-20 sm:w-20"
-              />
-            ))}
-          </div>
-        </div>
-      )}
     </section>
   );
 }

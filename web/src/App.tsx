@@ -24,8 +24,13 @@ import { searchPexels } from '@/services/pexelsApi';
 import { useSaved } from '@/hooks/useSaved';
 import type { Category, Collection, Inspiration } from '@/types';
 
-// Hand-picked Pexels cards first, then the images reviewed in the Python pipeline.
-const ALL_INSPIRATIONS = [...INSPIRATIONS, ...PIPELINE_INSPIRATIONS];
+// Western looks first, then Indian and fusion looks, then the images reviewed in the Python pipeline.
+const INDIAN_CATEGORY_SET = new Set<string>(INDIAN_CATEGORIES);
+const ALL_INSPIRATIONS = [
+  ...INSPIRATIONS.filter((item) => !INDIAN_CATEGORY_SET.has(item.category)),
+  ...PIPELINE_INSPIRATIONS,
+  ...INSPIRATIONS.filter((item) => INDIAN_CATEGORY_SET.has(item.category)),
+];
 
 export default function App() {
   const savedApi = useSaved();

@@ -52,6 +52,10 @@ export default {
           '33%': { transform: 'translate(40px, -30px) scale(1.08)' },
           '66%': { transform: 'translate(-30px, 20px) scale(0.95)' },
         },
+        float: {
+          '0%, 100%': { transform: 'translateY(0)' },
+          '50%': { transform: 'translateY(-14px)' },
+        },
         wordIn: {
           '0%': { opacity: '0', transform: 'translateY(0.35em) rotateX(-50deg)', filter: 'blur(6px)' },
           '100%': { opacity: '1', transform: 'translateY(0) rotateX(0)', filter: 'blur(0)' },
@@ -61,6 +65,7 @@ export default {
         marquee: 'marquee 40s linear infinite',
         fadeUp: 'fadeUp 0.7s ease-out both',
         blob: 'blob 18s ease-in-out infinite',
+        float: 'float 8s ease-in-out infinite',
         wordIn: 'wordIn 0.6s cubic-bezier(.2,.8,.2,1) both',
       },
     },
