@@ -38,11 +38,12 @@ flowchart LR
 2. **Review.** `universal_review.py` is a Streamlit app that shows one image at a time with its creator, tags and licence. I approve or reject each image. Current data: **201 approved** and **600 rejected** images.
 3. **News.** `daily_discovery.py` reads the RSS feeds of Vogue, Fashionista and The Business of Fashion and sorts each headline into a topic (designers and brands, fashion business, trends, runway, accessories) using keyword matching. Current data: **179 headlines**.
 4. **Export.** `export_to_web.py` converts the approved images and the latest 60 headlines into `web/src/data/discoveries.json`, mapping each image to a website category from its search query and tags.
-5. **Browse.** The React website shows the approved images together with 26 hand-picked Pexels photos, plus a Fashion news section.
+5. **Browse.** The React website shows the approved images together with 60 hand-picked Pexels photos, plus a Fashion news section.
 
 ## Features
 
 **Website (`web/`)**
+- Interactive home screen: a swipeable style deck that tilts with the cursor and fans out on hover, a rotating headline word, one-click style searches, live counts of looks and headlines, and a scrolling strip of images from the review pipeline
 - Masonry inspiration feed with search and filters by category (including Indian ethnic, saree, lehenga and Indo-Western), aesthetic, season and occasion
 - Trending aesthetics and style stories that filter the feed
 - Save looks and organise them into moodboards (stored in the browser with `localStorage`)

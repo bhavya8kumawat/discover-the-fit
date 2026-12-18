@@ -47,10 +47,21 @@ export default {
           '0%': { opacity: '0', transform: 'translateY(16px)' },
           '100%': { opacity: '1', transform: 'translateY(0)' },
         },
+        blob: {
+          '0%, 100%': { transform: 'translate(0, 0) scale(1)' },
+          '33%': { transform: 'translate(40px, -30px) scale(1.08)' },
+          '66%': { transform: 'translate(-30px, 20px) scale(0.95)' },
+        },
+        wordIn: {
+          '0%': { opacity: '0', transform: 'translateY(0.35em) rotateX(-50deg)', filter: 'blur(6px)' },
+          '100%': { opacity: '1', transform: 'translateY(0) rotateX(0)', filter: 'blur(0)' },
+        },
       },
       animation: {
         marquee: 'marquee 40s linear infinite',
         fadeUp: 'fadeUp 0.7s ease-out both',
+        blob: 'blob 18s ease-in-out infinite',
+        wordIn: 'wordIn 0.6s cubic-bezier(.2,.8,.2,1) both',
       },
     },
   },
