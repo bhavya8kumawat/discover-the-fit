@@ -1,0 +1,3 @@
+[functions.pexels-search]
+verify_jwt = false
+entrypoint = "./functions/pexels-search/index.ts"

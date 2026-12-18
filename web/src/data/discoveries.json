@@ -1,0 +1,4593 @@
+{
+  "generatedAt": "2026-12-18T08:59:28+00:00",
+  "newsCollectedAt": "2026-12-11T10:37:48.529455+00:00",
+  "inspirations": [
+    {
+      "id": "pixabay_7514783",
+      "title": "Woman, fashion, skirt",
+      "category": "Minimal",
+      "aesthetic": "Minimalist",
+      "tags": [
+        "woman",
+        "fashion",
+        "skirt",
+        "boots",
+        "posed",
+        "the street"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2022/10/11/17/12/woman-7514783_640.jpg",
+      "alt": "Woman, fashion, skirt (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/woman-fashion-skirt-boots-posed-7514783/",
+      "creator": "Surprising_Media",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_4860345",
+      "title": "Fashion, skirt, portrait",
+      "category": "Outfits",
+      "aesthetic": "Outfits",
+      "tags": [
+        "fashion",
+        "skirt",
+        "portrait",
+        "belt",
+        "headdress",
+        "women's fashion"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2020/02/18/18/08/fashion-4860345_640.jpg",
+      "alt": "Fashion, skirt, portrait (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/fashion-skirt-portrait-belt-4860345/",
+      "creator": "Sunriseforever",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_8444838",
+      "title": "Woman, casual, fashion",
+      "category": "Streetwear",
+      "aesthetic": "Streetwear",
+      "tags": [
+        "woman",
+        "casual",
+        "fashion",
+        "happy",
+        "outdoors",
+        "street"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2023/12/12/08/50/woman-8444838_640.jpg",
+      "alt": "Woman, casual, fashion (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/woman-casual-fashion-happy-8444838/",
+      "creator": "Surprising_Media",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_8243689",
+      "title": "Woman, innocent, sidewalk",
+      "category": "Streetwear",
+      "aesthetic": "Streetwear",
+      "tags": [
+        "woman",
+        "innocent",
+        "sidewalk",
+        "the street",
+        "smartphone",
+        "clothing"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2023/09/09/19/22/woman-8243689_640.jpg",
+      "alt": "Woman, innocent, sidewalk (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/woman-innocent-sidewalk-the-street-8243689/",
+      "creator": "Surprising_Media",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_2591863",
+      "title": "People, woman, fashion",
+      "category": "Casual Chic",
+      "aesthetic": "Casual College",
+      "tags": [
+        "people",
+        "woman",
+        "fashion",
+        "formal",
+        "accessory",
+        "model"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2017/08/06/12/04/people-2591863_640.jpg",
+      "alt": "People, woman, fashion (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/people-woman-fashion-formal-2591863/",
+      "creator": "StockSnap",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_7873321",
+      "title": "Girlie, fashion, white",
+      "category": "Outfits",
+      "aesthetic": "Outfits",
+      "tags": [
+        "girlie",
+        "fashion",
+        "white",
+        "purse",
+        "posing",
+        "smiling"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2023/03/24/04/48/girlie-7873321_640.jpg",
+      "alt": "Girlie, fashion, white (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/girlie-fashion-white-purse-posing-7873321/",
+      "creator": "Surprising_Media",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_9464637",
+      "title": "Fashion, street style, editorial model",
+      "category": "Streetwear",
+      "aesthetic": "Streetwear",
+      "tags": [
+        "fashion",
+        "street style",
+        "editorial model",
+        "urban aesthetics",
+        "contemporary portrait",
+        "high fashion"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2025/03/12/09/52/fashion-9464637_640.jpg",
+      "alt": "Fashion, street style, editorial model (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/fashion-street-style-editorial-model-9464637/",
+      "creator": "49251048",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_7523714",
+      "title": "Woman, fashion, outdoors",
+      "category": "Streetwear",
+      "aesthetic": "Streetwear",
+      "tags": [
+        "woman",
+        "fashion",
+        "outdoors",
+        "street",
+        "urban",
+        "city"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2022/10/15/19/07/woman-7523714_640.jpg",
+      "alt": "Woman, fashion, outdoors (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/woman-fashion-outdoors-street-7523714/",
+      "creator": "Icsilviu",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_7385134",
+      "title": "Woman, fashion, style",
+      "category": "Summer Outfits",
+      "aesthetic": "Summer",
+      "tags": [
+        "woman",
+        "fashion",
+        "style",
+        "long skirt",
+        "sea style",
+        "sailor suit"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2022/08/14/07/55/woman-7385134_640.jpg",
+      "alt": "Woman, fashion, style (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/woman-fashion-style-long-skirt-7385134/",
+      "creator": "Sunriseforever",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_4865281",
+      "title": "Fashion, young woman, style",
+      "category": "Winter Styling",
+      "aesthetic": "Winter Styling",
+      "tags": [
+        "fashion",
+        "young woman",
+        "style",
+        "fur coat",
+        "boots",
+        "skirt"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2020/02/20/17/09/fashion-4865281_640.jpg",
+      "alt": "Fashion, young woman, style (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/fashion-young-woman-style-fur-coat-4865281/",
+      "creator": "Sunriseforever",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_8519479",
+      "title": "Man, glasses, fashion",
+      "category": "Minimal",
+      "aesthetic": "Minimalist",
+      "tags": [
+        "man",
+        "glasses",
+        "fashion",
+        "fur",
+        "style",
+        "walking"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2024/01/19/17/37/man-8519479_640.jpg",
+      "alt": "Man, glasses, fashion (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/man-glasses-fashion-fur-style-8519479/",
+      "creator": "Surprising_Media",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_8453932",
+      "title": "Woman, pretty, fashion",
+      "category": "Vintage",
+      "aesthetic": "Vintage",
+      "tags": [
+        "woman",
+        "pretty",
+        "fashion",
+        "happy",
+        "smiling",
+        "posing"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2023/12/17/10/12/woman-8453932_640.jpg",
+      "alt": "Woman, pretty, fashion (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/woman-pretty-fashion-happy-smiling-8453932/",
+      "creator": "Surprising_Media",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_7445355",
+      "title": "People, women, happy",
+      "category": "Summer Outfits",
+      "aesthetic": "Summer",
+      "tags": [
+        "people",
+        "women",
+        "happy",
+        "fashion",
+        "walking",
+        "together"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2022/09/10/16/38/people-7445355_640.jpg",
+      "alt": "People, women, happy (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/people-women-happy-fashion-walking-7445355/",
+      "creator": "Surprising_Media",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_7278337",
+      "title": "Woman, young, fashion",
+      "category": "Streetwear",
+      "aesthetic": "Streetwear",
+      "tags": [
+        "woman",
+        "young",
+        "fashion",
+        "walking",
+        "street",
+        "building"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2022/06/22/17/14/woman-7278337_640.jpg",
+      "alt": "Woman, young, fashion (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/woman-young-fashion-walking-street-7278337/",
+      "creator": "Surprising_Media",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_6863352",
+      "title": "Woman, young, blonde",
+      "category": "Streetwear",
+      "aesthetic": "Streetwear",
+      "tags": [
+        "woman",
+        "young",
+        "blonde",
+        "red coat",
+        "overcoat",
+        "purse"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2021/12/11/18/20/woman-6863352_640.jpg",
+      "alt": "Woman, young, blonde (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/woman-young-blonde-red-coat-6863352/",
+      "creator": "Surprising_Media",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_8103609",
+      "title": "Woman, fashion, the street",
+      "category": "Summer Outfits",
+      "aesthetic": "Summer",
+      "tags": [
+        "woman",
+        "fashion",
+        "the street",
+        "young people",
+        "walking",
+        "urban"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2023/07/03/08/10/woman-8103609_640.jpg",
+      "alt": "Woman, fashion, the street (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/woman-fashion-the-street-8103609/",
+      "creator": "Surprising_Media",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_10474963",
+      "title": "Fashion, female style, black sunglasses",
+      "category": "Minimal",
+      "aesthetic": "Minimalist",
+      "tags": [
+        "fashion",
+        "female style",
+        "black sunglasses",
+        "high boots",
+        "leather skirt",
+        "minimalist design"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2026/09/14/13/26/13-26-04-523_640.png",
+      "alt": "Fashion, female style, black sunglasses (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/fashion-female-style-10474963/",
+      "creator": "Solarselle",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_7514671",
+      "title": "Woman, blonde, fashion",
+      "category": "Streetwear",
+      "aesthetic": "Streetwear",
+      "tags": [
+        "woman",
+        "blonde",
+        "fashion",
+        "overcoats",
+        "walking",
+        "sidewalk"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2022/10/11/16/16/woman-7514671_640.jpg",
+      "alt": "Woman, blonde, fashion (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/woman-blonde-fashion-overcoats-7514671/",
+      "creator": "Surprising_Media",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_5138284",
+      "title": "Fashion, beautiful wallpaper, clothes",
+      "category": "Summer Outfits",
+      "aesthetic": "Summer",
+      "tags": [
+        "fashion",
+        "beautiful wallpaper",
+        "clothes",
+        "design",
+        "style",
+        "new"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2020/05/06/16/49/fashion-5138284_640.jpg",
+      "alt": "Fashion, beautiful wallpaper, clothes (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/fashion-clothes-design-style-new-5138284/",
+      "creator": "Engin_Akyurt",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_7965697",
+      "title": "Woman, young, casual",
+      "category": "Streetwear",
+      "aesthetic": "Streetwear",
+      "tags": [
+        "woman",
+        "young",
+        "casual",
+        "purse",
+        "water bottle",
+        "sunglasses"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2023/05/02/17/33/woman-7965697_640.jpg",
+      "alt": "Woman, young, casual (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/woman-young-casual-purse-7965697/",
+      "creator": "Surprising_Media",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "openverse_4a448a4f-1ae4-4115-9385-c191a1edf7bf",
+      "title": "Harajuku",
+      "category": "Streetwear",
+      "aesthetic": "Streetwear",
+      "tags": [
+        "streetwear",
+        "openverse"
+      ],
+      "image": "https://live.staticflickr.com/65535/54243889871_8373e60caf_b.jpg",
+      "alt": "Harajuku (photo via Openverse)",
+      "source": "Openverse",
+      "sourceUrl": "https://www.flickr.com/photos/91873384@N04/54243889871",
+      "creator": "dalecruse",
+      "license": "CC BY 2.0",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "openverse_c582dd4b-7e2c-4041-9f93-bd6a54b79096",
+      "title": "rosa T-Shirt",
+      "category": "Streetwear",
+      "aesthetic": "Streetwear",
+      "tags": [
+        "streetwear",
+        "openverse"
+      ],
+      "image": "https://live.staticflickr.com/65535/53989798203_69b35bffed_b.jpg",
+      "alt": "rosa T-Shirt (photo via Openverse)",
+      "source": "Openverse",
+      "sourceUrl": "https://www.flickr.com/photos/115225894@N07/53989798203",
+      "creator": "ccnull.de Bilddatenbank",
+      "license": "CC BY 2.0",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "openverse_579126d4-27d5-4490-82f8-d6d0235ae3a2",
+      "title": "Urban Warrior – post-apocalyptic look with fierce attitude and modern street style",
+      "category": "Streetwear",
+      "aesthetic": "Streetwear",
+      "tags": [
+        "streetwear",
+        "openverse"
+      ],
+      "image": "https://live.staticflickr.com/65535/55500039352_4fbcd6a2b9_b.jpg",
+      "alt": "Urban Warrior – post-apocalyptic look with fierce attitude and modern street style (photo via Openverse)",
+      "source": "Openverse",
+      "sourceUrl": "https://www.flickr.com/photos/200871156@N06/55500039352",
+      "creator": "joachim353",
+      "license": "CC PDM 1.0",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "openverse_b43735a9-5aca-4c0c-bf83-eb1a52fe0742",
+      "title": "Y2k Scene Queen",
+      "category": "Y2K",
+      "aesthetic": "Y2K",
+      "tags": [
+        "y2k",
+        "openverse"
+      ],
+      "image": "https://live.staticflickr.com/65535/52073126917_a59f9a8068_b.jpg",
+      "alt": "Y2k Scene Queen (photo via Openverse)",
+      "source": "Openverse",
+      "sourceUrl": "https://www.flickr.com/photos/161894595@N03/52073126917",
+      "creator": "RebaSpike",
+      "license": "CC BY 2.0",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "openverse_d1ce88f8-d5c9-4137-8bcc-c04107536989",
+      "title": "Young woman with long dark hair in a moody atmosphere with vintage film look and grungy color gradient",
+      "category": "Streetwear",
+      "aesthetic": "Grunge",
+      "tags": [
+        "grunge",
+        "openverse"
+      ],
+      "image": "https://live.staticflickr.com/65535/55501209674_a2c11d1f64_b.jpg",
+      "alt": "Young woman with long dark hair in a moody atmosphere with vintage film look and grungy color gradient (photo via Openverse)",
+      "source": "Openverse",
+      "sourceUrl": "https://www.flickr.com/photos/200871156@N06/55501209674",
+      "creator": "joachim353",
+      "license": "CC PDM 1.0",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "openverse_d53593e1-196b-4d0a-ae75-da49747057e5",
+      "title": "03_Classic_Style_Trends_AW_2024_25_16",
+      "category": "Outfits",
+      "aesthetic": "Clean Girl",
+      "tags": [
+        "clean girl",
+        "openverse"
+      ],
+      "image": "https://live.staticflickr.com/65535/53163431515_8530547539_b.jpg",
+      "alt": "03_Classic_Style_Trends_AW_2024_25_16 (photo via Openverse)",
+      "source": "Openverse",
+      "sourceUrl": "https://www.flickr.com/photos/67488680@N04/53163431515",
+      "creator": "PRECIOSA ORNELA",
+      "license": "CC BY 2.0",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "openverse_7410e3be-52ce-466b-8db3-45bdc6200ab2",
+      "title": "A model stands confidently in an oversized blazer, showcasing fashion in a bright urban environment",
+      "category": "Streetwear",
+      "aesthetic": "Baddie",
+      "tags": [
+        "baddie",
+        "openverse"
+      ],
+      "image": "https://live.staticflickr.com/65535/54588377179_343d0c5f39_b.jpg",
+      "alt": "A model stands confidently in an oversized blazer, showcasing fashion in a bright urban environment (photo via Openverse)",
+      "source": "Openverse",
+      "sourceUrl": "https://www.flickr.com/photos/202780880@N02/54588377179",
+      "creator": "nenad53",
+      "license": "CC BY 2.0",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "openverse_ec251f1b-187f-4aec-9958-d7ab72912a01",
+      "title": "Stylish footwear showcased in a vibrant indoor setting with colorful lighting",
+      "category": "Outfits",
+      "aesthetic": "Baddie",
+      "tags": [
+        "baddie",
+        "openverse"
+      ],
+      "image": "https://live.staticflickr.com/65535/54588084381_c66e968c4b_b.jpg",
+      "alt": "Stylish footwear showcased in a vibrant indoor setting with colorful lighting (photo via Openverse)",
+      "source": "Openverse",
+      "sourceUrl": "https://www.flickr.com/photos/202846129@N03/54588084381",
+      "creator": "nenadstojkovicart",
+      "license": "CC BY 2.0",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "openverse_9252d576-678c-4ed2-9e56-7680f33b5b2a",
+      "title": "A stylish woman stands indoors holding a vintage bag",
+      "category": "Vintage",
+      "aesthetic": "Baddie",
+      "tags": [
+        "baddie",
+        "openverse"
+      ],
+      "image": "https://live.staticflickr.com/65535/54567443053_f84d50cb5a_b.jpg",
+      "alt": "A stylish woman stands indoors holding a vintage bag (photo via Openverse)",
+      "source": "Openverse",
+      "sourceUrl": "https://www.flickr.com/photos/202780880@N02/54567443053",
+      "creator": "nenad53",
+      "license": "CC BY 2.0",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "openverse_444d88db-db69-474e-9758-82c5dd1e7065",
+      "title": "Male Street",
+      "category": "Streetwear",
+      "aesthetic": "Baddie",
+      "tags": [
+        "baddie",
+        "openverse"
+      ],
+      "image": "https://cdn.stocksnap.io/img-thumbs/960w/HT5JID9EMK.jpg",
+      "alt": "Male Street (photo via Openverse)",
+      "source": "Openverse",
+      "sourceUrl": "https://stocksnap.io/photo/male-street-HT5JID9EMK",
+      "creator": "Matt Moloney",
+      "license": "CC CC0 1.0",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "openverse_2fe451e6-4209-463f-8526-f2c3d6645d6b",
+      "title": "Fashion Style",
+      "category": "Outfits",
+      "aesthetic": "Baddie",
+      "tags": [
+        "baddie",
+        "openverse"
+      ],
+      "image": "https://cdn.stocksnap.io/img-thumbs/960w/1K5PILEIVG.jpg",
+      "alt": "Fashion Style (photo via Openverse)",
+      "source": "Openverse",
+      "sourceUrl": "https://stocksnap.io/photo/fashion-style-1K5PILEIVG",
+      "creator": "Matt Moloney",
+      "license": "CC CC0 1.0",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "openverse_ed3e652c-2842-44b0-b5f4-ab6ff67d3c30",
+      "title": "DSC_9157: many pairs of shoes are lined up on a table",
+      "category": "Accessories",
+      "aesthetic": "Baddie",
+      "tags": [
+        "baddie",
+        "openverse"
+      ],
+      "image": "https://live.staticflickr.com/65535/54314584505_e446920a89_b.jpg",
+      "alt": "DSC_9157: many pairs of shoes are lined up on a table (photo via Openverse)",
+      "source": "Openverse",
+      "sourceUrl": "https://www.flickr.com/photos/194424926@N05/54314584505",
+      "creator": "PattayaPatrol",
+      "license": "CC BY-SA 2.0",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "openverse_631a81c7-e002-4a7f-a141-6bf2b48e34b9",
+      "title": "Two women pose in a stylish indoor setting",
+      "category": "Outfits",
+      "aesthetic": "Baddie",
+      "tags": [
+        "baddie",
+        "openverse"
+      ],
+      "image": "https://live.staticflickr.com/65535/54588183071_606f1f85b3_b.jpg",
+      "alt": "Two women pose in a stylish indoor setting (photo via Openverse)",
+      "source": "Openverse",
+      "sourceUrl": "https://www.flickr.com/photos/202780880@N02/54588183071",
+      "creator": "nenad53",
+      "license": "CC BY 2.0",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "openverse_4a507172-f87a-42cf-9176-63741978a9c3",
+      "title": "Asian Amateur Tiffany - Gritty Urban Mirror Selfie in Patterned Shirt",
+      "category": "Streetwear",
+      "aesthetic": "Streetwear",
+      "tags": [
+        "streetwear",
+        "openverse"
+      ],
+      "image": "https://live.staticflickr.com/65535/55233158274_a3cc6c8618_b.jpg",
+      "alt": "Asian Amateur Tiffany - Gritty Urban Mirror Selfie in Patterned Shirt (photo via Openverse)",
+      "source": "Openverse",
+      "sourceUrl": "https://www.flickr.com/photos/194724223@N02/55233158274",
+      "creator": "tiffanyartistmodel",
+      "license": "CC CC0 1.0",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "openverse_a1dc16a6-68c2-4c3a-9fd4-f0bf41f02f25",
+      "title": "02_Icey_Simplicity_Trends_AW_2024_25_13",
+      "category": "Outfits",
+      "aesthetic": "Clean Girl",
+      "tags": [
+        "clean girl",
+        "openverse"
+      ],
+      "image": "https://live.staticflickr.com/65535/53163208249_15d32a8d2d_b.jpg",
+      "alt": "02_Icey_Simplicity_Trends_AW_2024_25_13 (photo via Openverse)",
+      "source": "Openverse",
+      "sourceUrl": "https://www.flickr.com/photos/67488680@N04/53163208249",
+      "creator": "PRECIOSA ORNELA",
+      "license": "CC BY 2.0",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "openverse_bdf36c03-ea4e-48aa-a12c-035aeaf0adb5",
+      "title": "Fashion Style",
+      "category": "Outfits",
+      "aesthetic": "Baddie",
+      "tags": [
+        "baddie",
+        "openverse"
+      ],
+      "image": "https://cdn.stocksnap.io/img-thumbs/960w/UWG6INS1BC.jpg",
+      "alt": "Fashion Style (photo via Openverse)",
+      "source": "Openverse",
+      "sourceUrl": "https://stocksnap.io/photo/fashion-style-UWG6INS1BC",
+      "creator": "Matt Moloney",
+      "license": "CC CC0 1.0",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "openverse_7575fbec-2a86-440b-892c-7a9b0913b410",
+      "title": "Parking prank",
+      "category": "Streetwear",
+      "aesthetic": "Streetwear",
+      "tags": [
+        "streetwear",
+        "openverse"
+      ],
+      "image": "https://live.staticflickr.com/65535/55495026343_1d509090a6_b.jpg",
+      "alt": "Parking prank (photo via Openverse)",
+      "source": "Openverse",
+      "sourceUrl": "https://www.flickr.com/photos/204845147@N07/55495026343",
+      "creator": "endafterend",
+      "license": "CC CC0 1.0",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_1928076",
+      "title": "Girl in the hat, skirt, with glasses",
+      "category": "Minimal",
+      "aesthetic": "Minimalist",
+      "tags": [
+        "girl in the hat",
+        "skirt",
+        "with glasses",
+        "beautiful",
+        "brick",
+        "lady"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2016/12/23/22/12/girl-in-the-hat-1928076_640.jpg",
+      "alt": "Girl in the hat, skirt, with glasses (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/girl-in-the-hat-skirt-with-glasses-1928076/",
+      "creator": "xusenru",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_2591870",
+      "title": "People, woman, fashion",
+      "category": "Vintage",
+      "aesthetic": "Vintage",
+      "tags": [
+        "people",
+        "woman",
+        "fashion",
+        "winter",
+        "collection",
+        "pink"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2017/08/06/12/05/people-2591870_640.jpg",
+      "alt": "People, woman, fashion (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/people-woman-fashion-winter-2591870/",
+      "creator": "StockSnap",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_8724842",
+      "title": "Woman, happy, young",
+      "category": "Streetwear",
+      "aesthetic": "Streetwear",
+      "tags": [
+        "woman",
+        "happy",
+        "young",
+        "fashion",
+        "posing",
+        "outdoor"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2024/04/28/05/59/woman-8724842_640.jpg",
+      "alt": "Woman, happy, young (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/woman-happy-young-fashion-posing-8724842/",
+      "creator": "Surprising_Media",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_9476535",
+      "title": "Woman, young, fashion",
+      "category": "Streetwear",
+      "aesthetic": "Streetwear",
+      "tags": [
+        "woman",
+        "young",
+        "fashion",
+        "sneakers",
+        "sunglasses",
+        "purse"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2025/03/17/18/05/woman-9476535_640.jpg",
+      "alt": "Woman, young, fashion (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/woman-young-fashion-sneakers-9476535/",
+      "creator": "Surprising_Media",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_10298814",
+      "title": "Fashion, man, sunglasses",
+      "category": "Casual Chic",
+      "aesthetic": "Casual College",
+      "tags": [
+        "fashion",
+        "man",
+        "sunglasses",
+        "reflection",
+        "wall",
+        "streetwear"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2026/05/26/08/55/08-55-47-373_640.jpg",
+      "alt": "Fashion, man, sunglasses (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/fashion-man-sunglasses-reflection-10298814/",
+      "creator": "Shamimlslam",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_6470144",
+      "title": "Woman, model, portrait",
+      "category": "Summer Outfits",
+      "aesthetic": "Summer",
+      "tags": [
+        "woman",
+        "model",
+        "portrait",
+        "pose",
+        "black glasses",
+        "style"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2021/07/16/07/23/woman-6470144_640.jpg",
+      "alt": "Woman, model, portrait (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/woman-model-portrait-pose-6470144/",
+      "creator": "TieuBaoTruong",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_9554468",
+      "title": "Woman, hat, coat",
+      "category": "Streetwear",
+      "aesthetic": "Streetwear",
+      "tags": [
+        "woman",
+        "hat",
+        "coat",
+        "japanese style",
+        "minimalism",
+        "portrait"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2025/04/24/05/23/woman-9554468_640.jpg",
+      "alt": "Woman, hat, coat (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/woman-hat-coat-japanese-style-9554468/",
+      "creator": "Sunriseforever",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_8232822",
+      "title": "Woman, fashion, street",
+      "category": "Streetwear",
+      "aesthetic": "Streetwear",
+      "tags": [
+        "woman",
+        "fashion",
+        "street",
+        "fancy",
+        "outdoors",
+        "portrait"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2023/09/04/14/20/woman-8232822_640.jpg",
+      "alt": "Woman, fashion, street (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/woman-fashion-street-fancy-8232822/",
+      "creator": "Surprising_Media",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_6186492",
+      "title": "Woman, model, fashion",
+      "category": "Casual Chic",
+      "aesthetic": "Casual College",
+      "tags": [
+        "woman",
+        "model",
+        "fashion",
+        "style",
+        "stylish woman",
+        "makeup"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2021/04/17/18/26/woman-6186492_640.jpg",
+      "alt": "Woman, model, fashion (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/woman-model-fashion-style-6186492/",
+      "creator": "TieuBaoTruong",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_9017031",
+      "title": "Woman, casual, phone",
+      "category": "Summer Outfits",
+      "aesthetic": "Summer",
+      "tags": [
+        "woman",
+        "casual",
+        "phone",
+        "sidewalk",
+        "street",
+        "urban"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2024/09/02/14/44/woman-9017031_640.jpg",
+      "alt": "Woman, casual, phone (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/woman-casual-phone-sidewalk-street-9017031/",
+      "creator": "Surprising_Media",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_7448570",
+      "title": "Woman, street fashion, sidewalk",
+      "category": "Accessories",
+      "aesthetic": "Accessories Bags Shoes",
+      "tags": [
+        "woman",
+        "street fashion",
+        "sidewalk",
+        "blonde",
+        "fashion",
+        "walking"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2022/09/12/04/33/woman-7448570_640.jpg",
+      "alt": "Woman, street fashion, sidewalk (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/woman-street-fashion-sidewalk-7448570/",
+      "creator": "Surprising_Media",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_7356357",
+      "title": "Woman, park, fashion",
+      "category": "Summer Outfits",
+      "aesthetic": "Summer",
+      "tags": [
+        "woman",
+        "park",
+        "fashion",
+        "street wear",
+        "street fashion",
+        "casual wear"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2022/07/31/17/15/woman-7356357_640.jpg",
+      "alt": "Woman, park, fashion (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/woman-park-fashion-street-wear-7356357/",
+      "creator": "Surprising_Media",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_6350095",
+      "title": "Women, friends, sisters",
+      "category": "Streetwear",
+      "aesthetic": "Streetwear",
+      "tags": [
+        "women",
+        "friends",
+        "sisters",
+        "models",
+        "young",
+        "animal print"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2021/06/20/05/39/women-6350095_640.jpg",
+      "alt": "Women, friends, sisters (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/women-friends-sisters-models-young-6350095/",
+      "creator": "Canis24",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_6805482",
+      "title": "Woman, model, portrait",
+      "category": "Streetwear",
+      "aesthetic": "Streetwear",
+      "tags": [
+        "woman",
+        "model",
+        "portrait",
+        "pose",
+        "style",
+        "fashion"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2021/11/18/05/20/woman-6805482_640.jpg",
+      "alt": "Woman, model, portrait (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/woman-model-portrait-pose-style-6805482/",
+      "creator": "Eriscolors",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_6615574",
+      "title": "Boy, baby, fashion",
+      "category": "Streetwear",
+      "aesthetic": "Streetwear",
+      "tags": [
+        "boy",
+        "baby",
+        "fashion",
+        "child",
+        "cute",
+        "adorable"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2021/09/11/13/07/boy-6615574_640.jpg",
+      "alt": "Boy, baby, fashion (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/boy-baby-fashion-child-cute-6615574/",
+      "creator": "Jupilu",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_9464674",
+      "title": "Fashion, editorial photography, urban style",
+      "category": "Streetwear",
+      "aesthetic": "Streetwear",
+      "tags": [
+        "fashion",
+        "editorial photography",
+        "urban style",
+        "city fashion",
+        "modern portrait",
+        "street aesthetic"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2025/03/12/09/53/fashion-9464674_640.jpg",
+      "alt": "Fashion, editorial photography, urban style (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/fashion-editorial-photography-9464674/",
+      "creator": "49251048",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_5911486",
+      "title": "Women, models, friends",
+      "category": "Streetwear",
+      "aesthetic": "Streetwear",
+      "tags": [
+        "women",
+        "models",
+        "friends",
+        "casual",
+        "fashion",
+        "beauty"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2021/01/12/13/29/women-5911486_640.jpg",
+      "alt": "Women, models, friends (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/women-models-friends-casual-5911486/",
+      "creator": "artawkrn",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_5261650",
+      "title": "Red, jacket, jeans",
+      "category": "Streetwear",
+      "aesthetic": "Streetwear",
+      "tags": [
+        "red",
+        "jacket",
+        "jeans",
+        "pants",
+        "fashion",
+        "woman"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2020/06/05/06/26/red-5261650_640.jpg",
+      "alt": "Red, jacket, jeans (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/red-jacket-jeans-pants-fashion-5261650/",
+      "creator": "Engin_Akyurt",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_9464688",
+      "title": "Fashion, editorial photography, urban style",
+      "category": "Streetwear",
+      "aesthetic": "Streetwear",
+      "tags": [
+        "fashion",
+        "editorial photography",
+        "urban style",
+        "city fashion",
+        "modern portrait",
+        "street aesthetic"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2025/03/12/09/54/fashion-9464688_640.jpg",
+      "alt": "Fashion, editorial photography, urban style (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/fashion-editorial-photography-9464688/",
+      "creator": "49251048",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_10386107",
+      "title": "Model, woman, grunge",
+      "category": "Streetwear",
+      "aesthetic": "Streetwear",
+      "tags": [
+        "model",
+        "woman",
+        "grunge",
+        "fashion",
+        "portrait",
+        "concrete"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2026/07/20/11/59/11-59-09-267_640.jpg",
+      "alt": "Model, woman, grunge (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/model-woman-grunge-fashion-10386107/",
+      "creator": "flutie8211",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_6832070",
+      "title": "Woman, beauty, fashion",
+      "category": "Streetwear",
+      "aesthetic": "Streetwear",
+      "tags": [
+        "woman",
+        "beauty",
+        "fashion",
+        "female",
+        "girl"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2021/11/29/09/32/woman-6832070_640.jpg",
+      "alt": "Woman, beauty, fashion (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/woman-beauty-fashion-female-girl-6832070/",
+      "creator": "LeQuocHuy36",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_6591495",
+      "title": "Women, fashion, walking",
+      "category": "Streetwear",
+      "aesthetic": "Streetwear",
+      "tags": [
+        "women",
+        "fashion",
+        "walking",
+        "street",
+        "girls",
+        "blonde"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2021/09/01/14/26/women-6591495_640.jpg",
+      "alt": "Women, fashion, walking (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/women-fashion-walking-street-girls-6591495/",
+      "creator": "Surprising_Media",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_10453367",
+      "title": "Woman, dj, music",
+      "category": "Streetwear",
+      "aesthetic": "Streetwear",
+      "tags": [
+        "woman",
+        "dj",
+        "music",
+        "headphones",
+        "jeans",
+        "girl"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2026/08/31/18/24/em0rix-woman-10453367_640.jpg",
+      "alt": "Woman, dj, music (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/woman-dj-music-headphones-jeans-10453367/",
+      "creator": "em0rix",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_2425122",
+      "title": "Shoes, footwear, leather",
+      "category": "Streetwear",
+      "aesthetic": "Streetwear",
+      "tags": [
+        "shoes",
+        "footwear",
+        "leather",
+        "apparel",
+        "style",
+        "business"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2017/06/20/22/14/shoes-2425122_640.jpg",
+      "alt": "Shoes, footwear, leather (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/shoes-footwear-leather-apparel-2425122/",
+      "creator": "5688709",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_2581913",
+      "title": "Girl, shopping bags, standing",
+      "category": "Accessories",
+      "aesthetic": "Accessories Bags Shoes",
+      "tags": [
+        "girl",
+        "shopping bags",
+        "standing",
+        "talking",
+        "on the phone",
+        "brick wall"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2017/08/05/00/12/girl-2581913_640.jpg",
+      "alt": "Girl, shopping bags, standing (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/girl-shopping-bags-standing-talking-2581913/",
+      "creator": "StockSnap",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_9230049",
+      "title": "Woman, casual, clothing",
+      "category": "Casual Chic",
+      "aesthetic": "Casual College",
+      "tags": [
+        "woman",
+        "casual",
+        "clothing",
+        "fashion",
+        "female",
+        "portrait"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2024/11/28/08/45/woman-9230049_640.jpg",
+      "alt": "Woman, casual, clothing (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/woman-casual-clothing-fashion-9230049/",
+      "creator": "atsu_tettey",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_2233820",
+      "title": "Woman, street, fashion",
+      "category": "Summer Outfits",
+      "aesthetic": "Summer",
+      "tags": [
+        "woman",
+        "street",
+        "fashion",
+        "brunette",
+        "sunglasses",
+        "stylish"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2017/04/16/01/53/woman-2233820_640.jpg",
+      "alt": "Woman, street, fashion (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/woman-street-fashion-brunette-2233820/",
+      "creator": "brandonascimento",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_8493244",
+      "title": "Man, car, fashion",
+      "category": "Streetwear",
+      "aesthetic": "Streetwear",
+      "tags": [
+        "man",
+        "car",
+        "fashion",
+        "model",
+        "portrait",
+        "person"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2024/01/07/14/12/man-8493244_640.jpg",
+      "alt": "Man, car, fashion (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/man-car-fashion-model-portrait-8493244/",
+      "creator": "cordallman",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_518268",
+      "title": "Necklace, jewelry, fashion",
+      "category": "Accessories",
+      "aesthetic": "Accessories Bags Shoes",
+      "tags": [
+        "necklace",
+        "jewelry",
+        "fashion",
+        "stylish",
+        "silver necklace",
+        "accessory"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2014/11/05/19/25/necklace-518268_640.jpg",
+      "alt": "Necklace, jewelry, fashion (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/necklace-jewelry-fashion-stylish-518268/",
+      "creator": "estall",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_10593982",
+      "title": "Fashion, woman, interior",
+      "category": "Minimal",
+      "aesthetic": "Minimalist",
+      "tags": [
+        "fashion",
+        "woman",
+        "interior",
+        "boots",
+        "silver",
+        "portrait"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2026/11/29/11/19/11-19-57-578_640.jpg",
+      "alt": "Fashion, woman, interior (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/fashion-woman-interior-boots-10593982/",
+      "creator": "Sunriseforever",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_10486114",
+      "title": "Woman, headphones, dance",
+      "category": "Casual Chic",
+      "aesthetic": "Casual College",
+      "tags": [
+        "woman",
+        "headphones",
+        "dance",
+        "club",
+        "fashion",
+        "urban"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2026/09/21/21/10/21-10-30-15_640.jpg",
+      "alt": "Woman, headphones, dance (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/woman-headphones-dance-club-10486114/",
+      "creator": "Daniil_Kondrashin",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_9032882",
+      "title": "Woman, fashion, street",
+      "category": "Summer Outfits",
+      "aesthetic": "Summer",
+      "tags": [
+        "woman",
+        "fashion",
+        "street",
+        "outdoors",
+        "black dress",
+        "posing"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2024/09/08/18/17/woman-9032882_640.jpg",
+      "alt": "Woman, fashion, street (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/woman-fashion-street-outdoors-9032882/",
+      "creator": "Surprising_Media",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_6470146",
+      "title": "Woman, model, portrait",
+      "category": "Summer Outfits",
+      "aesthetic": "Summer",
+      "tags": [
+        "woman",
+        "model",
+        "portrait",
+        "pose",
+        "black glasses",
+        "style"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2021/07/16/07/23/woman-6470146_640.jpg",
+      "alt": "Woman, model, portrait (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/woman-model-portrait-pose-6470146/",
+      "creator": "TieuBaoTruong",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_8017348",
+      "title": "Woman, model, street",
+      "category": "Summer Outfits",
+      "aesthetic": "Summer",
+      "tags": [
+        "woman",
+        "model",
+        "street",
+        "stalinist architecture",
+        "sunglasses",
+        "cat eyes"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2023/05/25/13/09/woman-8017348_640.jpg",
+      "alt": "Woman, model, street (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/woman-model-street-8017348/",
+      "creator": "Sunriseforever",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_7661610",
+      "title": "Fashion, style, man",
+      "category": "Streetwear",
+      "aesthetic": "Streetwear",
+      "tags": [
+        "fashion",
+        "style",
+        "man",
+        "model"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2022/12/17/12/03/fashion-7661610_640.jpg",
+      "alt": "Fashion, style, man (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/fashion-style-man-model-7661610/",
+      "creator": "Ploommee",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_7467418",
+      "title": "Woman, model, portrait",
+      "category": "Streetwear",
+      "aesthetic": "Streetwear",
+      "tags": [
+        "woman",
+        "model",
+        "portrait",
+        "pose",
+        "style",
+        "fashion"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2022/09/20/09/28/woman-7467418_640.jpg",
+      "alt": "Woman, model, portrait (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/woman-model-portrait-pose-style-7467418/",
+      "creator": "Surprising_Media",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_6829245",
+      "title": "Fashion, street style, streetwear",
+      "category": "Streetwear",
+      "aesthetic": "Streetwear",
+      "tags": [
+        "fashion",
+        "street style",
+        "streetwear",
+        "casualwear",
+        "turkey",
+        "alley"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2021/11/28/02/38/fashion-6829245_640.jpg",
+      "alt": "Fashion, street style, streetwear (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/fashion-street-style-streetwear-6829245/",
+      "creator": "mostafa_meraji",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_9182458",
+      "title": "Man, fashion, model",
+      "category": "Casual Chic",
+      "aesthetic": "Casual College",
+      "tags": [
+        "man",
+        "fashion",
+        "model",
+        "pose",
+        "portrait",
+        "male"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2024/11/08/05/28/man-9182458_640.jpg",
+      "alt": "Man, fashion, model (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/man-fashion-model-pose-portrait-9182458/",
+      "creator": "GlassesShop",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_1274361",
+      "title": "Woman, brunette, portrait",
+      "category": "Casual Chic",
+      "aesthetic": "Casual College",
+      "tags": [
+        "woman",
+        "brunette",
+        "portrait",
+        "model",
+        "smile",
+        "smiling"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2016/03/23/08/34/woman-1274361_640.jpg",
+      "alt": "Woman, brunette, portrait (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/woman-brunette-portrait-model-1274361/",
+      "creator": "TheDigitalChronicles",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_2560175",
+      "title": "People, girl, woman",
+      "category": "Streetwear",
+      "aesthetic": "Streetwear",
+      "tags": [
+        "people",
+        "girl",
+        "woman",
+        "lady",
+        "female",
+        "outside"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2017/07/31/19/16/people-2560175_640.jpg",
+      "alt": "People, girl, woman (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/people-girl-woman-lady-female-2560175/",
+      "creator": "StockSnap",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_8260264",
+      "title": "Girls, models, young",
+      "category": "Streetwear",
+      "aesthetic": "Streetwear",
+      "tags": [
+        "girls",
+        "models",
+        "young",
+        "fashion",
+        "happy",
+        "posing"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2023/09/18/11/42/girls-8260264_640.jpg",
+      "alt": "Girls, models, young (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/girls-models-young-fashion-happy-8260264/",
+      "creator": "Surprising_Media",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_7462557",
+      "title": "Woman, fashion, sidewalk",
+      "category": "Streetwear",
+      "aesthetic": "Streetwear",
+      "tags": [
+        "woman",
+        "fashion",
+        "sidewalk",
+        "walking",
+        "the street",
+        "urban"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2022/09/18/08/59/woman-7462557_640.jpg",
+      "alt": "Woman, fashion, sidewalk (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/woman-fashion-sidewalk-walking-7462557/",
+      "creator": "Surprising_Media",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_9912491",
+      "title": "Autumn, nature, fall",
+      "category": "Streetwear",
+      "aesthetic": "Streetwear",
+      "tags": [
+        "autumn",
+        "nature",
+        "fall",
+        "leaves",
+        "leaf",
+        "foliage"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2025/10/23/17/29/autumn-9912491_640.jpg",
+      "alt": "Autumn, nature, fall (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/autumn-nature-fall-leaves-leaf-9912491/",
+      "creator": "Daniil_Kondrashin",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_9519397",
+      "title": "Woman, fashion, portrait",
+      "category": "Streetwear",
+      "aesthetic": "Streetwear",
+      "tags": [
+        "woman",
+        "fashion",
+        "portrait",
+        "style",
+        "model",
+        "aesthetic"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2025/04/07/14/31/woman-9519397_640.jpg",
+      "alt": "Woman, fashion, portrait (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/woman-fashion-portrait-style-model-9519397/",
+      "creator": "_Mukula",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_9053869",
+      "title": "Woman, girl, blonde",
+      "category": "Streetwear",
+      "aesthetic": "Streetwear",
+      "tags": [
+        "woman",
+        "girl",
+        "blonde",
+        "jacket",
+        "jeans",
+        "posing"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2024/09/17/14/32/woman-9053869_640.jpg",
+      "alt": "Woman, girl, blonde (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/woman-girl-blonde-jacket-jeans-9053869/",
+      "creator": "Surprising_Media",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_7569204",
+      "title": "Girl, model, portrait",
+      "category": "Streetwear",
+      "aesthetic": "Streetwear",
+      "tags": [
+        "girl",
+        "model",
+        "portrait",
+        "beauty",
+        "woman",
+        "fashion"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2022/11/04/07/19/girl-7569204_640.jpg",
+      "alt": "Girl, model, portrait (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/girl-model-portrait-beauty-woman-7569204/",
+      "creator": "20212842",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_7140695",
+      "title": "Woman, young woman, blonde",
+      "category": "Streetwear",
+      "aesthetic": "Streetwear",
+      "tags": [
+        "woman",
+        "young woman",
+        "blonde",
+        "hair",
+        "tattoo",
+        "cap"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2022/04/18/14/43/woman-7140695_640.jpg",
+      "alt": "Woman, young woman, blonde (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/woman-young-woman-blonde-hair-7140695/",
+      "creator": "SAVA86",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_1284463",
+      "title": "Necktie, leather shoes, fashion",
+      "category": "Accessories",
+      "aesthetic": "Accessories Bags Shoes",
+      "tags": [
+        "necktie",
+        "leather shoes",
+        "fashion",
+        "style",
+        "stylish",
+        "men's fashion"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2016/03/27/22/05/necktie-1284463_640.jpg",
+      "alt": "Necktie, leather shoes, fashion (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/necktie-leather-shoes-fashion-style-1284463/",
+      "creator": "Pexels",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_9635144",
+      "title": "Woman, model, casual look",
+      "category": "Streetwear",
+      "aesthetic": "Streetwear",
+      "tags": [
+        "woman",
+        "model",
+        "casual look",
+        "clothing",
+        "fashion",
+        "female"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2025/06/01/12/08/woman-9635144_640.jpg",
+      "alt": "Woman, model, casual look (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/woman-model-casual-look-clothing-9635144/",
+      "creator": "atsu_tettey",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_3857758",
+      "title": "Woman, shoes, girl",
+      "category": "Casual Chic",
+      "aesthetic": "Casual College",
+      "tags": [
+        "woman",
+        "shoes",
+        "girl",
+        "female",
+        "lifestyle",
+        "fashion"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2018/12/05/13/41/woman-3857758_640.jpg",
+      "alt": "Woman, shoes, girl (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/woman-shoes-girl-female-lifestyle-3857758/",
+      "creator": "10903109",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_6805484",
+      "title": "Woman, model, portrait",
+      "category": "Streetwear",
+      "aesthetic": "Streetwear",
+      "tags": [
+        "woman",
+        "model",
+        "portrait",
+        "pose",
+        "style",
+        "fashion"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2021/11/18/05/20/woman-6805484_640.jpg",
+      "alt": "Woman, model, portrait (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/woman-model-portrait-pose-style-6805484/",
+      "creator": "Eriscolors",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_9554464",
+      "title": "Woman, hat, coat",
+      "category": "Streetwear",
+      "aesthetic": "Streetwear",
+      "tags": [
+        "woman",
+        "hat",
+        "coat",
+        "japanese style",
+        "minimalism",
+        "portrait"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2025/04/24/05/23/woman-9554464_640.jpg",
+      "alt": "Woman, hat, coat (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/woman-hat-coat-japanese-style-9554464/",
+      "creator": "Sunriseforever",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_791741",
+      "title": "Jacket, black, girl",
+      "category": "Casual Chic",
+      "aesthetic": "Casual College",
+      "tags": [
+        "jacket",
+        "black",
+        "girl",
+        "woman",
+        "female",
+        "fashion"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2015/05/31/13/26/jacket-791741_640.jpg",
+      "alt": "Jacket, black, girl (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/jacket-black-girl-woman-female-791741/",
+      "creator": "kaboompics",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_6615595",
+      "title": "Woman, street, fashion",
+      "category": "Streetwear",
+      "aesthetic": "Streetwear",
+      "tags": [
+        "woman",
+        "street",
+        "fashion",
+        "streetwear",
+        "casualwear",
+        "street fashion"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2021/09/11/13/09/woman-6615595_640.jpg",
+      "alt": "Woman, street, fashion (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/woman-street-fashion-streetwear-6615595/",
+      "creator": "Jupilu",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_8813240",
+      "title": "Woman, young, dress",
+      "category": "Summer Outfits",
+      "aesthetic": "Summer",
+      "tags": [
+        "woman",
+        "young",
+        "dress",
+        "red",
+        "sunglasses",
+        "bags"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2024/06/06/18/05/woman-8813240_640.jpg",
+      "alt": "Woman, young, dress (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/woman-young-dress-red-sunglasses-8813240/",
+      "creator": "Surprising_Media",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_2650246",
+      "title": "Blogger, fashion, style",
+      "category": "Streetwear",
+      "aesthetic": "Streetwear",
+      "tags": [
+        "blogger",
+        "fashion",
+        "style",
+        "stylish",
+        "trendy",
+        "model"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2017/08/17/06/51/blogger-2650246_640.jpg",
+      "alt": "Blogger, fashion, style (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/blogger-fashion-style-stylish-2650246/",
+      "creator": "unpetitvoyou",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_6729393",
+      "title": "Woman, influencer, fashion",
+      "category": "Streetwear",
+      "aesthetic": "Streetwear",
+      "tags": [
+        "woman",
+        "influencer",
+        "fashion",
+        "model",
+        "attractive",
+        "streetwear"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2021/10/21/15/14/woman-6729393_640.jpg",
+      "alt": "Woman, influencer, fashion (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/woman-influencer-fashion-model-6729393/",
+      "creator": "covantnyc",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_7398238",
+      "title": "Woman, fashion, street",
+      "category": "Streetwear",
+      "aesthetic": "Streetwear",
+      "tags": [
+        "woman",
+        "fashion",
+        "street",
+        "dancer",
+        "urban",
+        "show"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2022/08/20/04/30/woman-7398238_640.jpg",
+      "alt": "Woman, fashion, street (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/woman-fashion-street-dancer-urban-7398238/",
+      "creator": "Surprising_Media",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_2208045",
+      "title": "Fashion, accessories, handbag",
+      "category": "Accessories",
+      "aesthetic": "Accessories Bags Shoes",
+      "tags": [
+        "fashion",
+        "accessories",
+        "handbag",
+        "leather goods",
+        "shoes",
+        "bag"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2017/04/06/11/24/fashion-2208045_640.jpg",
+      "alt": "Fashion, accessories, handbag (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/fashion-accessories-handbag-2208045/",
+      "creator": "LUM3N",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_6090882",
+      "title": "Fashion, style, man",
+      "category": "Streetwear",
+      "aesthetic": "Streetwear",
+      "tags": [
+        "fashion",
+        "style",
+        "man",
+        "young",
+        "face mask",
+        "mask"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2021/03/13/01/30/fashion-6090882_640.jpg",
+      "alt": "Fashion, style, man (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/fashion-style-man-young-face-mask-6090882/",
+      "creator": "nasiklababan",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_2762865",
+      "title": "Fashion, girl, model",
+      "category": "Minimal",
+      "aesthetic": "Minimalist",
+      "tags": [
+        "fashion",
+        "girl",
+        "model",
+        "woman",
+        "cute",
+        "fashion girl"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2017/09/18/19/16/fashion-2762865_640.jpg",
+      "alt": "Fashion, girl, model (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/fashion-girl-model-woman-cute-2762865/",
+      "creator": "VladBitte",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_10353950",
+      "title": "Fashion, model, portrait",
+      "category": "Minimal",
+      "aesthetic": "Minimalist",
+      "tags": [
+        "fashion",
+        "model",
+        "portrait",
+        "posing",
+        "makeup",
+        "style"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2026/06/28/17/11/17-11-22-970_640.jpg",
+      "alt": "Fashion, model, portrait (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/fashion-model-portrait-posing-10353950/",
+      "creator": "HPphotoretouch",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_10334703",
+      "title": "Young woman, blonde hair, white top",
+      "category": "Minimal",
+      "aesthetic": "Minimalist",
+      "tags": [
+        "young woman",
+        "blonde hair",
+        "white top",
+        "blue jeans",
+        "platform shoes",
+        "denim look"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2026/06/16/20/25/20-25-32-331_640.jpg",
+      "alt": "Young woman, blonde hair, white top (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/young-woman-blonde-hair-white-top-10334703/",
+      "creator": "olaszkolda",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_2251086",
+      "title": "Handbags, fashion, editorial",
+      "category": "Minimal",
+      "aesthetic": "Minimalist",
+      "tags": [
+        "handbags",
+        "fashion",
+        "editorial",
+        "woman",
+        "stylish",
+        "lady"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2017/04/22/11/17/handbags-2251086_640.jpg",
+      "alt": "Handbags, fashion, editorial (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/handbags-fashion-editorial-woman-2251086/",
+      "creator": "zannfauz",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_10444449",
+      "title": "Gothic fashion, dark style, alternative fashion",
+      "category": "Minimal",
+      "aesthetic": "Minimalist",
+      "tags": [
+        "gothic fashion",
+        "dark style",
+        "alternative fashion",
+        "steampunk",
+        "punk fashion",
+        "adventure fashion"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2026/08/26/01/57/01-57-00-170_640.jpg",
+      "alt": "Gothic fashion, dark style, alternative fashion (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/gothic-fashion-dark-style-10444449/",
+      "creator": "NinaWind",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_1234687",
+      "title": "Jeans, tee, t shirt",
+      "category": "Casual Chic",
+      "aesthetic": "Casual College",
+      "tags": [
+        "jeans",
+        "tee",
+        "t shirt",
+        "white",
+        "blue",
+        "tea cup"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2016/03/03/17/34/jeans-1234687_640.jpg",
+      "alt": "Jeans, tee, t shirt (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/jeans-tee-t-shirt-white-blue-1234687/",
+      "creator": "milivigerova",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_10458710",
+      "title": "Fashion, gothic, gothic fashion",
+      "category": "Minimal",
+      "aesthetic": "Minimalist",
+      "tags": [
+        "fashion",
+        "gothic",
+        "gothic fashion",
+        "leather coat",
+        "platform boots",
+        "black color"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2026/09/04/05/47/05-47-43-352_640.jpg",
+      "alt": "Fashion, gothic, gothic fashion (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/fashion-gothic-gothic-fashion-10458710/",
+      "creator": "NinaWind",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_10444465",
+      "title": "Gothic fashion, goth style, two-tone hair",
+      "category": "Minimal",
+      "aesthetic": "Minimalist",
+      "tags": [
+        "gothic fashion",
+        "goth style",
+        "two-tone hair",
+        "black clothing",
+        "fashion photoshoot",
+        "dark style"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2026/08/26/01/58/01-58-34-659_640.jpg",
+      "alt": "Gothic fashion, goth style, two-tone hair (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/gothic-fashion-goth-style-10444465/",
+      "creator": "NinaWind",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_8348743",
+      "title": "Woman, young, blond",
+      "category": "Minimal",
+      "aesthetic": "Minimalist",
+      "tags": [
+        "woman",
+        "young",
+        "blond",
+        "model",
+        "fashion",
+        "purse"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2023/10/29/05/53/woman-8348743_640.jpg",
+      "alt": "Woman, young, blond (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/woman-young-blond-model-fashion-8348743/",
+      "creator": "Surprising_Media",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_8636360",
+      "title": "Woman, young, casual",
+      "category": "Casual Chic",
+      "aesthetic": "Casual College",
+      "tags": [
+        "woman",
+        "young",
+        "casual",
+        "overcoat",
+        "purse",
+        "walking"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2024/03/16/05/39/woman-8636360_640.jpg",
+      "alt": "Woman, young, casual (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/woman-young-casual-overcoat-purse-8636360/",
+      "creator": "Surprising_Media",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_1746592",
+      "title": "Fashion show, fashion, catwalk",
+      "category": "Minimal",
+      "aesthetic": "Minimalist",
+      "tags": [
+        "fashion show",
+        "fashion",
+        "catwalk",
+        "model",
+        "female",
+        "style"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2016/10/16/23/33/fashion-show-1746592_640.jpg",
+      "alt": "Fashion show, fashion, catwalk (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/fashion-show-fashion-catwalk-model-1746592/",
+      "creator": "AhmadArdity",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_2211354",
+      "title": "Interview, lifestyle, clothing",
+      "category": "Minimal",
+      "aesthetic": "Minimalist",
+      "tags": [
+        "interview",
+        "lifestyle",
+        "clothing",
+        "men",
+        "fashion",
+        "burberry"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2017/04/07/16/47/interview-2211354_640.jpg",
+      "alt": "Interview, lifestyle, clothing (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/interview-lifestyle-clothing-men-2211354/",
+      "creator": "PublicCo",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_10334716",
+      "title": "Blonde, short dress, white blouse",
+      "category": "Minimal",
+      "aesthetic": "Minimalist",
+      "tags": [
+        "blonde",
+        "short dress",
+        "white blouse",
+        "green skirt",
+        "fashion",
+        "young woman"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2026/06/16/20/25/20-25-38-354_640.jpg",
+      "alt": "Blonde, short dress, white blouse (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/blonde-short-dress-white-blouse-10334716/",
+      "creator": "olaszkolda",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_4642705",
+      "title": "Fashion, shoes, nature",
+      "category": "Summer Outfits",
+      "aesthetic": "Summer",
+      "tags": [
+        "fashion",
+        "shoes",
+        "nature",
+        "calzado",
+        "moda",
+        "woman"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2019/11/21/15/01/fashion-4642705_640.jpg",
+      "alt": "Fashion, shoes, nature (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/fashion-shoes-calzado-moda-woman-4642705/",
+      "creator": "bell_amorosi",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_9633097",
+      "title": "Girls, happy, fashion",
+      "category": "Minimal",
+      "aesthetic": "Minimalist",
+      "tags": [
+        "girls",
+        "happy",
+        "fashion",
+        "posing",
+        "outdoor",
+        "stairs"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2025/05/31/10/53/girls-9633097_640.jpg",
+      "alt": "Girls, happy, fashion (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/girls-happy-fashion-posing-outdoor-9633097/",
+      "creator": "Surprising_Media",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_5505594",
+      "title": "Ankara, kitenge, model",
+      "category": "Minimal",
+      "aesthetic": "Minimalist",
+      "tags": [
+        "ankara",
+        "kitenge",
+        "model",
+        "african",
+        "black woman",
+        "woman"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2020/08/21/08/43/ankara-5505594_640.jpg",
+      "alt": "Ankara, kitenge, model (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/ankara-kitenge-model-african-5505594/",
+      "creator": "houseoflegacy",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_2590092",
+      "title": "People, woman, fashion",
+      "category": "Casual Chic",
+      "aesthetic": "Casual College",
+      "tags": [
+        "people",
+        "woman",
+        "fashion",
+        "clothes",
+        "skirt",
+        "denim"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2017/08/06/08/01/people-2590092_640.jpg",
+      "alt": "People, woman, fashion (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/people-woman-fashion-clothes-skirt-2590092/",
+      "creator": "StockSnap",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_3614897",
+      "title": "Fashion, style, clothes",
+      "category": "Casual Chic",
+      "aesthetic": "Casual College",
+      "tags": [
+        "fashion",
+        "style",
+        "clothes",
+        "dress",
+        "clothing",
+        "autumn"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2018/08/18/14/41/fashion-3614897_640.jpg",
+      "alt": "Fashion, style, clothes (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/fashion-style-clothes-dress-3614897/",
+      "creator": "marijana1",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_932756",
+      "title": "Sandals, feet, red nails",
+      "category": "Summer Outfits",
+      "aesthetic": "Summer",
+      "tags": [
+        "sandals",
+        "feet",
+        "red nails",
+        "dress",
+        "nature",
+        "floor"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2015/09/09/19/25/sandals-932756_640.jpg",
+      "alt": "Sandals, feet, red nails (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/sandals-feet-red-nails-dress-floor-932756/",
+      "creator": "tookapic",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_10458714",
+      "title": "Gothic fashion, dark fashion, gothic clothing",
+      "category": "Minimal",
+      "aesthetic": "Minimalist",
+      "tags": [
+        "gothic fashion",
+        "dark fashion",
+        "gothic clothing",
+        "victorian goth",
+        "punk fashion",
+        "steampunk"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2026/09/04/05/47/05-47-43-979_640.jpg",
+      "alt": "Gothic fashion, dark fashion, gothic clothing (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/gothic-fashion-dark-fashion-10458714/",
+      "creator": "NinaWind",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_9886295",
+      "title": "Woman, style, street photo",
+      "category": "Minimal",
+      "aesthetic": "Minimalist",
+      "tags": [
+        "woman",
+        "style",
+        "street photo",
+        "early autumn",
+        "autumn style",
+        "image"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2025/10/10/14/52/woman-9886295_640.jpg",
+      "alt": "Woman, style, street photo (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/woman-style-street-photo-9886295/",
+      "creator": "Sunriseforever",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_10360701",
+      "title": "Fashion, gothic, black dress",
+      "category": "Y2K",
+      "aesthetic": "Y2K",
+      "tags": [
+        "fashion",
+        "gothic",
+        "black dress",
+        "dark fashion",
+        "gothic aesthetic",
+        "red hair"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2026/07/03/01/57/01-57-25-584_640.jpg",
+      "alt": "Fashion, gothic, black dress (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/fashion-gothic-black-dress-10360701/",
+      "creator": "NinaWind",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_2825642",
+      "title": "Fashion, girl, model",
+      "category": "Y2K",
+      "aesthetic": "Y2K",
+      "tags": [
+        "fashion",
+        "girl",
+        "model",
+        "woman",
+        "cute",
+        "fashion girl"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2017/10/07/06/48/fashion-2825642_640.jpg",
+      "alt": "Fashion, girl, model (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/fashion-girl-model-woman-cute-2825642/",
+      "creator": "VladBitte",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_7385205",
+      "title": "Woman, young woman, fashion",
+      "category": "Summer Outfits",
+      "aesthetic": "Summer",
+      "tags": [
+        "woman",
+        "young woman",
+        "fashion",
+        "style",
+        "short skirt",
+        "resort wardrobe"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2022/08/14/08/19/woman-7385205_640.jpg",
+      "alt": "Woman, young woman, fashion (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/woman-young-woman-fashion-style-7385205/",
+      "creator": "Sunriseforever",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_9455711",
+      "title": "Girl, happy, fashion",
+      "category": "Y2K",
+      "aesthetic": "Y2K",
+      "tags": [
+        "girl",
+        "happy",
+        "fashion",
+        "red",
+        "posing",
+        "outdoors"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2025/03/08/17/25/girl-9455711_640.jpg",
+      "alt": "Girl, happy, fashion (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/girl-happy-fashion-red-posing-9455711/",
+      "creator": "Surprising_Media",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_9032945",
+      "title": "Women, casual, fashion",
+      "category": "Summer Outfits",
+      "aesthetic": "Summer",
+      "tags": [
+        "women",
+        "casual",
+        "fashion",
+        "walking",
+        "street",
+        "urban"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2024/09/08/18/48/women-9032945_640.jpg",
+      "alt": "Women, casual, fashion (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/women-casual-fashion-walking-9032945/",
+      "creator": "Surprising_Media",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_6215394",
+      "title": "Fashion, model, woman",
+      "category": "Y2K",
+      "aesthetic": "Y2K",
+      "tags": [
+        "fashion",
+        "model",
+        "woman",
+        "portrait",
+        "makeup",
+        "beauty"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2021/04/29/02/54/fashion-6215394_640.jpg",
+      "alt": "Fashion, model, woman (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/fashion-model-woman-portrait-6215394/",
+      "creator": "innamykytas",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_8898223",
+      "title": "Woman, model, gloomy",
+      "category": "Streetwear",
+      "aesthetic": "Grunge",
+      "tags": [
+        "woman",
+        "model",
+        "gloomy",
+        "punk dress",
+        "grunge outfit",
+        "goth"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2024/07/16/03/24/woman-8898223_640.jpg",
+      "alt": "Woman, model, gloomy (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/woman-model-gloomy-punk-dress-8898223/",
+      "creator": "NinaWind",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_932791",
+      "title": "Hippie, butterflys, colour",
+      "category": "Streetwear",
+      "aesthetic": "Grunge",
+      "tags": [
+        "hippie",
+        "butterflys",
+        "colour",
+        "happy",
+        "hippy",
+        "retro"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2015/09/09/19/31/hippie-932791_640.jpg",
+      "alt": "Hippie, butterflys, colour (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/hippie-butterflys-colour-happy-932791/",
+      "creator": "tookapic",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_2079921",
+      "title": "Model, woman, pretty",
+      "category": "Streetwear",
+      "aesthetic": "Grunge",
+      "tags": [
+        "model",
+        "woman",
+        "pretty",
+        "bella",
+        "posing",
+        "photography"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2017/02/19/14/32/model-2079921_640.jpg",
+      "alt": "Model, woman, pretty (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/model-woman-pretty-bella-posing-2079921/",
+      "creator": "SuperFerFilm",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_5718049",
+      "title": "Bit, hooligan, gang",
+      "category": "Streetwear",
+      "aesthetic": "Grunge",
+      "tags": [
+        "bit",
+        "hooligan",
+        "gang",
+        "marginal",
+        "young woman",
+        "audacity"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2020/11/06/15/28/bit-5718049_640.jpg",
+      "alt": "Bit, hooligan, gang (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/bit-hooligan-gang-marginal-5718049/",
+      "creator": "Sunriseforever",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_2270860",
+      "title": "Boots, shoes, dr",
+      "category": "Streetwear",
+      "aesthetic": "Grunge",
+      "tags": [
+        "boots",
+        "shoes",
+        "dr",
+        "martens",
+        "design",
+        "style"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2017/04/29/14/27/boots-2270860_640.jpg",
+      "alt": "Boots, shoes, dr (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/boots-shoes-dr-martens-design-2270860/",
+      "creator": "Photorama",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_3062736",
+      "title": "People, woman, adult",
+      "category": "Streetwear",
+      "aesthetic": "Grunge",
+      "tags": [
+        "people",
+        "woman",
+        "adult",
+        "dress",
+        "fashion",
+        "cosplay"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2018/01/05/11/56/people-3062736_640.jpg",
+      "alt": "People, woman, adult (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/people-woman-adult-dress-fashion-3062736/",
+      "creator": "7458557",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_2859811",
+      "title": "Steampunk, factory, abandoned",
+      "category": "Streetwear",
+      "aesthetic": "Grunge",
+      "tags": [
+        "steampunk",
+        "factory",
+        "abandoned",
+        "hat",
+        "glasses",
+        "corset"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2017/10/17/08/11/steampunk-2859811_640.jpg",
+      "alt": "Steampunk, factory, abandoned (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/steampunk-factory-abandoned-hat-2859811/",
+      "creator": "Sunriseforever",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_7857795",
+      "title": "Graffiti, woman, fashion",
+      "category": "Streetwear",
+      "aesthetic": "Grunge",
+      "tags": [
+        "graffiti",
+        "woman",
+        "fashion",
+        "alternative",
+        "portrait"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2023/03/17/02/10/graffiti-7857795_640.jpg",
+      "alt": "Graffiti, woman, fashion (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/graffiti-woman-fashion-alternative-7857795/",
+      "creator": "Jleo79",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_2353889",
+      "title": "Boots, footwear, dr",
+      "category": "Streetwear",
+      "aesthetic": "Grunge",
+      "tags": [
+        "boots",
+        "footwear",
+        "dr",
+        "martens",
+        "shoe",
+        "fashion"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2017/05/29/14/16/boots-2353889_640.jpg",
+      "alt": "Boots, footwear, dr (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/boots-footwear-dr-martens-shoe-2353889/",
+      "creator": "Photorama",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_8318437",
+      "title": "Women, girl, model",
+      "category": "Vintage",
+      "aesthetic": "Vintage",
+      "tags": [
+        "women",
+        "girl",
+        "model",
+        "clothing",
+        "top",
+        "fashion"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2023/10/16/05/01/women-8318437_640.jpg",
+      "alt": "Women, girl, model (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/women-girl-model-clothing-top-8318437/",
+      "creator": "36797040",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_2886783",
+      "title": "Clothing, body, female",
+      "category": "Casual Chic",
+      "aesthetic": "Casual College",
+      "tags": [
+        "clothing",
+        "body",
+        "female",
+        "fashion",
+        "glasses",
+        "buttons"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2017/10/25/02/45/clothing-2886783_640.jpg",
+      "alt": "Clothing, body, female (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/clothing-body-female-fashion-2886783/",
+      "creator": "MabelAmber",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_5205675",
+      "title": "Fashion, woman, clothes",
+      "category": "Vintage",
+      "aesthetic": "Vintage",
+      "tags": [
+        "fashion",
+        "woman",
+        "clothes",
+        "girl",
+        "model",
+        "style"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2020/05/22/14/59/fashion-5205675_640.jpg",
+      "alt": "Fashion, woman, clothes (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/fashion-woman-clothes-girl-model-5205675/",
+      "creator": "Engin_Akyurt",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_5312753",
+      "title": "Fashion, clothes, genre",
+      "category": "Summer Outfits",
+      "aesthetic": "Summer",
+      "tags": [
+        "fashion",
+        "clothes",
+        "genre",
+        "style",
+        "woman",
+        "girl"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2020/06/18/09/43/fashion-5312753_640.jpg",
+      "alt": "Fashion, clothes, genre (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/fashion-clothes-genre-style-woman-5312753/",
+      "creator": "Engin_Akyurt",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_6358828",
+      "title": "Girl, dress, fashion",
+      "category": "Minimal",
+      "aesthetic": "Minimalist",
+      "tags": [
+        "girl",
+        "dress",
+        "fashion",
+        "hat",
+        "style",
+        "portrait"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2021/06/23/13/54/girl-6358828_640.jpg",
+      "alt": "Girl, dress, fashion (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/girl-dress-fashion-hat-style-6358828/",
+      "creator": "Komarova_Anastasiya",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_6470145",
+      "title": "Woman, model, portrait",
+      "category": "Casual Chic",
+      "aesthetic": "Casual College",
+      "tags": [
+        "woman",
+        "model",
+        "portrait",
+        "pose",
+        "black glasses",
+        "style"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2021/07/16/07/23/woman-6470145_640.jpg",
+      "alt": "Woman, model, portrait (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/woman-model-portrait-pose-6470145/",
+      "creator": "TieuBaoTruong",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_2251089",
+      "title": "Handbags, fashion, editorial",
+      "category": "Casual Chic",
+      "aesthetic": "Casual College",
+      "tags": [
+        "handbags",
+        "fashion",
+        "editorial",
+        "woman",
+        "stylish",
+        "lady"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2017/04/22/11/17/handbags-2251089_640.jpg",
+      "alt": "Handbags, fashion, editorial (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/handbags-fashion-editorial-woman-2251089/",
+      "creator": "zannfauz",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_2590353",
+      "title": "Woman, nature, flower background",
+      "category": "Casual Chic",
+      "aesthetic": "Casual College",
+      "tags": [
+        "woman",
+        "nature",
+        "flower background",
+        "beautiful flowers",
+        "girl",
+        "model"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2017/08/06/08/40/woman-2590353_640.jpg",
+      "alt": "Woman, nature, flower background (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/woman-girl-model-fashion-scarf-2590353/",
+      "creator": "StockSnap",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_4104004",
+      "title": "Fashion, woman, pants",
+      "category": "Casual Chic",
+      "aesthetic": "Casual College",
+      "tags": [
+        "fashion",
+        "woman",
+        "pants",
+        "clothes",
+        "design",
+        "shoes"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2019/04/04/22/57/fashion-4104004_640.jpg",
+      "alt": "Fashion, woman, pants (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/fashion-woman-pants-clothes-design-4104004/",
+      "creator": "Engin_Akyurt",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_4563909",
+      "title": "Portrait, mood, woman",
+      "category": "Indo-Western",
+      "aesthetic": "Indian Indo Western",
+      "tags": [
+        "portrait",
+        "mood",
+        "woman",
+        "girl",
+        "female",
+        "beautiful"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2019/10/20/14/58/portrait-4563909_640.jpg",
+      "alt": "Portrait, mood, woman (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/portrait-mood-woman-girl-female-4563909/",
+      "creator": "Alpcem",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_3049012",
+      "title": "Boots, shoe, leather",
+      "category": "Indo-Western",
+      "aesthetic": "Indian Indo Western",
+      "tags": [
+        "boots",
+        "shoe",
+        "leather",
+        "fashion",
+        "foot",
+        "footwear"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2017/12/30/00/41/boots-3049012_640.png",
+      "alt": "Boots, shoe, leather (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/boots-shoe-leather-fashion-foot-3049012/",
+      "creator": "Momentmal",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_10321563",
+      "title": "Saree, traditional clothing, woman",
+      "category": "Indo-Western",
+      "aesthetic": "Indian Indo Western",
+      "tags": [
+        "saree",
+        "traditional clothing",
+        "woman",
+        "culture",
+        "indian fashion",
+        "portrait"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2026/06/09/02/38/02-38-24-740_640.jpg",
+      "alt": "Saree, traditional clothing, woman (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/saree-traditional-clothing-woman-10321563/",
+      "creator": "Aniklo",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_8407985",
+      "title": "Couple, friends, models",
+      "category": "Indo-Western",
+      "aesthetic": "Indian Indo Western",
+      "tags": [
+        "couple",
+        "friends",
+        "models",
+        "woman",
+        "man",
+        "clothes"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2023/11/23/12/41/couple-8407985_640.jpg",
+      "alt": "Couple, friends, models (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/couple-friends-models-woman-man-8407985/",
+      "creator": "AestheticJourney",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_8298204",
+      "title": "Woman, model, actress",
+      "category": "Indo-Western",
+      "aesthetic": "Indian Indo Western",
+      "tags": [
+        "woman",
+        "model",
+        "actress",
+        "style",
+        "make up",
+        "indian"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2023/10/06/12/35/woman-8298204_640.jpg",
+      "alt": "Woman, model, actress (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/woman-model-actress-style-make-up-8298204/",
+      "creator": "ganaonbhojpuri",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_8380758",
+      "title": "Woman, girl, shadow",
+      "category": "Indo-Western",
+      "aesthetic": "Indian Indo Western",
+      "tags": [
+        "woman",
+        "girl",
+        "shadow",
+        "old",
+        "iran",
+        "dark"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2023/11/11/08/23/woman-8380758_640.jpg",
+      "alt": "Woman, girl, shadow (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/woman-girl-shadow-old-iran-dark-8380758/",
+      "creator": "Shimabdinzade",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_10429180",
+      "title": "Dress, fashion, woman",
+      "category": "Indo-Western",
+      "aesthetic": "Indian Indo Western",
+      "tags": [
+        "dress",
+        "fashion",
+        "woman",
+        "lace",
+        "white",
+        "decorative"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2026/08/16/09/22/09-22-06-66_640.jpg",
+      "alt": "Dress, fashion, woman (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/dress-fashion-woman-lace-white-10429180/",
+      "creator": "Daniil_Kondrashin",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_7774554",
+      "title": "Vietnamese woman, outdoors, fashion",
+      "category": "Accessories",
+      "aesthetic": "Accessories Bags Shoes",
+      "tags": [
+        "vietnamese woman",
+        "outdoors",
+        "fashion",
+        "woman",
+        "nature",
+        "portrait"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2023/02/07/16/42/vietnamese-woman-7774554_640.jpg",
+      "alt": "Vietnamese woman, outdoors, fashion (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/vietnamese-woman-outdoors-fashion-7774554/",
+      "creator": "LuisSteven",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_3055841",
+      "title": "Woman, blond, make-up",
+      "category": "Accessories",
+      "aesthetic": "Accessories Bags Shoes",
+      "tags": [
+        "woman",
+        "blond",
+        "make-up",
+        "young",
+        "girl",
+        "portrait"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2018/01/02/09/47/woman-3055841_640.jpg",
+      "alt": "Woman, blond, make-up (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/woman-blond-make-up-young-girl-3055841/",
+      "creator": "Gromovataya",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_7323400",
+      "title": "Woman, casual, jeans",
+      "category": "Accessories",
+      "aesthetic": "Accessories Bags Shoes",
+      "tags": [
+        "woman",
+        "casual",
+        "jeans",
+        "shoulder bag",
+        "crossing",
+        "street"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2022/07/15/15/23/woman-7323400_640.jpg",
+      "alt": "Woman, casual, jeans (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/woman-casual-jeans-shoulder-bag-7323400/",
+      "creator": "Surprising_Media",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_9458521",
+      "title": "Woman, young, fashion",
+      "category": "Summer Outfits",
+      "aesthetic": "Summer",
+      "tags": [
+        "woman",
+        "young",
+        "fashion",
+        "sunglasses",
+        "purse",
+        "posing"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2025/03/10/06/50/woman-9458521_640.jpg",
+      "alt": "Woman, young, fashion (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/woman-young-fashion-sunglasses-9458521/",
+      "creator": "Surprising_Media",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_7288793",
+      "title": "Woman, basket, nature",
+      "category": "Summer Outfits",
+      "aesthetic": "Summer",
+      "tags": [
+        "woman",
+        "basket",
+        "nature",
+        "face",
+        "grass",
+        "fashionable"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2022/06/28/04/28/woman-7288793_640.jpg",
+      "alt": "Woman, basket, nature (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/woman-basket-face-grass-7288793/",
+      "creator": "TieuBaoTruong",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_5488498",
+      "title": "Ootd, fashion, outfit",
+      "category": "Summer Outfits",
+      "aesthetic": "Summer",
+      "tags": [
+        "ootd",
+        "fashion",
+        "outfit",
+        "outfit of the day",
+        "stylish",
+        "trendy"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2020/08/14/16/48/ootd-5488498_640.jpg",
+      "alt": "Ootd, fashion, outfit (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/ootd-fashion-outfit-5488498/",
+      "creator": "Omoda",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_7968362",
+      "title": "Woman, fashion, dress",
+      "category": "Summer Outfits",
+      "aesthetic": "Summer",
+      "tags": [
+        "woman",
+        "fashion",
+        "dress",
+        "hat",
+        "sunglasses",
+        "leaning"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2023/05/03/18/33/woman-7968362_640.jpg",
+      "alt": "Woman, fashion, dress (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/woman-fashion-dress-hat-sunglasses-7968362/",
+      "creator": "Surprising_Media",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_8229427",
+      "title": "Woman, subtle, shades",
+      "category": "Summer Outfits",
+      "aesthetic": "Summer",
+      "tags": [
+        "woman",
+        "subtle",
+        "shades",
+        "sunglasses",
+        "bag",
+        "phone"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2023/09/02/19/07/woman-8229427_640.jpg",
+      "alt": "Woman, subtle, shades (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/woman-subtle-shades-sunglasses-bag-8229427/",
+      "creator": "Surprising_Media",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_8251332",
+      "title": "Girl, blond, fashion",
+      "category": "Summer Outfits",
+      "aesthetic": "Summer",
+      "tags": [
+        "girl",
+        "blond",
+        "fashion",
+        "bag",
+        "dress",
+        "walking"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2023/09/13/17/00/girl-8251332_640.jpg",
+      "alt": "Girl, blond, fashion (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/girl-blond-fashion-bag-dress-8251332/",
+      "creator": "Surprising_Media",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_8832745",
+      "title": "Woman, young, dress",
+      "category": "Summer Outfits",
+      "aesthetic": "Summer",
+      "tags": [
+        "woman",
+        "young",
+        "dress",
+        "red",
+        "purse",
+        "sunglasses"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2024/06/16/06/19/woman-8832745_640.jpg",
+      "alt": "Woman, young, dress (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/woman-young-dress-red-purse-8832745/",
+      "creator": "Surprising_Media",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_5462896",
+      "title": "City, sunset, woman",
+      "category": "Summer Outfits",
+      "aesthetic": "Summer",
+      "tags": [
+        "city",
+        "sunset",
+        "woman",
+        "model",
+        "casual",
+        "pink"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2020/08/04/13/47/city-5462896_640.jpg",
+      "alt": "City, sunset, woman (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/city-sunset-woman-model-casual-5462896/",
+      "creator": "RingoStudio",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_8289721",
+      "title": "Woman, girl, skirt",
+      "category": "Summer Outfits",
+      "aesthetic": "Summer",
+      "tags": [
+        "woman",
+        "girl",
+        "skirt",
+        "young people",
+        "bag",
+        "walking"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2023/10/02/17/37/woman-8289721_640.jpg",
+      "alt": "Woman, girl, skirt (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/woman-girl-skirt-young-people-bag-8289721/",
+      "creator": "Surprising_Media",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_8137092",
+      "title": "Woman, lady, beauty",
+      "category": "Summer Outfits",
+      "aesthetic": "Summer",
+      "tags": [
+        "woman",
+        "lady",
+        "beauty",
+        "summer",
+        "style",
+        "fashion"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2023/07/19/14/22/woman-8137092_640.jpg",
+      "alt": "Woman, lady, beauty (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/woman-lady-beauty-summer-style-8137092/",
+      "creator": "Sunriseforever",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_8788004",
+      "title": "Woman, young, girlie",
+      "category": "Summer Outfits",
+      "aesthetic": "Summer",
+      "tags": [
+        "woman",
+        "young",
+        "girlie",
+        "blond",
+        "sunglasses",
+        "smartphone"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2024/05/26/03/12/woman-8788004_640.jpg",
+      "alt": "Woman, young, girlie (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/woman-young-girlie-blond-8788004/",
+      "creator": "Surprising_Media",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_7871105",
+      "title": "Woman, model, fashion",
+      "category": "Summer Outfits",
+      "aesthetic": "Summer",
+      "tags": [
+        "woman",
+        "model",
+        "fashion",
+        "posing",
+        "outdoors",
+        "door"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2023/03/23/04/43/woman-7871105_640.jpg",
+      "alt": "Woman, model, fashion (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/woman-model-fashion-posing-7871105/",
+      "creator": "Surprising_Media",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_7495397",
+      "title": "Woman, fashion, sunglasses",
+      "category": "Summer Outfits",
+      "aesthetic": "Summer",
+      "tags": [
+        "woman",
+        "fashion",
+        "sunglasses",
+        "posing",
+        "outdoor",
+        "building"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2022/10/03/09/16/woman-7495397_640.jpg",
+      "alt": "Woman, fashion, sunglasses (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/woman-fashion-sunglasses-posing-7495397/",
+      "creator": "Surprising_Media",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_8046200",
+      "title": "Skirt, shorts, summer",
+      "category": "Summer Outfits",
+      "aesthetic": "Summer",
+      "tags": [
+        "skirt",
+        "shorts",
+        "summer",
+        "season",
+        "leg",
+        "fit"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2023/06/07/04/30/skirt-8046200_640.jpg",
+      "alt": "Skirt, shorts, summer (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/skirt-shorts-summer-season-leg-8046200/",
+      "creator": "Engin_Akyurt",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_4448932",
+      "title": "Girls, girlfriends, friendship",
+      "category": "Summer Outfits",
+      "aesthetic": "Summer",
+      "tags": [
+        "girls",
+        "girlfriends",
+        "friendship",
+        "fashion",
+        "50s",
+        "dresses"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2019/09/03/08/17/girls-4448932_640.jpg",
+      "alt": "Girls, girlfriends, friendship (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/girls-girlfriends-friendship-4448932/",
+      "creator": "Sunriseforever",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_5488499",
+      "title": "Ootd, fashion, outfit",
+      "category": "Summer Outfits",
+      "aesthetic": "Summer",
+      "tags": [
+        "ootd",
+        "fashion",
+        "outfit",
+        "outfit of the day",
+        "stylish",
+        "trendy"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2020/08/14/16/48/ootd-5488499_640.jpg",
+      "alt": "Ootd, fashion, outfit (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/ootd-fashion-outfit-5488499/",
+      "creator": "Omoda",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_2766734",
+      "title": "Fashion, girl, model",
+      "category": "Minimal",
+      "aesthetic": "Minimalist",
+      "tags": [
+        "fashion",
+        "girl",
+        "model",
+        "woman",
+        "cute",
+        "fashion girl"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2017/09/19/21/37/fashion-2766734_640.jpg",
+      "alt": "Fashion, girl, model (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/fashion-girl-model-woman-cute-2766734/",
+      "creator": "VladBitte",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_10275718",
+      "title": "Woman, fashion, style",
+      "category": "Minimal",
+      "aesthetic": "Minimalist",
+      "tags": [
+        "woman",
+        "fashion",
+        "style",
+        "model",
+        "posing",
+        "femininity"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2026/05/12/13/50/13-50-04-242_640.jpg",
+      "alt": "Woman, fashion, style (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/woman-fashion-style-model-posing-10275718/",
+      "creator": "Sunriseforever",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_2382231",
+      "title": "Young woman, photosession, moscow city",
+      "category": "Minimal",
+      "aesthetic": "Minimalist",
+      "tags": [
+        "young woman",
+        "photosession",
+        "moscow city",
+        "a bag",
+        "overalls",
+        "sneakers"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2017/06/08/02/14/girl-2382231_640.jpg",
+      "alt": "Young woman, photosession, moscow city (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/young-woman-photosession-moscow-city-2382231/",
+      "creator": "xusenru",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_10452822",
+      "title": "Woman, flower background, flower wallpaper",
+      "category": "Minimal",
+      "aesthetic": "Minimalist",
+      "tags": [
+        "woman",
+        "flower background",
+        "flower wallpaper",
+        "nature",
+        "pink-dress",
+        "black-background"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2026/08/31/13/47/13-47-43-184_640.jpg",
+      "alt": "Woman, flower background, flower wallpaper (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/woman-pink-dress-black-background-10452822/",
+      "creator": "Sunriseforever",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_8370211",
+      "title": "Woman, young people, girl",
+      "category": "Y2K",
+      "aesthetic": "Y2K",
+      "tags": [
+        "woman",
+        "young people",
+        "girl",
+        "fashion",
+        "hat",
+        "walking"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2023/11/06/18/29/woman-8370211_640.jpg",
+      "alt": "Woman, young people, girl (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/woman-young-people-girl-fashion-8370211/",
+      "creator": "Surprising_Media",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_8130175",
+      "title": "Girls, fashion, nature",
+      "category": "Summer Outfits",
+      "aesthetic": "Summer",
+      "tags": [
+        "girls",
+        "fashion",
+        "nature",
+        "walking",
+        "the street",
+        "promenade"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2023/07/16/07/02/girls-8130175_640.jpg",
+      "alt": "Girls, fashion, nature (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/girls-fashion-walking-the-street-8130175/",
+      "creator": "Surprising_Media",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_9476524",
+      "title": "Woman, young, fashion",
+      "category": "Summer Outfits",
+      "aesthetic": "Summer",
+      "tags": [
+        "woman",
+        "young",
+        "fashion",
+        "sneakers",
+        "sunglasses",
+        "purse"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2025/03/17/17/55/woman-9476524_640.jpg",
+      "alt": "Woman, young, fashion (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/woman-young-fashion-sneakers-9476524/",
+      "creator": "Surprising_Media",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_5849882",
+      "title": "Woman, fashion, dress",
+      "category": "Streetwear",
+      "aesthetic": "Grunge",
+      "tags": [
+        "woman",
+        "fashion",
+        "dress",
+        "black dress",
+        "girl",
+        "female"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2020/12/21/13/00/woman-5849882_640.jpg",
+      "alt": "Woman, fashion, dress (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/woman-fashion-dress-black-dress-5849882/",
+      "creator": "antoniojroficial",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_5849878",
+      "title": "Woman, fashion, dress",
+      "category": "Streetwear",
+      "aesthetic": "Grunge",
+      "tags": [
+        "woman",
+        "fashion",
+        "dress",
+        "black dress",
+        "girl",
+        "female"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2020/12/21/12/59/woman-5849878_640.jpg",
+      "alt": "Woman, fashion, dress (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/woman-fashion-dress-black-dress-5849878/",
+      "creator": "antoniojroficial",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_7892474",
+      "title": "Alcove, dress, pareo",
+      "category": "Summer Outfits",
+      "aesthetic": "Summer",
+      "tags": [
+        "alcove",
+        "dress",
+        "pareo",
+        "nature",
+        "caribbean",
+        "ocean"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2023/04/01/14/37/alcove-7892474_640.jpg",
+      "alt": "Alcove, dress, pareo (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/alcove-dress-pareo-caribbean-ocean-7892474/",
+      "creator": "Sunriseforever",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_7439490",
+      "title": "Ladies, happy, walking",
+      "category": "Vintage",
+      "aesthetic": "Vintage",
+      "tags": [
+        "ladies",
+        "happy",
+        "walking",
+        "park",
+        "outdoor",
+        "girls"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2022/09/07/20/01/ladies-7439490_640.jpg",
+      "alt": "Ladies, happy, walking (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/ladies-happy-walking-park-outdoor-7439490/",
+      "creator": "Surprising_Media",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_8259129",
+      "title": "Girls, fashion, happy",
+      "category": "Summer Outfits",
+      "aesthetic": "Summer",
+      "tags": [
+        "girls",
+        "fashion",
+        "happy",
+        "looking",
+        "outdoor",
+        "urban"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2023/09/17/18/26/girls-8259129_640.jpg",
+      "alt": "Girls, fashion, happy (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/girls-fashion-happy-looking-8259129/",
+      "creator": "Surprising_Media",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_8137043",
+      "title": "Woman, girl, fashion",
+      "category": "Summer Outfits",
+      "aesthetic": "Summer",
+      "tags": [
+        "woman",
+        "girl",
+        "fashion",
+        "casual",
+        "smartphone",
+        "sunglasses"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2023/07/19/14/08/woman-8137043_640.jpg",
+      "alt": "Woman, girl, fashion (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/woman-girl-fashion-casual-8137043/",
+      "creator": "Surprising_Media",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_7185383",
+      "title": "Woman, portrait, cow girl",
+      "category": "Indo-Western",
+      "aesthetic": "Indian Indo Western",
+      "tags": [
+        "woman",
+        "portrait",
+        "cow girl",
+        "outdoors",
+        "fashion"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2022/05/09/18/56/woman-7185383_640.jpg",
+      "alt": "Woman, portrait, cow girl (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/woman-portrait-cow-girl-outdoors-7185383/",
+      "creator": "akbarnemati",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_9849748",
+      "title": "Girl, portrait, woman",
+      "category": "Accessories",
+      "aesthetic": "Accessories Bags Shoes",
+      "tags": [
+        "girl",
+        "portrait",
+        "woman",
+        "model",
+        "pose",
+        "iran"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2025/09/23/05/50/girl-9849748_640.jpg",
+      "alt": "Girl, portrait, woman (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/girl-portrait-woman-model-pose-9849748/",
+      "creator": "Shimabdinzade",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_9027293",
+      "title": "Woman, young, bag",
+      "category": "Summer Outfits",
+      "aesthetic": "Summer",
+      "tags": [
+        "woman",
+        "young",
+        "bag",
+        "casual",
+        "glasses",
+        "happy"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2024/09/06/10/58/woman-9027293_640.jpg",
+      "alt": "Woman, young, bag (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/woman-young-bag-casual-glasses-9027293/",
+      "creator": "Surprising_Media",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_9019592",
+      "title": "Ai generated, woman, model",
+      "category": "Summer Outfits",
+      "aesthetic": "Summer",
+      "tags": [
+        "ai generated",
+        "woman",
+        "model",
+        "female",
+        "sunglasses",
+        "style"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2024/09/03/16/16/ai-generated-9019592_640.jpg",
+      "alt": "Ai generated, woman, model (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/ai-generated-woman-model-female-9019592/",
+      "creator": "farhadali350",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_7314351",
+      "title": "Woman, blond, slender",
+      "category": "Summer Outfits",
+      "aesthetic": "Summer",
+      "tags": [
+        "woman",
+        "blond",
+        "slender",
+        "boots",
+        "sunglasses",
+        "earbuds"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2022/07/11/07/34/woman-7314351_640.jpg",
+      "alt": "Woman, blond, slender (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/woman-blond-slender-boots-7314351/",
+      "creator": "Surprising_Media",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_7340451",
+      "title": "Girls, casual, walking",
+      "category": "Summer Outfits",
+      "aesthetic": "Summer",
+      "tags": [
+        "girls",
+        "casual",
+        "walking",
+        "flowers",
+        "fashion",
+        "women"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2022/07/23/18/52/girls-7340451_640.jpg",
+      "alt": "Girls, casual, walking (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/girls-casual-walking-flowers-7340451/",
+      "creator": "Surprising_Media",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_9488077",
+      "title": "Woman, fashion, boots",
+      "category": "Minimal",
+      "aesthetic": "Minimalist",
+      "tags": [
+        "woman",
+        "fashion",
+        "boots",
+        "purse",
+        "leaning",
+        "overview"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2025/03/23/05/08/woman-9488077_640.jpg",
+      "alt": "Woman, fashion, boots (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/woman-fashion-boots-purse-leaning-9488077/",
+      "creator": "Surprising_Media",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_7137445",
+      "title": "Woman, fashion, phone call",
+      "category": "Casual Chic",
+      "aesthetic": "Casual College",
+      "tags": [
+        "woman",
+        "fashion",
+        "phone call",
+        "the street",
+        "outdoor",
+        "urban"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2022/04/17/06/02/woman-7137445_640.jpg",
+      "alt": "Woman, fashion, phone call (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/woman-fashion-phone-call-the-street-7137445/",
+      "creator": "Icsilviu",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_10000329",
+      "title": "Bag, leather, purse",
+      "category": "Accessories",
+      "aesthetic": "Accessories Bags Shoes",
+      "tags": [
+        "bag",
+        "leather",
+        "purse",
+        "woman",
+        "jeans",
+        "fashion"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2025/12/07/13/46/13-46-50-834_640.jpg",
+      "alt": "Bag, leather, purse (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/bag-leather-purse-woman-jeans-10000329/",
+      "creator": "SolaceLeather",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_8699147",
+      "title": "Woman, young, smartphone",
+      "category": "Summer Outfits",
+      "aesthetic": "Summer",
+      "tags": [
+        "woman",
+        "young",
+        "smartphone",
+        "purse",
+        "walking",
+        "street"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2024/04/16/06/13/woman-8699147_640.jpg",
+      "alt": "Woman, young, smartphone (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/woman-young-smartphone-purse-8699147/",
+      "creator": "Surprising_Media",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_5161482",
+      "title": "Young woman, clothes, black",
+      "category": "Streetwear",
+      "aesthetic": "Grunge",
+      "tags": [
+        "young woman",
+        "clothes",
+        "black",
+        "fashion",
+        "style",
+        "pose"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2020/05/12/06/31/girl-5161482_640.jpg",
+      "alt": "Young woman, clothes, black (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/young-woman-clothes-black-fashion-5161482/",
+      "creator": "SAVA86",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_5623207",
+      "title": "Girl, portrait, model",
+      "category": "Summer Outfits",
+      "aesthetic": "Summer",
+      "tags": [
+        "girl",
+        "portrait",
+        "model",
+        "blonde",
+        "caucasian",
+        "woman"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2020/10/03/10/56/girl-5623207_640.jpg",
+      "alt": "Girl, portrait, model (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/girl-portrait-model-blonde-5623207/",
+      "creator": "ZigmarsBerzins",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_10318918",
+      "title": "Fashion, model, woman",
+      "category": "Minimal",
+      "aesthetic": "Minimalist",
+      "tags": [
+        "fashion",
+        "model",
+        "woman",
+        "beauty",
+        "evening gown",
+        "high heels"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2026/06/07/15/00/15-00-40-835_640.jpg",
+      "alt": "Fashion, model, woman (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/fashion-model-woman-beauty-10318918/",
+      "creator": "olaszkolda",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_1746596",
+      "title": "Fashion show, fashion, catwalk",
+      "category": "Minimal",
+      "aesthetic": "Minimalist",
+      "tags": [
+        "fashion show",
+        "fashion",
+        "catwalk",
+        "model",
+        "female",
+        "style"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2016/10/16/23/34/fashion-show-1746596_640.jpg",
+      "alt": "Fashion show, fashion, catwalk (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/fashion-show-fashion-catwalk-model-1746596/",
+      "creator": "AhmadArdity",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_947896",
+      "title": "Boot, red, shoes",
+      "category": "Streetwear",
+      "aesthetic": "Grunge",
+      "tags": [
+        "boot",
+        "red",
+        "shoes",
+        "fashion",
+        "shoe",
+        "rubber"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2015/09/20/02/08/boot-947896_640.jpg",
+      "alt": "Boot, red, shoes (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/boot-red-shoes-fashion-shoe-947896/",
+      "creator": "insidehenderson",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_5188040",
+      "title": "Dress, bow, young woman",
+      "category": "Streetwear",
+      "aesthetic": "Grunge",
+      "tags": [
+        "dress",
+        "bow",
+        "young woman",
+        "woman",
+        "metal",
+        "iron"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2020/05/18/19/05/dress-5188040_640.jpg",
+      "alt": "Dress, bow, young woman (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/dress-bow-young-woman-woman-metal-5188040/",
+      "creator": "Sunriseforever",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_9487342",
+      "title": "Woman, fashion, hat",
+      "category": "Indo-Western",
+      "aesthetic": "Indian Indo Western",
+      "tags": [
+        "woman",
+        "fashion",
+        "hat",
+        "sunglasses",
+        "phone",
+        "to you"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2025/03/22/18/57/woman-9487342_640.jpg",
+      "alt": "Woman, fashion, hat (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/woman-fashion-hat-sunglasses-phone-9487342/",
+      "creator": "Surprising_Media",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_9222688",
+      "title": "Woman, fashion, sunglasses",
+      "category": "Y2K",
+      "aesthetic": "Y2K",
+      "tags": [
+        "woman",
+        "fashion",
+        "sunglasses",
+        "girl",
+        "young",
+        "bags"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2024/11/25/06/30/woman-9222688_640.jpg",
+      "alt": "Woman, fashion, sunglasses (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/woman-fashion-sunglasses-girl-9222688/",
+      "creator": "Surprising_Media",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_6779212",
+      "title": "Woman, fashion, portrait",
+      "category": "Minimal",
+      "aesthetic": "Minimalist",
+      "tags": [
+        "woman",
+        "fashion",
+        "portrait",
+        "suit",
+        "pretty",
+        "girl"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2021/11/08/14/12/woman-6779212_640.jpg",
+      "alt": "Woman, fashion, portrait (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/woman-fashion-portrait-suit-pretty-6779212/",
+      "creator": "kieuminhduc1527",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "id": "pixabay_10350092",
+      "title": "Fashion, nature, jacket",
+      "category": "Accessories",
+      "aesthetic": "Accessories Bags Shoes",
+      "tags": [
+        "fashion",
+        "nature",
+        "jacket",
+        "gloves",
+        "colorful",
+        "necklace"
+      ],
+      "image": "https://cdn.pixabay.com/photo/2026/06/25/18/27/18-27-27-493_640.jpg",
+      "alt": "Fashion, nature, jacket (photo from Pixabay)",
+      "source": "Pixabay",
+      "sourceUrl": "https://pixabay.com/photos/fashion-jacket-gloves-colorful-10350092/",
+      "creator": "em0rix",
+      "width": 640,
+      "height": 800
+    }
+  ],
+  "news": [
+    {
+      "title": "The Democratisation of Jewellery",
+      "source": "The Business of Fashion",
+      "url": "https://www.businessoffashion.com/articles/luxury/the-democratisation-of-jewellery/",
+      "category": "Designers & Brands",
+      "collectedAt": "2026-12-11T10:34:13.024046+00:00"
+    },
+    {
+      "title": "Must Read: The Met Announces Co-Chairs for Spring 2027 Met Gala, Estée Lauder and Puig Compete for Lead in Prestige Fragrance",
+      "source": "Fashionista",
+      "url": "https://fashionista.com/2026/12/met-gala-spring-2027-co-chairs-announcement",
+      "category": "Designers & Brands",
+      "collectedAt": "2026-12-11T10:34:12.822689+00:00"
+    },
+    {
+      "title": "Beauty Dealmakers Are Done Overpaying For Hype. What’s Next?",
+      "source": "Vogue",
+      "url": "https://www.vogue.com/article/beauty-dealmakers-are-done-overpaying-for-hype-whats-next",
+      "category": "Designers & Brands",
+      "collectedAt": "2026-12-11T10:34:12.190036+00:00"
+    },
+    {
+      "title": "How Coach Connects With Gen Z",
+      "source": "The Business of Fashion",
+      "url": "https://www.businessoffashion.com/articles/retail/the-state-of-fashion-2027-report-coach-interview-joon-silverstein/",
+      "category": "Designers & Brands",
+      "collectedAt": "2026-12-11T10:34:13.024046+00:00"
+    },
+    {
+      "title": "Jason Hyde: A Jewelry Brand That Uses Recycled Ocean Plastic",
+      "source": "Fashionista",
+      "url": "https://fashionista.com/2026/12/jason-hyde-jewelry-brand",
+      "category": "Designers & Brands",
+      "collectedAt": "2026-12-11T10:34:12.822689+00:00"
+    },
+    {
+      "title": "The Vogue Business Beauty Trend Tracker",
+      "source": "Vogue",
+      "url": "https://www.vogue.com/article/the-vogue-business-beauty-tracker",
+      "category": "Fashion Trends",
+      "collectedAt": "2026-12-11T10:34:12.190036+00:00"
+    },
+    {
+      "title": "The Key to Winning Over Gen Z in 2027: ‘Little Luxuries’",
+      "source": "The Business of Fashion",
+      "url": "https://www.businessoffashion.com/articles/retail/the-state-of-fashion-2027-report-gen-z-little-luxuries-resale/",
+      "category": "Designers & Brands",
+      "collectedAt": "2026-12-11T10:34:13.024046+00:00"
+    },
+    {
+      "title": "How to Build a Beauty Brand That Stands Out in a Crowded Market (Best of 2026)",
+      "source": "Fashionista",
+      "url": "https://fashionista.com/2026/12/how-to-build-a-beauty-brand-to-stand-out-2",
+      "category": "Designers & Brands",
+      "collectedAt": "2026-12-11T10:34:12.822689+00:00"
+    },
+    {
+      "title": "Lily Collins Is Ending Her ‘Emily in Paris’ Run With a Bang",
+      "source": "Vogue",
+      "url": "https://www.vogue.com/article/lily-collins-final-season-emily-in-paris-fashions",
+      "category": "Fashion Trends",
+      "collectedAt": "2026-12-11T10:34:12.190036+00:00"
+    },
+    {
+      "title": "Buyer of Diana’s ‘Revenge Dress’ That Sold at Auction for $7.2 Million Revealed",
+      "source": "The Business of Fashion",
+      "url": "https://www.businessoffashion.com/news/news-analysis/buyer-of-dianas-revenge-dress-that-sold-at-auction-for-72-million-revealed/",
+      "category": "Accessories & Products",
+      "collectedAt": "2026-12-11T10:34:13.024046+00:00"
+    },
+    {
+      "title": "Will Fashion Ever Really Get on Board With Wearable Tech? (Best of 2026)",
+      "source": "Fashionista",
+      "url": "https://fashionista.com/2026/12/wearable-tech-fashion-devices-business-future-2",
+      "category": "Other",
+      "collectedAt": "2026-12-11T10:34:12.822689+00:00"
+    },
+    {
+      "title": "Anna Sui’s First Job in Fashion",
+      "source": "Vogue",
+      "url": "https://www.vogue.com/article/anna-suis-first-job-in-fashion",
+      "category": "Designers & Brands",
+      "collectedAt": "2026-12-11T10:34:12.190036+00:00"
+    },
+    {
+      "title": "The Art and Science of Brand Building Today",
+      "source": "The Business of Fashion",
+      "url": "https://www.businessoffashion.com/articles/beauty/the-art-and-science-of-brand-building-today/",
+      "category": "Designers & Brands",
+      "collectedAt": "2026-12-11T10:34:13.024046+00:00"
+    },
+    {
+      "title": "Inside Sam Fine's Approach to Celebrity Makeup and an Evolving Beauty Industry",
+      "source": "Fashionista",
+      "url": "https://fashionista.com/2026/12/sam-fine-makeup-artist-interview",
+      "category": "Fashion Trends",
+      "collectedAt": "2026-12-11T10:34:12.822689+00:00"
+    },
+    {
+      "title": "How Charlotte Mensah Celebrates 40 Years in Business",
+      "source": "Vogue",
+      "url": "https://www.vogue.com/article/how-charlotte-mensah-celebrates-40-years-in-business",
+      "category": "Fashion Business",
+      "collectedAt": "2026-12-11T10:34:12.190036+00:00"
+    },
+    {
+      "title": "Watches of Switzerland Optimistic as Jewellery Sales Boost Revenue",
+      "source": "The Business of Fashion",
+      "url": "https://www.businessoffashion.com/news/luxury/watches-of-switzerland-optimistic-as-jewellery-sales-boost-revenue/",
+      "category": "Fashion Business",
+      "collectedAt": "2026-12-11T10:34:13.024046+00:00"
+    },
+    {
+      "title": "Must Read: How Consumers Will Spend in 2027, Why Founders Feel Pressure To Become Influencers",
+      "source": "Fashionista",
+      "url": "https://fashionista.com/2026/12/how-consumers-will-spend-in-2027",
+      "category": "Accessories & Products",
+      "collectedAt": "2026-12-11T10:34:12.822689+00:00"
+    },
+    {
+      "title": "What the Ultra-Rich Want for the Holidays",
+      "source": "Vogue",
+      "url": "https://www.vogue.com/article/what-the-ultra-rich-want-for-the-holidays",
+      "category": "Other",
+      "collectedAt": "2026-12-11T10:34:12.190036+00:00"
+    },
+    {
+      "title": "Margot Robbie and Jacob Elordi Among 2027 Met Gala Co-Chairs",
+      "source": "The Business of Fashion",
+      "url": "https://www.businessoffashion.com/news/media/margot-robbie-jacob-elordi-met-gala-co-chairs/",
+      "category": "Other",
+      "collectedAt": "2026-12-11T10:34:13.024046+00:00"
+    },
+    {
+      "title": "In Season: A 'Pregnancy-Safe' Skin-Care Brand Founded by Two Moms",
+      "source": "Fashionista",
+      "url": "https://fashionista.com/2026/12/in-season-skin-care-brand",
+      "category": "Fashion Trends",
+      "collectedAt": "2026-12-11T10:34:12.822689+00:00"
+    },
+    {
+      "title": "Icons Only: Everything You Missed from the Star-Studded NBC100: The Live Celebration",
+      "source": "Vogue",
+      "url": "https://www.vogue.com/slideshow/nbc100-the-live-celebration-best-moments",
+      "category": "Other",
+      "collectedAt": "2026-12-11T10:34:12.190036+00:00"
+    },
+    {
+      "title": "Another Day, Another Fashion Event",
+      "source": "The Business of Fashion",
+      "url": "https://www.businessoffashion.com/articles/marketing-pr/another-day-another-fashion-event/",
+      "category": "Designers & Brands",
+      "collectedAt": "2026-12-11T10:34:13.024046+00:00"
+    },
+    {
+      "title": "Why Indie Beauty and Wellness Brands Are Betting on In-Person Consumer Events (Best of 2026)",
+      "source": "Fashionista",
+      "url": "https://fashionista.com/2026/12/canyon-ranch-beauty-wellness-events-brand-partnerships-2",
+      "category": "Designers & Brands",
+      "collectedAt": "2026-12-11T10:34:12.822689+00:00"
+    },
+    {
+      "title": "From Lustrous Black to Spotted & Dotted—6 Ways to Style the Pony Hair Coat",
+      "source": "Vogue",
+      "url": "https://www.vogue.com/article/how-to-style-the-pony-hair-coat",
+      "category": "Fashion Trends",
+      "collectedAt": "2026-12-11T10:34:12.190036+00:00"
+    },
+    {
+      "title": "Birkenstock Sees Slower Growth on Weak Demand for Boston Clog",
+      "source": "The Business of Fashion",
+      "url": "https://www.businessoffashion.com/news/retail/birkenstock-sees-slower-growth-on-weak-demand-for-boston-clog/",
+      "category": "Fashion Trends",
+      "collectedAt": "2026-12-11T10:34:13.024046+00:00"
+    },
+    {
+      "title": "Secondhand Jacquemus Bags Are Now Selling for More Than Retail",
+      "source": "Fashionista",
+      "url": "https://fashionista.com/2026/12/rebag-2026-clair-report-luxury-handbags-resale-trends",
+      "category": "Designers & Brands",
+      "collectedAt": "2026-12-11T10:34:12.822689+00:00"
+    },
+    {
+      "title": "Forget The Clean Girl, Flirty Ponytails Are In For Holiday 2026",
+      "source": "Vogue",
+      "url": "https://www.vogue.com/article/flirty-ponytails-emma-stone-12-10-2026",
+      "category": "Other",
+      "collectedAt": "2026-12-11T10:34:12.190036+00:00"
+    },
+    {
+      "title": "How Eyelid Surgery Became the New Nose Job",
+      "source": "The Business of Fashion",
+      "url": "https://www.businessoffashion.com/articles/beauty/blepharoplasty-eyelid-surgery-facial-plastic-trrends/",
+      "category": "Designers & Brands",
+      "collectedAt": "2026-12-11T10:34:13.024046+00:00"
+    },
+    {
+      "title": "What Will It Take for African Fashion to Reach Its Global Potential? (Best of 2026)",
+      "source": "Fashionista",
+      "url": "https://fashionista.com/2026/12/african-fashion-global-expansion-strategy-obstacles-2",
+      "category": "Designers & Brands",
+      "collectedAt": "2026-12-11T10:34:12.822689+00:00"
+    },
+    {
+      "title": "In Sandra Hüller’s ‘Rose,’ the Clothes Make the Man",
+      "source": "Vogue",
+      "url": "https://www.vogue.com/article/rose-sandra-huller-costumes",
+      "category": "Designers & Brands",
+      "collectedAt": "2026-12-11T10:34:12.190036+00:00"
+    },
+    {
+      "title": "Louis Vuitton Bets on Hong Kong Megastore to Revive China Sales",
+      "source": "The Business of Fashion",
+      "url": "https://www.businessoffashion.com/news/luxury/louis-vuitton-bets-on-hong-kong-megastore-to-revive-china-sales/",
+      "category": "Fashion Business",
+      "collectedAt": "2026-12-11T10:34:13.024046+00:00"
+    },
+    {
+      "title": "The One Cosmetic Treatment This Beverly Hills Plastic Surgeon Would Never Get",
+      "source": "Fashionista",
+      "url": "https://fashionista.com/2026/12/dr-deepak-dugar-interview",
+      "category": "Other",
+      "collectedAt": "2026-12-11T10:34:12.822689+00:00"
+    },
+    {
+      "title": "Chanel and Coach Agree—Fellini Café Is Where They Want to Grab a Cup of Coffee",
+      "source": "Vogue",
+      "url": "https://www.vogue.com/article/fellini-cafe-franco-noriega",
+      "category": "Other",
+      "collectedAt": "2026-12-11T10:34:12.190036+00:00"
+    },
+    {
+      "title": "Report: L’Oréal to Cut Jobs at Urban Decay, Youth to the People",
+      "source": "The Business of Fashion",
+      "url": "https://www.businessoffashion.com/news/beauty/loreal-to-cut-jobs-at-urban-decay-youth-to-the-people/",
+      "category": "Designers & Brands",
+      "collectedAt": "2026-12-11T10:34:13.024046+00:00"
+    },
+    {
+      "title": "Atalos Is Hiring A Content Assistant In New York, NY (Part-Time, Paid)",
+      "source": "Fashionista",
+      "url": "https://fashionista.com/2026/12/atalos-is-hiring-a-content-assistant-in-new-york-ny-part-time-paid",
+      "category": "Designers & Brands",
+      "collectedAt": "2026-12-11T10:34:12.822689+00:00"
+    },
+    {
+      "title": "9 Best Blush Tints for Long-Lasting, Stain-Like Color",
+      "source": "Vogue",
+      "url": "https://www.vogue.com/article/blush-tints",
+      "category": "Fashion Trends",
+      "collectedAt": "2026-12-11T10:34:12.190036+00:00"
+    },
+    {
+      "title": "Has Beauty Turned Menopause Into a Marketing Gimmick?",
+      "source": "The Business of Fashion",
+      "url": "https://www.businessoffashion.com/podcasts/beauty/has-beauty-turned-menopause-into-a-marketing-gimmick/",
+      "category": "Fashion Business",
+      "collectedAt": "2026-12-11T10:34:13.024046+00:00"
+    },
+    {
+      "title": "Why Home Fragrance Is the Season’s Most Stylish Accessory",
+      "source": "Fashionista",
+      "url": "https://fashionista.com/2026/12/why-home-fragrance-is-the-seasons-most-stylish-accessory",
+      "category": "Fashion Trends",
+      "collectedAt": "2026-12-11T10:34:12.822689+00:00"
+    },
+    {
+      "title": "Proof That Fashion Was Space-Obsessed Before NASA’s New Telescope",
+      "source": "Vogue",
+      "url": "https://www.vogue.com/article/the-best-space-inspired-looks-from-the-runway",
+      "category": "Runway & Fashion Weeks",
+      "collectedAt": "2026-12-11T10:34:12.190036+00:00"
+    },
+    {
+      "title": "Top Retailers Sold Real Ostrich Feathers Labelled as Fake, Investigation Finds",
+      "source": "The Business of Fashion",
+      "url": "https://www.businessoffashion.com/news/sustainability/top-retailers-sold-real-ostrich-feathers-labelled-as-fake-investigation-finds/",
+      "category": "Fashion Business",
+      "collectedAt": "2026-12-11T10:34:13.024046+00:00"
+    },
+    {
+      "title": "Ferreyra Marini: A Luxury Handbag Brand Merging Italian Craft With Architectural Design",
+      "source": "Fashionista",
+      "url": "https://fashionista.com/2026/12/ferreyra-marini-handbag-brand",
+      "category": "Accessories & Products",
+      "collectedAt": "2026-12-11T10:34:12.822689+00:00"
+    },
+    {
+      "title": "Adam Lippes Pre-Fall 2027",
+      "source": "Vogue",
+      "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/adam-lippes",
+      "category": "Runway & Fashion Weeks",
+      "collectedAt": "2026-12-11T10:34:12.190036+00:00"
+    },
+    {
+      "title": "BoF Professional Masterclass | How To Win on TikTok Shop and Beyond",
+      "source": "The Business of Fashion",
+      "url": "https://www.businessoffashion.com/events/beauty/bof-professional-masterclass-how-to-win-on-tiktok-shop-and-beyond/",
+      "category": "Other",
+      "collectedAt": "2026-12-11T10:34:13.024046+00:00"
+    },
+    {
+      "title": "House Of PR Is Seeking SS27 Fashion PR Interns For NYC And LOS ANGELES Offices",
+      "source": "Fashionista",
+      "url": "https://fashionista.com/2026/12/house-of-pr-is-seeking-ss27-fashion-pr-interns-for-nyc-and-los-angeles-offices",
+      "category": "Designers & Brands",
+      "collectedAt": "2026-12-11T10:34:12.822689+00:00"
+    },
+    {
+      "title": "10 Best Korean Serums For Achieving Dewy, Clear Glass Skin",
+      "source": "Vogue",
+      "url": "https://www.vogue.com/article/korean-serums-to-know",
+      "category": "Other",
+      "collectedAt": "2026-12-11T10:34:12.190036+00:00"
+    },
+    {
+      "title": "Frasers Group Sees Record Profit, Mulls Property Spinoff",
+      "source": "The Business of Fashion",
+      "url": "https://www.businessoffashion.com/news/retail/frasers-group-sees-record-profit-mulls-property-spinoff/",
+      "category": "Fashion Business",
+      "collectedAt": "2026-12-11T10:34:13.024046+00:00"
+    },
+    {
+      "title": "Must Read: Marubeni Buys Majority Stake in Kitsch, Bangladesh Garment Workers Face Dismissals",
+      "source": "Fashionista",
+      "url": "https://fashionista.com/2026/12/marubeni-buys-majority-stake-in-kitsch",
+      "category": "Other",
+      "collectedAt": "2026-12-11T10:34:12.822689+00:00"
+    },
+    {
+      "title": "30 Thoughts I Had About Episode 1 of Netflix’s ‘The Murder of JonBenét Ramsey’",
+      "source": "Vogue",
+      "url": "https://www.vogue.com/article/30-thoughts-i-had-episode-1-the-murder-of-jonbenet-ramsey-netflix",
+      "category": "Other",
+      "collectedAt": "2026-12-11T10:34:12.190036+00:00"
+    },
+    {
+      "title": "How to Turn Sporting Moments Into Fashion Demand",
+      "source": "The Business of Fashion",
+      "url": "https://www.businessoffashion.com/articles/e-commerce/how-to-turn-sporting-moments-into-fashion-demand/",
+      "category": "Designers & Brands",
+      "collectedAt": "2026-12-11T10:34:13.024046+00:00"
+    },
+    {
+      "title": "Meet 'Zombie Cells,' Longevity Skin Care’s Latest Frontier",
+      "source": "Fashionista",
+      "url": "https://fashionista.com/2026/12/zombie-cells-senescent-cells-anti-aging-skin-care",
+      "category": "Designers & Brands",
+      "collectedAt": "2026-12-11T10:34:12.822689+00:00"
+    },
+    {
+      "title": "My Packing Style: Designer Suzie Kondi",
+      "source": "Vogue",
+      "url": "https://www.vogue.com/article/packing-style-suzie-kondi",
+      "category": "Designers & Brands",
+      "collectedAt": "2026-12-11T10:34:12.190036+00:00"
+    },
+    {
+      "title": "Can Authentic Brands Group Be ‘LVMH for Everybody Else’?",
+      "source": "The Business of Fashion",
+      "url": "https://www.businessoffashion.com/articles/retail/the-state-of-fashion-2027-report-authentic-brands-group-interview-jamie-salter/",
+      "category": "Fashion Business",
+      "collectedAt": "2026-12-11T10:34:13.024046+00:00"
+    },
+    {
+      "title": "Must Read: Kering Acquires Minority Stake in Willy Chavarria, How Extreme Winter Weather Impacts Garment Workers",
+      "source": "Fashionista",
+      "url": "https://fashionista.com/2026/12/kering-acquires-minority-stake-willy-chavarria",
+      "category": "Other",
+      "collectedAt": "2026-12-11T10:34:12.822689+00:00"
+    },
+    {
+      "title": "From Oprah Winfrey to Jennifer Lopez, the Stars Aligned for a B Celebration at Chateau Marmont",
+      "source": "Vogue",
+      "url": "https://www.vogue.com/slideshow/brunello-cucinelli-dinner-chateau-marmont",
+      "category": "Other",
+      "collectedAt": "2026-12-11T10:34:12.190036+00:00"
+    },
+    {
+      "title": "What Fashion Investors Want in 2027",
+      "source": "The Business of Fashion",
+      "url": "https://www.businessoffashion.com/articles/retail/the-state-of-fashion-2027-report-fashion-brand-licensing-minority-stakes/",
+      "category": "Designers & Brands",
+      "collectedAt": "2026-12-11T10:34:13.024046+00:00"
+    },
+    {
+      "title": "ICYMI: Pantone's 2027 Color of the Year, Alexander McQueen's New Creative Director &amp; Fashionista's November Editors' Picks",
+      "source": "Fashionista",
+      "url": "https://fashionista.com/2026/12/fashion-news-you-need-to-know-december-5",
+      "category": "Fashion Trends",
+      "collectedAt": "2026-12-11T10:34:12.822689+00:00"
+    },
+    {
+      "title": "The Virgil Abloh Foundation and Nike Celebrated the Opening of Virgil Abloh: The Codes at The Shed",
+      "source": "Vogue",
+      "url": "https://www.vogue.com/slideshow/virgil-abloh-the-codes-exhibition-opening-night-the-shed-new-york",
+      "category": "Other",
+      "collectedAt": "2026-12-11T10:34:12.190036+00:00"
+    },
+    {
+      "title": "Lululemon Investors Brace for Prolonged Turnaround Despite New CEO’s Overhaul Roadmap",
+      "source": "The Business of Fashion",
+      "url": "https://www.businessoffashion.com/news/sports/lululemon-investors-brace-for-prolonged-turnaround-despite-new-ceos-overhaul-roadmap/",
+      "category": "Fashion Business",
+      "collectedAt": "2026-12-11T10:34:13.024046+00:00"
+    },
+    {
+      "title": "Taylor / Burke Communications Is Hiring An Account Executive / Account Coordinator In New York, NY",
+      "source": "Fashionista",
+      "url": "https://fashionista.com/2026/12/taylor-burke-communications-is-hiring-an-account-executive-account-coordinator-in-new-york-ny",
+      "category": "Designers & Brands",
+      "collectedAt": "2026-12-11T10:34:12.822689+00:00"
+    },
+    {
+      "title": "Is This Kim Kardashian’s Wildest Kelly Yet?",
+      "source": "Vogue",
+      "url": "https://www.vogue.com/article/kim-kardashian-silver-hermes-kelly-2026-12-10",
+      "category": "Runway & Fashion Weeks",
+      "collectedAt": "2026-12-11T10:34:12.190036+00:00"
+    }
+  ]
+}

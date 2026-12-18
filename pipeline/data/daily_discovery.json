@@ -1,0 +1,1447 @@
+{
+    "updated_at": "2026-12-11T10:37:48.529455+00:00",
+    "total_articles": 179,
+    "category_counts": {
+        "Designers & Brands": 65,
+        "Fashion Trends": 19,
+        "Fashion Business": 29,
+        "Other": 53,
+        "Runway & Fashion Weeks": 4,
+        "Accessories & Products": 8,
+        "Textiles & Design": 1
+    },
+    "articles": [
+        {
+            "title": "Beauty Dealmakers Are Done Overpaying For Hype. What’s Next?",
+            "description": "Beauty dealmaking slowed in 2026, and the brands caught in the middle are paying the price. Investors and executives explain what’s replaced the boom-era premium on buzz, and what that means for 2027.",
+            "source": "Vogue",
+            "url": "https://www.vogue.com/article/beauty-dealmakers-are-done-overpaying-for-hype-whats-next",
+            "collected_at": "2026-12-11T10:34:12.190036+00:00",
+            "category": "Designers & Brands"
+        },
+        {
+            "title": "The Vogue Business Beauty Trend Tracker",
+            "description": "Vogue Business brings you weekly exclusive data from Spate tracking historic growth across brands, trends and ingredients. Stay tuned as we spotlight a different beauty category each week.",
+            "source": "Vogue",
+            "url": "https://www.vogue.com/article/the-vogue-business-beauty-tracker",
+            "collected_at": "2026-12-11T10:34:12.190036+00:00",
+            "category": "Fashion Trends"
+        },
+        {
+            "title": "Lily Collins Is Ending Her ‘Emily in Paris’ Run With a Bang",
+            "description": "The star is bringing out her finest fashions while promoting the final season of her hit Netflix show.",
+            "source": "Vogue",
+            "url": "https://www.vogue.com/article/lily-collins-final-season-emily-in-paris-fashions",
+            "collected_at": "2026-12-11T10:34:12.190036+00:00",
+            "category": "Fashion Trends"
+        },
+        {
+            "title": "Anna Sui’s First Job in Fashion",
+            "description": "The designer recently had a full circle moment about working as assistant designer for Erika Elias at Charlie’s Girls age 19 while attending Parsons School of Design. Here, Sui talks about all of that, plus meeting Steven Meisel and the ’70s and ’80s New York club scene.",
+            "source": "Vogue",
+            "url": "https://www.vogue.com/article/anna-suis-first-job-in-fashion",
+            "collected_at": "2026-12-11T10:34:12.190036+00:00",
+            "category": "Designers & Brands"
+        },
+        {
+            "title": "How Charlotte Mensah Celebrates 40 Years in Business",
+            "description": "This week’s guest is hairstylist Charlotte Mensah, who this year celebrated 40 years of being in business with an exhibition at London’s Ladbroke Hall, titled “Community Matters”.",
+            "source": "Vogue",
+            "url": "https://www.vogue.com/article/how-charlotte-mensah-celebrates-40-years-in-business",
+            "collected_at": "2026-12-11T10:34:12.190036+00:00",
+            "category": "Fashion Business"
+        },
+        {
+            "title": "What the Ultra-Rich Want for the Holidays",
+            "description": "Yacht charters, Birkins and a year’s worth of flowers: here’s what those spending up to millions for the holidays are actually buying.",
+            "source": "Vogue",
+            "url": "https://www.vogue.com/article/what-the-ultra-rich-want-for-the-holidays",
+            "collected_at": "2026-12-11T10:34:12.190036+00:00",
+            "category": "Other"
+        },
+        {
+            "title": "Icons Only: Everything You Missed from the Star-Studded NBC100: The Live Celebration",
+            "description": "On Thursday, stars from shows including Saturday Night Live, The Tonight Show, ER, The Office, Will and Grace, Seinfeld, Parks and Recreation, 30 Rock, and more filled Hollywood’s Dolby Theatre for a night of entertainment that captured generations’ worth of pop culture and nostalgia.",
+            "source": "Vogue",
+            "url": "https://www.vogue.com/slideshow/nbc100-the-live-celebration-best-moments",
+            "collected_at": "2026-12-11T10:34:12.190036+00:00",
+            "category": "Other"
+        },
+        {
+            "title": "From Lustrous Black to Spotted & Dotted—6 Ways to Style the Pony Hair Coat",
+            "description": "Pony hair coats are having a moment—here, we break down various ways to make the look yours this winter, from classic black to animal-printed takes.",
+            "source": "Vogue",
+            "url": "https://www.vogue.com/article/how-to-style-the-pony-hair-coat",
+            "collected_at": "2026-12-11T10:34:12.190036+00:00",
+            "category": "Fashion Trends"
+        },
+        {
+            "title": "Forget The Clean Girl, Flirty Ponytails Are In For Holiday 2026",
+            "description": "Emma Stone's flirty and fun ponytail for 'The Debut' screening is ushering in a new hair era.",
+            "source": "Vogue",
+            "url": "https://www.vogue.com/article/flirty-ponytails-emma-stone-12-10-2026",
+            "collected_at": "2026-12-11T10:34:12.190036+00:00",
+            "category": "Other"
+        },
+        {
+            "title": "In Sandra Hüller’s ‘Rose,’ the Clothes Make the Man",
+            "description": "Director Markus Schleinzer and costume designer Doris Bartelt reveal the historical research and extraordinary craftsmanship behind Sandra Hüller’s costumes in the new film “Rose.”",
+            "source": "Vogue",
+            "url": "https://www.vogue.com/article/rose-sandra-huller-costumes",
+            "collected_at": "2026-12-11T10:34:12.190036+00:00",
+            "category": "Designers & Brands"
+        },
+        {
+            "title": "Chanel and Coach Agree—Fellini Café Is Where They Want to Grab a Cup of Coffee",
+            "description": "Model-turned-hospitality entrepreneur Franco Noriega's charming chain of cafes, Fellini, has taken the fashion world by storm.",
+            "source": "Vogue",
+            "url": "https://www.vogue.com/article/fellini-cafe-franco-noriega",
+            "collected_at": "2026-12-11T10:34:12.190036+00:00",
+            "category": "Other"
+        },
+        {
+            "title": "9 Best Blush Tints for Long-Lasting, Stain-Like Color",
+            "description": "The best blush tints by Benefit Cosmetics, Victoria Beckham Beauty, and e.l.f. offer a natural, weightless approach for adding color to the face.",
+            "source": "Vogue",
+            "url": "https://www.vogue.com/article/blush-tints",
+            "collected_at": "2026-12-11T10:34:12.190036+00:00",
+            "category": "Fashion Trends"
+        },
+        {
+            "title": "Proof That Fashion Was Space-Obsessed Before NASA’s New Telescope",
+            "description": "Out-of-this-world catwalk fashions to marvel at.",
+            "source": "Vogue",
+            "url": "https://www.vogue.com/article/the-best-space-inspired-looks-from-the-runway",
+            "collected_at": "2026-12-11T10:34:12.190036+00:00",
+            "category": "Runway & Fashion Weeks"
+        },
+        {
+            "title": "Adam Lippes Pre-Fall 2027",
+            "description": "",
+            "source": "Vogue",
+            "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/adam-lippes",
+            "collected_at": "2026-12-11T10:34:12.190036+00:00",
+            "category": "Runway & Fashion Weeks"
+        },
+        {
+            "title": "10 Best Korean Serums For Achieving Dewy, Clear Glass Skin",
+            "description": "How many of these cult-favorite formulas have you tried?",
+            "source": "Vogue",
+            "url": "https://www.vogue.com/article/korean-serums-to-know",
+            "collected_at": "2026-12-11T10:34:12.190036+00:00",
+            "category": "Other"
+        },
+        {
+            "title": "30 Thoughts I Had About Episode 1 of Netflix’s ‘The Murder of JonBenét Ramsey’",
+            "description": "I’m a little hesitant about Netflix’s new limited series 'The Murder of JonBenét Ramsey', but Melissa McCarthy as Patsy Ramsey is enough to compel me to watch.",
+            "source": "Vogue",
+            "url": "https://www.vogue.com/article/30-thoughts-i-had-episode-1-the-murder-of-jonbenet-ramsey-netflix",
+            "collected_at": "2026-12-11T10:34:12.190036+00:00",
+            "category": "Other"
+        },
+        {
+            "title": "My Packing Style: Designer Suzie Kondi",
+            "description": "Take a peek inside Suzie Kondi’s travel bag—along with the packing tips the founder of her eponymous label swears by.",
+            "source": "Vogue",
+            "url": "https://www.vogue.com/article/packing-style-suzie-kondi",
+            "collected_at": "2026-12-11T10:34:12.190036+00:00",
+            "category": "Designers & Brands"
+        },
+        {
+            "title": "From Oprah Winfrey to Jennifer Lopez, the Stars Aligned for a B Celebration at Chateau Marmont",
+            "description": "A star-studded dinner, hosted by sisters Carolina and Camilla Cucinelli to toast Brunello Cucinelli’s new Rodeo Drive boutique, welcomed Eva Longoria, Noah Wyle, Joshua Jackson, Paul Anthony Kelly, Ava DuVernay, Mindy Kaling, Quinta Brunson, Matt Bomer, Bianca Balti, Kiernan Shipka, Yara Shahidi, and more.",
+            "source": "Vogue",
+            "url": "https://www.vogue.com/slideshow/brunello-cucinelli-dinner-chateau-marmont",
+            "collected_at": "2026-12-11T10:34:12.190036+00:00",
+            "category": "Other"
+        },
+        {
+            "title": "The Virgil Abloh Foundation and Nike Celebrated the Opening of Virgil Abloh: The Codes at The Shed",
+            "description": "Guests including Gigi Hadid, Paloma Elsesser, Luka Sabbat, and Hannah Bronfman made their way to The Shed for a preview of the new Virgil Abloh retrospective exhibition, curated by Chloe and Mahfuz Sultan.",
+            "source": "Vogue",
+            "url": "https://www.vogue.com/slideshow/virgil-abloh-the-codes-exhibition-opening-night-the-shed-new-york",
+            "collected_at": "2026-12-11T10:34:12.190036+00:00",
+            "category": "Other"
+        },
+        {
+            "title": "Is This Kim Kardashian’s Wildest Kelly Yet?",
+            "description": "Today in St. Moritz, Switzerland, Kim Kardashian brought out what may just be the most impressive piece in her Hermès collection to date.",
+            "source": "Vogue",
+            "url": "https://www.vogue.com/article/kim-kardashian-silver-hermes-kelly-2026-12-10",
+            "collected_at": "2026-12-11T10:34:12.190036+00:00",
+            "category": "Runway & Fashion Weeks"
+        },
+        {
+            "title": "Anne Carson Accepted Her Nobel Prize in White Tie, Tails, and Red Cowboy Boots",
+            "description": "Before accepting the Nobel Prize in Literature, the poet and classicist paid a visit to a Stockholm tailor, where she and her husband took a turn around the fitting room.",
+            "source": "Vogue",
+            "url": "https://www.vogue.com/article/anne-carson-accepted-her-nobel-prize-in-white-tie-and-tails-2026-12-10",
+            "collected_at": "2026-12-11T10:34:12.190036+00:00",
+            "category": "Other"
+        },
+        {
+            "title": "Register to Attend | Vogue Business’s 2027 Fashion Predictions",
+            "description": "Join Vogue Business editors as we unpack the trends, technologies, consumer shifts, and emerging opportunities set to define the year ahead.",
+            "source": "Vogue",
+            "url": "https://www.vogue.com/article/vogue-businesss-2027-fashion-predictions-live-webinar",
+            "collected_at": "2026-12-11T10:34:12.190036+00:00",
+            "category": "Fashion Trends"
+        },
+        {
+            "title": "From the Racetrack to the Dining Table: Inside the S.Pellegrino x Ferrari Dinner in Milan",
+            "description": "S.Pellegrino and Ferrari have joined forces on an exclusive bottle that celebrates Italian design and the art of connection.",
+            "source": "Vogue",
+            "url": "https://www.vogue.com/article/from-the-racetrack-to-the-dining-table-inside-the-spellegrino-x-ferrari-dinner-in-milan",
+            "collected_at": "2026-12-11T10:34:12.190036+00:00",
+            "category": "Other"
+        },
+        {
+            "title": "Are Monaco’s Royal Twins the Best-Dressed 12-Year-Olds on the Riviera?",
+            "description": "In new birthday portraits, Crown Prince Jacques and Princess Gabriella sport their best knits and denim as a lesson in winter layering.",
+            "source": "Vogue",
+            "url": "https://www.vogue.com/article/monaco-prince-jacques-princess-gabriella-12-birthday-outfits-2026-12-10",
+            "collected_at": "2026-12-11T10:34:12.190036+00:00",
+            "category": "Accessories & Products"
+        },
+        {
+            "title": "Everything to Know About the 2027 Met Gala: Theme, Hosts and More",
+            "description": "Following the Met Gala on May 3, “extraORDINARY: fashion and the poetics of the everyday” will be on view at The Metropolitan Museum of Art from May 9, 2027 through January 9, 2028.",
+            "source": "Vogue",
+            "url": "https://www.vogue.com/article/everything-to-know-met-gala",
+            "collected_at": "2026-12-11T10:34:12.190036+00:00",
+            "category": "Other"
+        },
+        {
+            "title": "66 Runway Looks That Suit the 2027 Met Gala Dress Code, “Simply Extraordinary”",
+            "description": "Behold: runway looks that befit the 2027 Met Gala dress code, \"simply extraordinary.\"",
+            "source": "Vogue",
+            "url": "https://www.vogue.com/article/2027-met-gala-dress-code-inspired-runway-looks",
+            "collected_at": "2026-12-11T10:34:12.190036+00:00",
+            "category": "Runway & Fashion Weeks"
+        },
+        {
+            "title": "An Exclusive First Look at Lisa Kudrow and Mira Sorvino in ‘Romy and Michele 2’",
+            "description": "Streaming exclusively on Hulu and Hulu on Disney+ on April 8, ‘Romy and Michele 2’ picks up 30 years after we last saw the titular duo folding scarves. “They’ve always marched to their own drummer that no one else can hear,” Mira Sorvino says. “If their mental age in the first film was 14, this time around I would say it’s like 27.”",
+            "source": "Vogue",
+            "url": "https://www.vogue.com/article/exclusive-first-look-romy-and-michele-2",
+            "collected_at": "2026-12-11T10:34:12.190036+00:00",
+            "category": "Other"
+        },
+        {
+            "title": "Taylor Swift’s Holiday Party Dress Came With a Bejeweled Bib",
+            "description": "To toast Randy Newman at the Society of Composers and Lyricists’ annual holiday dinner, Taylor Swift gave the little black dress a festive twist.",
+            "source": "Vogue",
+            "url": "https://www.vogue.com/article/taylor-swift-holiday-party-dress-came-with-a-jeweled-bib-2026-12-10",
+            "collected_at": "2026-12-11T10:34:12.190036+00:00",
+            "category": "Accessories & Products"
+        },
+        {
+            "title": "25 Burning Questions I Had After Rewatching ‘The Holiday’ on Its 20th Anniversary",
+            "description": "You could still smoke inside an office in 2006? Can we finally admit that Mr. Napkinhead isn’t actually that funny or charming? And most importantly: When are we getting a sequel?",
+            "source": "Vogue",
+            "url": "https://www.vogue.com/article/25-burning-questions-the-holiday",
+            "collected_at": "2026-12-11T10:34:12.190036+00:00",
+            "category": "Other"
+        },
+        {
+            "title": "Must Read: The Met Announces Co-Chairs for Spring 2027 Met Gala, Estée Lauder and Puig Compete for Lead in Prestige Fragrance",
+            "description": "Plus, Abercrombie &amp; Fitch relaunches upscale brand Ruehl.",
+            "source": "Fashionista",
+            "url": "https://fashionista.com/2026/12/met-gala-spring-2027-co-chairs-announcement",
+            "collected_at": "2026-12-11T10:34:12.822689+00:00",
+            "category": "Designers & Brands"
+        },
+        {
+            "title": "Jason Hyde: A Jewelry Brand That Uses Recycled Ocean Plastic",
+            "description": "The Miami-based brand is merging \"sustainability\" with contemporary jewelry.",
+            "source": "Fashionista",
+            "url": "https://fashionista.com/2026/12/jason-hyde-jewelry-brand",
+            "collected_at": "2026-12-11T10:34:12.822689+00:00",
+            "category": "Designers & Brands"
+        },
+        {
+            "title": "How to Build a Beauty Brand That Stands Out in a Crowded Market (Best of 2026)",
+            "description": "Consumers crave authenticity and efficacy, but cutting through the noise is easier said than done.",
+            "source": "Fashionista",
+            "url": "https://fashionista.com/2026/12/how-to-build-a-beauty-brand-to-stand-out-2",
+            "collected_at": "2026-12-11T10:34:12.822689+00:00",
+            "category": "Designers & Brands"
+        },
+        {
+            "title": "Will Fashion Ever Really Get on Board With Wearable Tech? (Best of 2026)",
+            "description": "Most wearables remain conspicuously unfashionable, even as collaborations are trotted out to convince people otherwise.",
+            "source": "Fashionista",
+            "url": "https://fashionista.com/2026/12/wearable-tech-fashion-devices-business-future-2",
+            "collected_at": "2026-12-11T10:34:12.822689+00:00",
+            "category": "Other"
+        },
+        {
+            "title": "Inside Sam Fine's Approach to Celebrity Makeup and an Evolving Beauty Industry",
+            "description": "After decades of working with stars like Iman, Queen Latifah and Brandy, the veteran makeup artist reflects on industry shifts, product innovation and the techniques that never go out of style.",
+            "source": "Fashionista",
+            "url": "https://fashionista.com/2026/12/sam-fine-makeup-artist-interview",
+            "collected_at": "2026-12-11T10:34:12.822689+00:00",
+            "category": "Fashion Trends"
+        },
+        {
+            "title": "Must Read: How Consumers Will Spend in 2027, Why Founders Feel Pressure To Become Influencers",
+            "description": "Plus, Princess Diana's \"Revenge Dress\" sells for record price.",
+            "source": "Fashionista",
+            "url": "https://fashionista.com/2026/12/how-consumers-will-spend-in-2027",
+            "collected_at": "2026-12-11T10:34:12.822689+00:00",
+            "category": "Accessories & Products"
+        },
+        {
+            "title": "In Season: A 'Pregnancy-Safe' Skin-Care Brand Founded by Two Moms",
+            "description": "The Florida-based brand's hero SKU prevents stretch marks via centella asiatica and hyaluronic acid.",
+            "source": "Fashionista",
+            "url": "https://fashionista.com/2026/12/in-season-skin-care-brand",
+            "collected_at": "2026-12-11T10:34:12.822689+00:00",
+            "category": "Fashion Trends"
+        },
+        {
+            "title": "Why Indie Beauty and Wellness Brands Are Betting on In-Person Consumer Events (Best of 2026)",
+            "description": "HigherDose, Ogee WTHN and others are turning to activations like Canyon Ranch's \"Enchant at the Ranch\" retreat to reach new customers, and apparently it's working.",
+            "source": "Fashionista",
+            "url": "https://fashionista.com/2026/12/canyon-ranch-beauty-wellness-events-brand-partnerships-2",
+            "collected_at": "2026-12-11T10:34:12.822689+00:00",
+            "category": "Designers & Brands"
+        },
+        {
+            "title": "Secondhand Jacquemus Bags Are Now Selling for More Than Retail",
+            "description": "Jacquemus and The Row are outperforming several legacy fashion houses when it comes to value retention, according to Rebag's 2026 Clair Report.",
+            "source": "Fashionista",
+            "url": "https://fashionista.com/2026/12/rebag-2026-clair-report-luxury-handbags-resale-trends",
+            "collected_at": "2026-12-11T10:34:12.822689+00:00",
+            "category": "Designers & Brands"
+        },
+        {
+            "title": "What Will It Take for African Fashion to Reach Its Global Potential? (Best of 2026)",
+            "description": "As African designers gain international visibility, logistical challenges often get in the way of business expansion. So what does a more scalable future look like for the continent?",
+            "source": "Fashionista",
+            "url": "https://fashionista.com/2026/12/african-fashion-global-expansion-strategy-obstacles-2",
+            "collected_at": "2026-12-11T10:34:12.822689+00:00",
+            "category": "Designers & Brands"
+        },
+        {
+            "title": "The One Cosmetic Treatment This Beverly Hills Plastic Surgeon Would Never Get",
+            "description": "For \"Fashionista Face It,\" Dr. Deepak Dugar discusses his less-is-more approach to cosmetic procedures and why the best plastic surgery is the kind nobody notices.",
+            "source": "Fashionista",
+            "url": "https://fashionista.com/2026/12/dr-deepak-dugar-interview",
+            "collected_at": "2026-12-11T10:34:12.822689+00:00",
+            "category": "Other"
+        },
+        {
+            "title": "Atalos Is Hiring A Content Assistant In New York, NY (Part-Time, Paid)",
+            "description": "Quiet luxury brand, Atalos, is looking for someone with a great eye to capture content for both me and the brand, mostly on an iPhone.",
+            "source": "Fashionista",
+            "url": "https://fashionista.com/2026/12/atalos-is-hiring-a-content-assistant-in-new-york-ny-part-time-paid",
+            "collected_at": "2026-12-11T10:34:12.822689+00:00",
+            "category": "Designers & Brands"
+        },
+        {
+            "title": "Why Home Fragrance Is the Season’s Most Stylish Accessory",
+            "description": "Elevate your home with Aura House’s luxurious, design-forward holiday fragrances.",
+            "source": "Fashionista",
+            "url": "https://fashionista.com/2026/12/why-home-fragrance-is-the-seasons-most-stylish-accessory",
+            "collected_at": "2026-12-11T10:34:12.822689+00:00",
+            "category": "Fashion Trends"
+        },
+        {
+            "title": "Ferreyra Marini: A Luxury Handbag Brand Merging Italian Craft With Architectural Design",
+            "description": "Each piece is designed to last for decades.",
+            "source": "Fashionista",
+            "url": "https://fashionista.com/2026/12/ferreyra-marini-handbag-brand",
+            "collected_at": "2026-12-11T10:34:12.822689+00:00",
+            "category": "Accessories & Products"
+        },
+        {
+            "title": "House Of PR Is Seeking SS27 Fashion PR Interns For NYC And LOS ANGELES Offices",
+            "description": "House Of is a New York and Beverly Hills-based public relations boutique agency focused on sustainable and BIPOC designers.",
+            "source": "Fashionista",
+            "url": "https://fashionista.com/2026/12/house-of-pr-is-seeking-ss27-fashion-pr-interns-for-nyc-and-los-angeles-offices",
+            "collected_at": "2026-12-11T10:34:12.822689+00:00",
+            "category": "Designers & Brands"
+        },
+        {
+            "title": "Must Read: Marubeni Buys Majority Stake in Kitsch, Bangladesh Garment Workers Face Dismissals",
+            "description": "Plus, Chanel to restage its Métiers d'Art show in Bangkok.",
+            "source": "Fashionista",
+            "url": "https://fashionista.com/2026/12/marubeni-buys-majority-stake-in-kitsch",
+            "collected_at": "2026-12-11T10:34:12.822689+00:00",
+            "category": "Other"
+        },
+        {
+            "title": "Meet 'Zombie Cells,' Longevity Skin Care’s Latest Frontier",
+            "description": "Brands like OneSkin, Peach &amp; Lily and Parëva Beauty are leading skin-care innovations combating a key player in the aging process.",
+            "source": "Fashionista",
+            "url": "https://fashionista.com/2026/12/zombie-cells-senescent-cells-anti-aging-skin-care",
+            "collected_at": "2026-12-11T10:34:12.822689+00:00",
+            "category": "Designers & Brands"
+        },
+        {
+            "title": "Must Read: Kering Acquires Minority Stake in Willy Chavarria, How Extreme Winter Weather Impacts Garment Workers",
+            "description": "Plus, David Protein ventures into fashion.",
+            "source": "Fashionista",
+            "url": "https://fashionista.com/2026/12/kering-acquires-minority-stake-willy-chavarria",
+            "collected_at": "2026-12-11T10:34:12.822689+00:00",
+            "category": "Other"
+        },
+        {
+            "title": "ICYMI: Pantone's 2027 Color of the Year, Alexander McQueen's New Creative Director &amp; Fashionista's November Editors' Picks",
+            "description": "A must-read roundup of our most popular stories of the week.",
+            "source": "Fashionista",
+            "url": "https://fashionista.com/2026/12/fashion-news-you-need-to-know-december-5",
+            "collected_at": "2026-12-11T10:34:12.822689+00:00",
+            "category": "Fashion Trends"
+        },
+        {
+            "title": "Taylor / Burke Communications Is Hiring An Account Executive / Account Coordinator In New York, NY",
+            "description": "Taylor / Burke Communications is a founder-led, global boutique firm that provides bespoke strategic solutions for brands in communications, branding, PR, CEO positioning, media, content creation, and social media.",
+            "source": "Fashionista",
+            "url": "https://fashionista.com/2026/12/taylor-burke-communications-is-hiring-an-account-executive-account-coordinator-in-new-york-ny",
+            "collected_at": "2026-12-11T10:34:12.822689+00:00",
+            "category": "Designers & Brands"
+        },
+        {
+            "title": "Must Read: Luxury Brands Turn To Film To Win Over Gen Z, Diffusion Lines Stage a Comeback",
+            "description": "Plus, Vinted eyes €16 billion valuation.",
+            "source": "Fashionista",
+            "url": "https://fashionista.com/2026/12/luxury-brands-turn-to-film-to-win-gen-z",
+            "collected_at": "2026-12-11T10:34:12.822689+00:00",
+            "category": "Designers & Brands"
+        },
+        {
+            "title": "Weekly Drop Watch: Rixo x Monos, Staud x Eddie Eddie, Augustinus Bader x Moncler Grenoble and More",
+            "description": "Shop the best of this week’s fashion and beauty launches.",
+            "source": "Fashionista",
+            "url": "https://fashionista.com/2026/12/best-fashion-beauty-launches-collaborations-december-4",
+            "collected_at": "2026-12-11T10:34:12.822689+00:00",
+            "category": "Other"
+        },
+        {
+            "title": "An Amazon Shopping Exec on This Year's Biggest Holiday Buying Trends",
+            "description": "VP of Core Shopping Amanda Doerr also shared wisdom from her e-commerce career and insights about how small brands can position themselves for success on The Fashionista Network.",
+            "source": "Fashionista",
+            "url": "https://fashionista.com/2026/12/amanda-doerr-amazon-interview",
+            "collected_at": "2026-12-11T10:34:12.822689+00:00",
+            "category": "Fashion Trends"
+        },
+        {
+            "title": "Alta Moda Is Hiring An Executive Assistant In Beverly Hills, CA",
+            "description": "This is an exciting opportunity for someone looking to gain exposure to the world of fashion, luxury, entertainment and communications in a fun, creative, dynamic and fast-paced environment.",
+            "source": "Fashionista",
+            "url": "https://fashionista.com/2026/12/alta-moda-is-hiring-an-executive-assistant-in-beverly-hills-ca",
+            "collected_at": "2026-12-11T10:34:12.822689+00:00",
+            "category": "Other"
+        },
+        {
+            "title": "Must Read: Zendaya Covers Vogue, How Fashion Is Tapping Into Doomsday Prep",
+            "description": "Plus, swimwear brand Summersalt closes.",
+            "source": "Fashionista",
+            "url": "https://fashionista.com/2026/12/zendaya-vogue-winter-2027-cover",
+            "collected_at": "2026-12-11T10:34:12.822689+00:00",
+            "category": "Designers & Brands"
+        },
+        {
+            "title": "What Fashion People Are Gifting This Year",
+            "description": "Tanya Taylor, Julia Berolzheimer, Caroline Maguire and more share their holiday picks.",
+            "source": "Fashionista",
+            "url": "https://fashionista.com/2026/12/shop-fashion-expers-gift-guide-2026",
+            "collected_at": "2026-12-11T10:34:12.822689+00:00",
+            "category": "Other"
+        },
+        {
+            "title": "L.A. Hot Spot Two of a Kind Is Taking a More Natural Approach to Brow Services",
+            "description": "Founder Jordan Feise shares the philosophy behind the popular brow studio, from its approach to shaping and styling to the treatments and products her team swears by.",
+            "source": "Fashionista",
+            "url": "https://fashionista.com/2026/12/jordan-feise-two-of-a-kind-brows-interview",
+            "collected_at": "2026-12-11T10:34:12.822689+00:00",
+            "category": "Other"
+        },
+        {
+            "title": "Mega Mega Projects Is Seeking Winter/Spring 2027 PR+Sales and Digital Marketing Interns In New York, NY",
+            "description": "Mega Mega Projects is a multi-label full-service brand development agency that specializes in jewelry. We combine public relations, sales, and digital strategy to grow brands in today’s digital world.",
+            "source": "Fashionista",
+            "url": "https://fashionista.com/2026/12/mega-mega-projects-is-seeking-winter-spring-2027-prsales-and-digital-marketing-interns-in-new-york-ny",
+            "collected_at": "2026-12-11T10:34:12.822689+00:00",
+            "category": "Designers & Brands"
+        },
+        {
+            "title": "Must Read: Karlie Kloss Invests in Saisei, New Zine Honors Britney Spears' Legacy",
+            "description": "Plus, Richemont chairman cautions on AI.",
+            "source": "Fashionista",
+            "url": "https://fashionista.com/2026/12/karlie-kloss-invests-in-saisei",
+            "collected_at": "2026-12-11T10:34:12.822689+00:00",
+            "category": "Other"
+        },
+        {
+            "title": "Luvme Hair Showcases Half Wigs for Effortless, Everyday Styling",
+            "description": "Explore Luvme half wigs featuring versatile textures, glueless designs, adjustable fits, and easy styling options for natural-looking everyday hairstyles.",
+            "source": "Fashionista",
+            "url": "https://fashionista.com/2026/12/luvme-hair-showcases-half-wigs-for-effortless-everyday-styling",
+            "collected_at": "2026-12-11T10:34:12.822689+00:00",
+            "category": "Fashion Trends"
+        },
+        {
+            "title": "Tone Deaf Studios' New Flagship Brings Pakistani Craftsmanship to the Lower East Side",
+            "description": "For \"Store Tour,\" Founder Mustafa Ahmed shares how he created a space that honored his Pakistani culture without feeling like \"a caricature\".",
+            "source": "Fashionista",
+            "url": "https://fashionista.com/2026/12/tone-deaf-studios-new-york-city-store-tour",
+            "collected_at": "2026-12-11T10:34:12.822689+00:00",
+            "category": "Textiles & Design"
+        },
+        {
+            "title": "Virginia Burlina is Alexander McQueen's New Creative Director",
+            "description": "She's previously held senior creative roles at Maison Margiela, Acne Studios and Loewe.",
+            "source": "Fashionista",
+            "url": "https://fashionista.com/2026/12/virginia-burlina-alexander-mcqueen-creative-director-appointment",
+            "collected_at": "2026-12-11T10:34:12.822689+00:00",
+            "category": "Designers & Brands"
+        },
+        {
+            "title": "Must Read: Prada Group Renames to 1913 Group, Matthieu Blazy Wins Top Honor at BFC Fashion Awards",
+            "description": "Plus, Louis Vuitton names new CEO.",
+            "source": "Fashionista",
+            "url": "https://fashionista.com/2026/12/prada-group-renames-to-1913-group",
+            "collected_at": "2026-12-11T10:34:12.822689+00:00",
+            "category": "Fashion Business"
+        },
+        {
+            "title": "Parsons: Your Launchpad for Fashion Careers",
+            "description": "Learn how Parsons’ programs open doors and develop your skills and creativity as you explore college or career options.",
+            "source": "Fashionista",
+            "url": "https://fashionista.com/2026/12/parsons-your-launchpad-for-fashion-careers-2",
+            "collected_at": "2026-12-11T10:34:12.822689+00:00",
+            "category": "Other"
+        },
+        {
+            "title": "Research & Development Showroom Is Hiring A Wholesale Account Executive & Branding Manager (Remote, U.S. Location Flexible)",
+            "description": "Research & Development Showroom is an established fashion wholesale showroom and sales agency representing a curated portfolio of international contemporary womenswear brands in the U.S. market.",
+            "source": "Fashionista",
+            "url": "https://fashionista.com/2026/12/research-development-showroom-is-hiring-a-wholesale-account-executive-branding-manager-remote-u-s-location-flexible",
+            "collected_at": "2026-12-11T10:34:12.822689+00:00",
+            "category": "Fashion Business"
+        },
+        {
+            "title": "Pantone's 2027 Color of the Year Is 'Aqua Splash'",
+            "description": "The blue-green hue inspires us \"to remain open to change and create space for transformation,\" per the Pantone Color Institute.",
+            "source": "Fashionista",
+            "url": "https://fashionista.com/2026/12/pantone-2027-color-of-the-year-aqua-splash",
+            "collected_at": "2026-12-11T10:34:12.822689+00:00",
+            "category": "Fashion Trends"
+        },
+        {
+            "title": "The 13 Best Beauty Products Fashionista Editors Tried in November",
+            "description": "Including a salicylic acid-powered spot gel, a long-lasting lip stain and a multitasking detangling mist.",
+            "source": "Fashionista",
+            "url": "https://fashionista.com/2026/12/fashionista-editors-favorite-beauty-products-november-2026",
+            "collected_at": "2026-12-11T10:34:12.822689+00:00",
+            "category": "Other"
+        },
+        {
+            "title": "The Holiday Gifts Beauty Insiders Are Giving This Year",
+            "description": "No AI-powered recommendations here.",
+            "source": "Fashionista",
+            "url": "https://fashionista.com/2026/12/shop-beauty-experts-gift-guide-2026",
+            "collected_at": "2026-12-11T10:34:12.822689+00:00",
+            "category": "Other"
+        },
+        {
+            "title": "Must Read: David Koma Steps Down From Blumarine, Dior Names Sabrina Carpenter Its Newest Brand Ambassador",
+            "description": "Plus, Julia Collier rejoins Skims as CMO.",
+            "source": "Fashionista",
+            "url": "https://fashionista.com/2026/11/david-koma-blumarine-creative-director-exit",
+            "collected_at": "2026-12-11T10:34:12.822689+00:00",
+            "category": "Designers & Brands"
+        },
+        {
+            "title": "How Kyiv's Changing Nightlife Inspired Cili Nochi's Approach to Occasionwear",
+            "description": "On The Fashionista Network, watch co-founder Anastasia Bobrovska discuss creating day-to-night dressing, building a Ukrainian fashion brand amid wartime and taking Cili Nochi international.",
+            "source": "Fashionista",
+            "url": "https://fashionista.com/2026/11/cili-nochi-anastasia-bobrovska-interview",
+            "collected_at": "2026-12-11T10:34:12.822689+00:00",
+            "category": "Designers & Brands"
+        },
+        {
+            "title": "Fashionista's November Shopping List: 21 Items Our Editors Love",
+            "description": "We're prepping for holiday party season with a fringe-trim pencil skirt, a tartan mini dress and a gold signet ring.",
+            "source": "Fashionista",
+            "url": "https://fashionista.com/2026/11/fashionista-editors-best-purchases-november-2026",
+            "collected_at": "2026-12-11T10:34:12.822689+00:00",
+            "category": "Fashion Trends"
+        },
+        {
+            "title": "Luvme Hair Highlights Originalive™ Approach to Lasting Human Hair Quality",
+            "description": "Moving beyond first impressions, the collection brings together five considerations of wig quality, from hair integrity and natural-looking construction to color craftsmanship and styling performance.",
+            "source": "Fashionista",
+            "url": "https://fashionista.com/2026/11/luvme-hair-highlights-originalive-approach-to-lasting-human-hair-quality",
+            "collected_at": "2026-12-11T10:34:12.822689+00:00",
+            "category": "Fashion Trends"
+        },
+        {
+            "title": "Must Read: Shein Settles FTC Complaint for $100 Million, Abercrombie &amp; Fitch Raises Outlook After Record Q3",
+            "description": "Plus, Victoria's Secret &amp; Co. names new board chair.",
+            "source": "Fashionista",
+            "url": "https://fashionista.com/2026/11/shein-settles-ftc-complaint",
+            "collected_at": "2026-12-11T10:34:12.822689+00:00",
+            "category": "Other"
+        },
+        {
+            "title": "How Sarah Gibson Tuttle Grew Olive & June Into Target's Number One Nail Brand",
+            "description": "On The Fashionista Network, watch the founder and CEO discuss spearheading the at-home nail movement and launching the brand's new plant-based dip powder",
+            "source": "Fashionista",
+            "url": "https://fashionista.com/2026/11/olive-and-june-sarah-gibson-tuttle-founder-interview",
+            "collected_at": "2026-12-11T10:34:12.822689+00:00",
+            "category": "Designers & Brands"
+        },
+        {
+            "title": "Must Read: Cecilie Bahnsen Expands Into Kidswear, Hailey Bieber's Dealbook Interview Sparks Debate",
+            "description": "Plus, J.Crew CMO Julia Collier steps down.",
+            "source": "Fashionista",
+            "url": "https://fashionista.com/2026/11/cecilie-bahnsen-expands-into-kidswear",
+            "collected_at": "2026-12-11T10:34:12.822689+00:00",
+            "category": "Other"
+        },
+        {
+            "title": "The Human Skills Shaping Fashion’s Next Generation",
+            "description": "Vogue College of Fashion develops the creativity, confidence and critical thinking students need to shape what comes next in a rapidly changing creative landscape.",
+            "source": "Fashionista",
+            "url": "https://fashionista.com/2026/11/the-human-skills-shaping-fashions-next-generation",
+            "collected_at": "2026-12-11T10:34:12.822689+00:00",
+            "category": "Other"
+        },
+        {
+            "title": "Facial Sculptor Joseph Carrillo Wants Us All to Be Touching Our Faces More",
+            "description": "For \"Fashionista Face It,\" the longtime makeup artist and \"facial posture\" expert behind Sculpted by Joseph shares his beauty hot takes, surprising insights and hard truths.",
+            "source": "Fashionista",
+            "url": "https://fashionista.com/2026/11/joseph-carrillo-facial-sculptor-interview",
+            "collected_at": "2026-12-11T10:34:12.822689+00:00",
+            "category": "Other"
+        },
+        {
+            "title": "AISTE HONG Is Hiring Social Media & Digital Content Producer In New York, NY",
+            "description": "The ideal candidate has a strong visual eye, understands fashion and luxury, and is equally comfortable developing ideas, shooting and editing content, managing day-to-day social media, and maintaining a polished digital brand presence.",
+            "source": "Fashionista",
+            "url": "https://fashionista.com/2026/11/aiste-hong-is-hiring-social-media-digital-content-producer-in-new-york-ny",
+            "collected_at": "2026-12-11T10:34:12.822689+00:00",
+            "category": "Designers & Brands"
+        },
+        {
+            "title": "Must Read: Ssense Responds to Accusations of Using AI-Generated Photos, Italian Jeweler Paolo Bulgari Dies",
+            "description": "Plus, Frasers Group begins restructuring Harvey Nichols.",
+            "source": "Fashionista",
+            "url": "https://fashionista.com/2026/11/ssense-ai-photos-accusations-response",
+            "collected_at": "2026-12-11T10:34:12.822689+00:00",
+            "category": "Other"
+        },
+        {
+            "title": "Shop Skin1004's Black Friday and Cyber Monday Bundle Deals",
+            "description": "With discounts running through Cyber Week, the brand is offering value sets handpicked by \"Heated Rivalry\"'s Hudson Williams.",
+            "source": "Fashionista",
+            "url": "https://fashionista.com/2026/11/skin1004-black-friday-cyber-monday-skin-care-sales",
+            "collected_at": "2026-12-11T10:34:12.822689+00:00",
+            "category": "Designers & Brands"
+        },
+        {
+            "title": "The Democratisation of Jewellery",
+            "description": "From lab-grown TikTok diamonds to gold-plated charms, shoppers are mixing fine and demi-fine pieces with fashion jewellery. The surge of interest has been a boon for brands emphasising design over precious materials, but the profusion of choice means brands have to work harder to clinch a purchase.",
+            "source": "The Business of Fashion",
+            "url": "https://www.businessoffashion.com/articles/luxury/the-democratisation-of-jewellery/",
+            "collected_at": "2026-12-11T10:34:13.024046+00:00",
+            "category": "Designers & Brands"
+        },
+        {
+            "title": "How Coach Connects With Gen Z",
+            "description": "Chief marketing officer Joon Silverstein opens up about how the leather goods brand has built deep connections with young consumers, becoming a favourite destination for 'little luxuries’ they can afford.",
+            "source": "The Business of Fashion",
+            "url": "https://www.businessoffashion.com/articles/retail/the-state-of-fashion-2027-report-coach-interview-joon-silverstein/",
+            "collected_at": "2026-12-11T10:34:13.024046+00:00",
+            "category": "Designers & Brands"
+        },
+        {
+            "title": "The Key to Winning Over Gen Z in 2027: ‘Little Luxuries’",
+            "description": "Under-30s shop for fashion more often but spend less per item than previous generations. Brands must meet them with affordable indulgences that feel worth the money.",
+            "source": "The Business of Fashion",
+            "url": "https://www.businessoffashion.com/articles/retail/the-state-of-fashion-2027-report-gen-z-little-luxuries-resale/",
+            "collected_at": "2026-12-11T10:34:13.024046+00:00",
+            "category": "Designers & Brands"
+        },
+        {
+            "title": "Buyer of Diana’s ‘Revenge Dress’ That Sold at Auction for $7.2 Million Revealed",
+            "description": "The Museo de la Moda in Santiago, Chile confirmed that it acquired the garment on Wednesday.",
+            "source": "The Business of Fashion",
+            "url": "https://www.businessoffashion.com/news/news-analysis/buyer-of-dianas-revenge-dress-that-sold-at-auction-for-72-million-revealed/",
+            "collected_at": "2026-12-11T10:34:13.024046+00:00",
+            "category": "Accessories & Products"
+        },
+        {
+            "title": "The Art and Science of Brand Building Today",
+            "description": "This week, Priya Rao contemplates what it takes to be critical to nearly every part of a customer’s beauty routine.",
+            "source": "The Business of Fashion",
+            "url": "https://www.businessoffashion.com/articles/beauty/the-art-and-science-of-brand-building-today/",
+            "collected_at": "2026-12-11T10:34:13.024046+00:00",
+            "category": "Designers & Brands"
+        },
+        {
+            "title": "Watches of Switzerland Optimistic as Jewellery Sales Boost Revenue",
+            "description": "Britain’s top seller of Rolex watches reiterated confidence in its recently lifted guidance of revenue growth of 7 percent to 10 percent for this year.",
+            "source": "The Business of Fashion",
+            "url": "https://www.businessoffashion.com/news/luxury/watches-of-switzerland-optimistic-as-jewellery-sales-boost-revenue/",
+            "collected_at": "2026-12-11T10:34:13.024046+00:00",
+            "category": "Fashion Business"
+        },
+        {
+            "title": "Margot Robbie and Jacob Elordi Among 2027 Met Gala Co-Chairs",
+            "description": "Audra McDonald and Magic Johnson will round out next year’s co-chairs.",
+            "source": "The Business of Fashion",
+            "url": "https://www.businessoffashion.com/news/media/margot-robbie-jacob-elordi-met-gala-co-chairs/",
+            "collected_at": "2026-12-11T10:34:13.024046+00:00",
+            "category": "Other"
+        },
+        {
+            "title": "Another Day, Another Fashion Event",
+            "description": "As event overload hits New York, brands are strengthening their activations and turning to other US hubs to drive social reach and build community.",
+            "source": "The Business of Fashion",
+            "url": "https://www.businessoffashion.com/articles/marketing-pr/another-day-another-fashion-event/",
+            "collected_at": "2026-12-11T10:34:13.024046+00:00",
+            "category": "Designers & Brands"
+        },
+        {
+            "title": "Birkenstock Sees Slower Growth on Weak Demand for Boston Clog",
+            "description": "The German brand said sales had become too concentrated in clogs and growth could plummet as shoppers pivoted from the style.",
+            "source": "The Business of Fashion",
+            "url": "https://www.businessoffashion.com/news/retail/birkenstock-sees-slower-growth-on-weak-demand-for-boston-clog/",
+            "collected_at": "2026-12-11T10:34:13.024046+00:00",
+            "category": "Fashion Trends"
+        },
+        {
+            "title": "How Eyelid Surgery Became the New Nose Job",
+            "description": "Upper- and lower-blepharoplasties, which tighten up the eye area, have become mainstays of the cosmetic improvement surgery menu. Alongside it, a fresh opportunity for skincare brands.",
+            "source": "The Business of Fashion",
+            "url": "https://www.businessoffashion.com/articles/beauty/blepharoplasty-eyelid-surgery-facial-plastic-trrends/",
+            "collected_at": "2026-12-11T10:34:13.024046+00:00",
+            "category": "Designers & Brands"
+        },
+        {
+            "title": "Louis Vuitton Bets on Hong Kong Megastore to Revive China Sales",
+            "description": "The new space in an upscale mall is the luxury giant’s largest flagship in the world. It marks a major bet on experiential retail as the company battles a broader slowdown in China.",
+            "source": "The Business of Fashion",
+            "url": "https://www.businessoffashion.com/news/luxury/louis-vuitton-bets-on-hong-kong-megastore-to-revive-china-sales/",
+            "collected_at": "2026-12-11T10:34:13.024046+00:00",
+            "category": "Fashion Business"
+        },
+        {
+            "title": "Report: L’Oréal to Cut Jobs at Urban Decay, Youth to the People",
+            "description": "The French cosmetics giant will ‘selectively’ cut roles at some underperforming prestige labels, according to people familiar with the situation.",
+            "source": "The Business of Fashion",
+            "url": "https://www.businessoffashion.com/news/beauty/loreal-to-cut-jobs-at-urban-decay-youth-to-the-people/",
+            "collected_at": "2026-12-11T10:34:13.024046+00:00",
+            "category": "Designers & Brands"
+        },
+        {
+            "title": "Has Beauty Turned Menopause Into a Marketing Gimmick?",
+            "description": "As the US market for menopause-related products and services heads towards an estimated $131 billion, Business of Beauty executive editor Priya Rao joins senior correspondent Sheena Butler-Young on The Debrief to examine where beauty brands are meeting real consumer needs — and where they’re simply cashing in.",
+            "source": "The Business of Fashion",
+            "url": "https://www.businessoffashion.com/podcasts/beauty/has-beauty-turned-menopause-into-a-marketing-gimmick/",
+            "collected_at": "2026-12-11T10:34:13.024046+00:00",
+            "category": "Fashion Business"
+        },
+        {
+            "title": "Top Retailers Sold Real Ostrich Feathers Labelled as Fake, Investigation Finds",
+            "description": "Laboratory testing commissioned by the campaign group World Animal Protection found genuine ostrich feathers in products marketed as containing faux alternatives.",
+            "source": "The Business of Fashion",
+            "url": "https://www.businessoffashion.com/news/sustainability/top-retailers-sold-real-ostrich-feathers-labelled-as-fake-investigation-finds/",
+            "collected_at": "2026-12-11T10:34:13.024046+00:00",
+            "category": "Fashion Business"
+        },
+        {
+            "title": "BoF Professional Masterclass | How To Win on TikTok Shop and Beyond",
+            "description": "Join us on December 16 at 17:00 GMT / 12:00 EST for the next BoF Professional Masterclass on ‘How to Find Profitable Growth on E-Commerce.’",
+            "source": "The Business of Fashion",
+            "url": "https://www.businessoffashion.com/events/beauty/bof-professional-masterclass-how-to-win-on-tiktok-shop-and-beyond/",
+            "collected_at": "2026-12-11T10:34:13.024046+00:00",
+            "category": "Other"
+        },
+        {
+            "title": "Frasers Group Sees Record Profit, Mulls Property Spinoff",
+            "description": "The retailer said it is weighing a separate public or private vehicle for its property arm as it heads for record profit this year.",
+            "source": "The Business of Fashion",
+            "url": "https://www.businessoffashion.com/news/retail/frasers-group-sees-record-profit-mulls-property-spinoff/",
+            "collected_at": "2026-12-11T10:34:13.024046+00:00",
+            "category": "Fashion Business"
+        },
+        {
+            "title": "How to Turn Sporting Moments Into Fashion Demand",
+            "description": "At BoF VOICES 2026, Amazon Fashion and Sports Europe’s Abira Chatterjee and Adidas’ Aimee Arana joined BoF’s Hannah Crump to discuss how brands can turn athletes’ cultural pull into sales and keep fans engaged once the final whistle blows.",
+            "source": "The Business of Fashion",
+            "url": "https://www.businessoffashion.com/articles/e-commerce/how-to-turn-sporting-moments-into-fashion-demand/",
+            "collected_at": "2026-12-11T10:34:13.024046+00:00",
+            "category": "Designers & Brands"
+        },
+        {
+            "title": "Can Authentic Brands Group Be ‘LVMH for Everybody Else’?",
+            "description": "As fashion’s biggest licensing company approaches $40 billion in retail sales, founder Jamie Salter makes the case that building a successful fashion conglomerate doesn’t require owning much more than intellectual property.",
+            "source": "The Business of Fashion",
+            "url": "https://www.businessoffashion.com/articles/retail/the-state-of-fashion-2027-report-authentic-brands-group-interview-jamie-salter/",
+            "collected_at": "2026-12-11T10:34:13.024046+00:00",
+            "category": "Fashion Business"
+        },
+        {
+            "title": "What Fashion Investors Want in 2027",
+            "description": "Investors are leaning into capital-light alternatives to full acquisitions such as minority stakes and licensing. Portfolio owners aren’t just considering which brands to buy, but which parts of a brand are worth owning.",
+            "source": "The Business of Fashion",
+            "url": "https://www.businessoffashion.com/articles/retail/the-state-of-fashion-2027-report-fashion-brand-licensing-minority-stakes/",
+            "collected_at": "2026-12-11T10:34:13.024046+00:00",
+            "category": "Designers & Brands"
+        },
+        {
+            "title": "Lululemon Investors Brace for Prolonged Turnaround Despite New CEO’s Overhaul Roadmap",
+            "description": "Analysts anticipate weak demand, persistent product challenges and fierce competition risk making Lululemon’s turnaround a lengthy process.",
+            "source": "The Business of Fashion",
+            "url": "https://www.businessoffashion.com/news/sports/lululemon-investors-brace-for-prolonged-turnaround-despite-new-ceos-overhaul-roadmap/",
+            "collected_at": "2026-12-11T10:34:13.024046+00:00",
+            "category": "Fashion Business"
+        },
+        {
+            "title": "Princess Diana’s ‘Revenge Dress’ Sold for a Record $7.2 Million",
+            "description": "The infamous garment, whose buyer was not disclosed, is now the most expensive dress ever sold at auction.",
+            "source": "The Business of Fashion",
+            "url": "https://www.businessoffashion.com/news/news-analysis/princess-dianas-revenge-dress-sold-for-a-record-58-million/",
+            "collected_at": "2026-12-11T10:34:13.024046+00:00",
+            "category": "Accessories & Products"
+        },
+        {
+            "title": "Belle Brands Appoints Its First CEO",
+            "description": "The beauty platform which owns brands including JVN Hair, Versed and Vegamour named global president Teresa Lo as its first chief executive officer as part of a raft of leadership appointments.",
+            "source": "The Business of Fashion",
+            "url": "https://www.businessoffashion.com/news/beauty/belle-brands-appoints-its-first-ceo/",
+            "collected_at": "2026-12-11T10:34:13.024046+00:00",
+            "category": "Designers & Brands"
+        },
+        {
+            "title": "Paul Smith to Donate Estate to Support British Talent",
+            "description": "The designer will transfer assets to his namesake foundation for the creation of a hub for emerging creatives.",
+            "source": "The Business of Fashion",
+            "url": "https://www.businessoffashion.com/news/luxury/paul-smith-to-donate-estate-to-support-british-talent/",
+            "collected_at": "2026-12-11T10:34:13.024046+00:00",
+            "category": "Designers & Brands"
+        },
+        {
+            "title": "Why Perfumers Are Beauty’s Newest Celebrities",
+            "description": "Rather than shopping by notes or brand, many niche fragrance customers come for a scent’s ‘nose.’ A new reality show spotlighting emerging talent shows the intensity of the competition to make a blockbuster — for perfumers and for brands.",
+            "source": "The Business of Fashion",
+            "url": "https://www.businessoffashion.com/articles/beauty/niche-perfumes-le-nez-puig/",
+            "collected_at": "2026-12-11T10:34:13.024046+00:00",
+            "category": "Designers & Brands"
+        },
+        {
+            "title": "Luxury’s Italian Supply Chain Reckoning Isn’t Over",
+            "description": "Nearly two years after investigations exposed labour abuses in Italy’s luxury supply chain, brands have strengthened oversight and increased audits. But questions around pricing pressure, subcontracting and accountability remain. BoF global markets editor Sarah Kent joins The Debrief to unpack what has changed — and what hasn’t.",
+            "source": "The Business of Fashion",
+            "url": "https://www.businessoffashion.com/podcasts/luxury/luxurys-italian-supply-chain-reckoning-isnt-over/",
+            "collected_at": "2026-12-11T10:34:13.024046+00:00",
+            "category": "Designers & Brands"
+        },
+        {
+            "title": "The Verdict on Luxury Fashion’s Designer Reset",
+            "description": "A year into fashion's biggest wave of creative director changes, BoF's Chief Luxury Correspondent Robert Williams joins Sheena Butler-Young on The Debrief to break down which luxury houses have turned new talent into momentum — and which are still finding their footing.",
+            "source": "The Business of Fashion",
+            "url": "https://www.businessoffashion.com/podcasts/luxury/the-verdict-on-luxury-fashions-designer-reset/",
+            "collected_at": "2026-12-11T10:34:13.024046+00:00",
+            "category": "Designers & Brands"
+        },
+        {
+            "title": "Who’s to Blame for Bad Customer Service?",
+            "description": "After Kelly Clarkson’s viral clash with a Brooklyn boutique, BoF’s Jessica Kwon and Cathaleen Chen join Sheena Butler-Young on The Debrief to unpack why customer service keeps failing shoppers — and who’s actually paying for it.",
+            "source": "The Business of Fashion",
+            "url": "https://www.businessoffashion.com/podcasts/workplace-talent/whos-to-blame-for-bad-customer-service/",
+            "collected_at": "2026-12-11T10:34:13.024046+00:00",
+            "category": "Other"
+        },
+        {
+            "title": "The Generation Fashion Forgot",
+            "description": "As fashion brands remain focused on courting younger consumers, BoF’s Sheena Butler-Young and Diana Pearl unpack why the industry may be overlooking one of its most valuable customer groups: the mature shopper.",
+            "source": "The Business of Fashion",
+            "url": "https://www.businessoffashion.com/podcasts/retail/the-generation-fashion-forgot/",
+            "collected_at": "2026-12-11T10:34:13.024046+00:00",
+            "category": "Designers & Brands"
+        },
+        {
+            "title": "Why Nike Can’t Find Its Next Hit",
+            "description": "A muted comeback for the ‘Royal’ Air Jordan 1 exposes cracks in Nike’s turnaround effort. BoF’s Mike Sykes joins Sheena Butler-Young to unpack why scarcity alone won’t save Jordan brand and what it will take for Elliott Hill’s Nike to feel essential again.",
+            "source": "The Business of Fashion",
+            "url": "https://www.businessoffashion.com/podcasts/sports/why-nike-cant-find-its-next-hit/",
+            "collected_at": "2026-12-11T10:34:13.024046+00:00",
+            "category": "Designers & Brands"
+        },
+        {
+            "title": "How Fashion Sourcers Turned Luxury Scarcity Into Big Business",
+            "description": "BoF senior correspondent Sheena Butler-Young and US editor Diana Pearl unpack how fashion sourcers evolved from informal personal shoppers into a vital — and sometimes contentious — part of the luxury ecosystem.",
+            "source": "The Business of Fashion",
+            "url": "https://www.businessoffashion.com/podcasts/luxury/the-debrief-how-fashion-sourcers-turned-luxury-scarcity-into-big-business/",
+            "collected_at": "2026-12-11T10:34:13.024046+00:00",
+            "category": "Fashion Business"
+        },
+        {
+            "title": "Why Can’t Fashion Pay a Living Wage?",
+            "description": "This week on The Debrief, BoF senior editorial associate Shayeza Walid joins senior correspondent Sheena Butler-Young to examine why fashion's decade-old pledges on living wages remain unfulfilled – and what it would actually take to pay garment workers enough to survive.",
+            "source": "The Business of Fashion",
+            "url": "https://www.businessoffashion.com/podcasts/sustainability/the-debrief-why-cant-fashion-pay-a-living-wage/",
+            "collected_at": "2026-12-11T10:34:13.024046+00:00",
+            "category": "Other"
+        },
+        {
+            "title": "US Makers of THC-Infused Hemp Drinks Fight and Suffer as Federal Ban Looms",
+            "description": "Cannabis drink brands have seen wholesaler orders drop to zero, moved warehousing to new states and halted production as they battle to avert a federal ban on their products just days before it comes into force, executives said.",
+            "source": "The Business of Fashion",
+            "url": "https://www.businessoffashion.com/articles/beauty/thc-hemp-cannabis-drinks-us-ban-looms/",
+            "collected_at": "2026-12-11T10:34:13.024046+00:00",
+            "category": "Designers & Brands"
+        },
+        {
+            "title": "What Stitch Fix Has Learned About Serving Shoppers on GLP-1s",
+            "description": "Chief executive Matt Baer thinks the online styling service has an edge in serving the growing number of consumers seeking guidance on what to wear as their bodies change with increased use of weight-loss medications.",
+            "source": "The Business of Fashion",
+            "url": "https://www.businessoffashion.com/articles/retail/the-state-of-fashion-2027-report-stitch-fix-interview-matt-baer/",
+            "collected_at": "2026-12-11T10:34:13.024046+00:00",
+            "category": "Other"
+        },
+        {
+            "title": "GLP-1s Are Set to Go Mainstream. Is Fashion Ready?",
+            "description": "Oral formats and falling prices will drive a surge in the use of weight-loss medications, creating opportunities for brands as shoppers shake up their wardrobes as their style confidence grows.",
+            "source": "The Business of Fashion",
+            "url": "https://www.businessoffashion.com/articles/retail/the-state-of-fashion-2027-report-glp-1-weight-loss-medication-fashion/",
+            "collected_at": "2026-12-11T10:34:13.024046+00:00",
+            "category": "Fashion Trends"
+        },
+        {
+            "title": "How Majid Al Futtaim Builds Luxury Destinations That Withstand Disruption",
+            "description": "At BoF VOICES 2026, The Business of Fashion’s Annabel Bolton sat down with Majid Al Futtaim’s Khalifa Bin Braik and Alfie Gibbs to discuss how the Middle Eastern developer runs luxury destinations that can endure crises.",
+            "source": "The Business of Fashion",
+            "url": "https://www.businessoffashion.com/articles/retail/how-majid-al-futtaim-builds-resilient-luxury-destinations-khalifa-bin-braik-bof-voices/",
+            "collected_at": "2026-12-11T10:34:13.024046+00:00",
+            "category": "Fashion Business"
+        },
+        {
+            "title": "Kai Cenat Inks Multiyear Deal With Amazon",
+            "description": "The streamer and founder of the Vivet fashion label will partner with Amazon on his daily livestreams and also produce original series, specials and tentpole events.",
+            "source": "The Business of Fashion",
+            "url": "https://www.businessoffashion.com/news/marketing-pr/kai-cenat-amazon-deal/",
+            "collected_at": "2026-12-11T10:34:13.024046+00:00",
+            "category": "Designers & Brands"
+        },
+        {
+            "title": "Lululemon Cuts Annual Revenue Forecast, Plans to Exit Footwear Business",
+            "description": "The company’s decision to phase out its footwear business marks ​one of CEO Heidi O’Neill’s first big product shifts since taking the helm in September.",
+            "source": "The Business of Fashion",
+            "url": "https://www.businessoffashion.com/news/sports/lululemon-cuts-annual-revenue-forecast-plans-to-exit-footwear-business/",
+            "collected_at": "2026-12-11T10:34:13.024046+00:00",
+            "category": "Fashion Business"
+        },
+        {
+            "title": "Report: Lululemon to Exit Footwear in New CEO’s First Major Shift",
+            "description": "The company is laying off all workers connected to the business.",
+            "source": "The Business of Fashion",
+            "url": "https://www.businessoffashion.com/news/sports/report-lululemon-to-exit-footwear-in-new-ceos-first-major-shift/",
+            "collected_at": "2026-12-11T10:34:13.024046+00:00",
+            "category": "Fashion Business"
+        },
+        {
+            "title": "Why Sportswear Brands Are Piling Into the US",
+            "description": "",
+            "source": "The Business of Fashion",
+            "url": "https://www.businessoffashion.com/briefings/sports/why-sportswear-brands-are-piling-into-the-us/",
+            "collected_at": "2026-12-11T10:34:13.024046+00:00",
+            "category": "Designers & Brands"
+        },
+        {
+            "title": "Rewiring Business in the Age of AI",
+            "description": "At BoF VOICES 2026, Aily Labs founder Bianca Anghelina joined BoF’s head of client strategy Alice Gividen to discuss what distinguishes businesses achieving tangible results with AI from those still in the experimental phase.",
+            "source": "The Business of Fashion",
+            "url": "https://www.businessoffashion.com/articles/artificial-intelligence/ai-roi-decision-making-aily-labs/",
+            "collected_at": "2026-12-11T10:34:13.024046+00:00",
+            "category": "Fashion Business"
+        },
+        {
+            "title": "The Rise and Fall of Luxury Weed’s Breakthrough Brand",
+            "description": "Once a trailblazer in luxury cannabis, Dosist’s rise and fall offers a cautionary tale about the risks of premium positioning in a volatile market.",
+            "source": "The Business of Fashion",
+            "url": "https://www.businessoffashion.com/articles/beauty/dosist-weed-wellness-cannabis-breakthrough/",
+            "collected_at": "2026-12-11T10:34:13.024046+00:00",
+            "category": "Designers & Brands"
+        },
+        {
+            "title": "Bangladesh Garment Workers Fired or Suspended After Wage Protests",
+            "description": "Nearly 2,500 garment workers at as many as 25 factories in Bangladesh have been fired or suspended for joining protests last month demanding higher wages, according to union leader.",
+            "source": "The Business of Fashion",
+            "url": "https://www.businessoffashion.com/news/global-markets/bangladesh-garment-workers-fired-or-suspended-after-wage-protests/",
+            "collected_at": "2026-12-11T10:34:13.024046+00:00",
+            "category": "Other"
+        },
+        {
+            "title": "Opinion: Rolex Is Losing Gen Z. This Forgotten Watch Could Help",
+            "description": "New, smaller gold Rolexes have been well received, so expanding even further into teensy grandma watches would be a smart move, writes Bloomberg’s Andrea Felsted.",
+            "source": "The Business of Fashion",
+            "url": "https://www.businessoffashion.com/opinions/luxury/opinion-rolex-is-losing-gen-z-this-forgotten-watch-could-help/",
+            "collected_at": "2026-12-11T10:34:13.024046+00:00",
+            "category": "Other"
+        },
+        {
+            "title": "UK’s Sweeping Social Media Ban for Under-16s to Begin May 2027",
+            "description": "The ban will affect platforms including Instagram and TikTok with features such as limitless scrolling and addictive algorithms.",
+            "source": "The Business of Fashion",
+            "url": "https://www.businessoffashion.com/news/marketing-pr/uks-sweeping-social-media-ban-for-under-16s-to-begin-may-2027/",
+            "collected_at": "2026-12-11T10:34:13.024046+00:00",
+            "category": "Other"
+        },
+        {
+            "title": "Why Kering Bought a Minority Stake in Willy Chavarria",
+            "description": "The French luxury conglomerate is making a selective bet on the New York designer’s cultural heat and devoted following, while giving Willy Chavarria the operational muscle to scale globally without ceding control.",
+            "source": "The Business of Fashion",
+            "url": "https://www.businessoffashion.com/news/luxury/why-kering-bought-minority-stake-willy-chavarria/",
+            "collected_at": "2026-12-11T10:34:13.024046+00:00",
+            "category": "Designers & Brands"
+        },
+        {
+            "title": "Hermès to Stage Next ‘Second Chapter’ Show in London in June",
+            "description": "The French leather goods powerhouse is doubling down on the British capital, a key showcase for brands targeting high-spenders from around the world, following the opening of its Bond Street megastore last summer.",
+            "source": "The Business of Fashion",
+            "url": "https://www.businessoffashion.com/news/luxury/hermes-to-stage-next-second-act-show-in-london-in-june/",
+            "collected_at": "2026-12-11T10:34:13.024046+00:00",
+            "category": "Designers & Brands"
+        },
+        {
+            "title": "Fashion Is Finally Courting China’s Overlooked Sports Stars",
+            "description": "From Louis Vuitton to Maison Margiela, global brands are starting to sign table tennis and badminton champions who lack visibility in the West but command huge followings in China.",
+            "source": "The Business of Fashion",
+            "url": "https://www.businessoffashion.com/articles/global-markets/chinas-table-tennis-and-badminton-stars-are-beginning-to-win-over-fashion/",
+            "collected_at": "2026-12-11T10:34:13.024046+00:00",
+            "category": "Designers & Brands"
+        },
+        {
+            "title": "Can Fashion Shed Its Reputation as a Stock-Market Loser?",
+            "description": "Over the past three years, fashion stocks have lagged as the broader market has climbed. In 2027, brands must show investors, above all, that they have a clear value proposition.",
+            "source": "The Business of Fashion",
+            "url": "https://www.businessoffashion.com/articles/retail/the-state-of-fashion-2027-report-fashion-stocks-shareholder-returns/",
+            "collected_at": "2026-12-11T10:34:13.024046+00:00",
+            "category": "Designers & Brands"
+        },
+        {
+            "title": "Kitsch Acquired by Japanese Conglomerate Marubeni",
+            "description": "The indie hair and accessory business, founded by Cassandra Morales Thurswell in 2010, will become the anchor of a new beauty platform for the company.",
+            "source": "The Business of Fashion",
+            "url": "https://www.businessoffashion.com/articles/beauty/kitsch-acquired-marubeni/",
+            "collected_at": "2026-12-11T10:34:13.024046+00:00",
+            "category": "Accessories & Products"
+        },
+        {
+            "title": "Report: Revlon Seeks Deal to Refinance $1.5 Billion Loan at Hefty Cost",
+            "description": "The owner of brands like Elizabeth Arden and Almay has navigated a rocky stretch over the past few years, including a restructuring that saw it emerge from bankruptcy under the ownership of its lenders in 2023.",
+            "source": "The Business of Fashion",
+            "url": "https://www.businessoffashion.com/news/beauty/report-revlon-seeks-deal-to-refinance-15-billion-loan-at-hefty-cost/",
+            "collected_at": "2026-12-11T10:34:13.024046+00:00",
+            "category": "Designers & Brands"
+        },
+        {
+            "title": "Can Jonathan Anderson Square Concept and Commerce at Dior?",
+            "description": "Anderson’s recent Dublin show, his ninth for Dior, offered an assured, comprehensive expression of his vision for the house. As sales turn a corner, upcoming quarters will show whether Dior can keep building momentum around the designer’s aesthetic.",
+            "source": "The Business of Fashion",
+            "url": "https://www.businessoffashion.com/briefings/luxury/can-jonathan-anderson-square-concept-and-commerce-at-dior/",
+            "collected_at": "2026-12-11T10:34:13.024046+00:00",
+            "category": "Fashion Trends"
+        },
+        {
+            "title": "How To Win on TikTok Shop and Beyond",
+            "description": "E-commerce has made global consumerism faster and cheaper. But there are trapdoors — fast-growing channels like TikTok, Douyin and Amazon are hugely competitive, with profit and reach seemingly opposed. This case study will explain how to craft a responsive, future-proof plan to ensure success on digital platforms, without risking brand equity.",
+            "source": "The Business of Fashion",
+            "url": "https://www.businessoffashion.com/case-studies/beauty/how-to-win-on-tiktok-shop-and-beyond/",
+            "collected_at": "2026-12-11T10:34:13.024046+00:00",
+            "category": "Designers & Brands"
+        },
+        {
+            "title": "Banned Chinese Cotton Found at US Drugstore Swabs, Tests Show",
+            "description": "Cotton buds at some Duane Reade, Dollar Tree and Dollar General stores contain cotton grown in Xinjiang, where US officials say China abuses Uighurs.",
+            "source": "The Business of Fashion",
+            "url": "https://www.businessoffashion.com/news/beauty/banned-chinese-cotton-found-at-us-drugstore-swabs-tests-show/",
+            "collected_at": "2026-12-11T10:34:13.024046+00:00",
+            "category": "Other"
+        },
+        {
+            "title": "BoF VOICES 2026 Global Livestream",
+            "description": "Tune into The Business of Fashion’s annual gathering for big thinkers from Dec. 1-3 for fresh perspectives on the fashion system, technology and innovation, global culture and creativity, the wider world and more.",
+            "source": "The Business of Fashion",
+            "url": "https://www.businessoffashion.com/events/news-analysis/bof-voices-2026-global-livestream/",
+            "collected_at": "2026-12-11T10:34:13.024046+00:00",
+            "category": "Fashion Business"
+        },
+        {
+            "title": "The Executive Briefing: A Playbook for Measuring Marketing’s Impact; Peak Louis Vuitton; Zara’s Brand Makeover",
+            "description": "Fashion rethinks which marketing metrics matter most, the contemporary market booms and the world’s biggest luxury brand plots its future.",
+            "source": "The Business of Fashion",
+            "url": "https://www.businessoffashion.com/articles/executive-briefings/the-executive-briefing-a-playbook-for-measuring-marketings-impact-peak-louis-vuitton-zaras-brand-makeover/",
+            "collected_at": "2026-12-11T10:34:13.024046+00:00",
+            "category": "Designers & Brands"
+        },
+        {
+            "title": "Eli Lilly’s New Obesity Shot Outperformed Blockbuster Zepbound",
+            "description": "The pharmaceutical giant’s experimental obesity drug helped patients lose more weight than its blockbuster shot Zepbound in a head-to-head study, raising the bar for what the next generation of weight-loss medicines can achieve.",
+            "source": "The Business of Fashion",
+            "url": "https://www.businessoffashion.com/news/beauty/eli-lillys-new-obesity-shot-outperformed-blockbuster-zepbound/",
+            "collected_at": "2026-12-11T10:34:13.024046+00:00",
+            "category": "Other"
+        },
+        {
+            "title": "Sukoshi Files for Bankruptcy Protection in the US and Canada",
+            "description": "The Asian beauty retailer will close stores and halt expansion plans to stabilise the company, with chief executive Linda Dang saying its cost structure ‘got ahead’ of the business.",
+            "source": "The Business of Fashion",
+            "url": "https://www.businessoffashion.com/news/beauty/sukoshi-bankrupcty-filings/",
+            "collected_at": "2026-12-11T10:34:13.024046+00:00",
+            "category": "Fashion Business"
+        },
+        {
+            "title": "Report: Authentic Brands Lines Up Banks for New York IPO",
+            "description": "The brand management group is eyeing an IPO that could value it at around $25 billion ​to $30 billion, Sky News reported.",
+            "source": "The Business of Fashion",
+            "url": "https://www.businessoffashion.com/news/retail/report-authentic-brands-lines-up-banks-for-new-york-ipo/",
+            "collected_at": "2026-12-11T10:34:13.024046+00:00",
+            "category": "Designers & Brands"
+        },
+        {
+            "title": "Inditex CEO Reveals Its Strategy for Winning in the US",
+            "description": "Óscar García Maceiras believes the Spanish giant has the right formula to grow Zara and its other labels in the ultra-competitive market. He spoke about Inditex's success, attracting luxury consumers and John Galliano’s Zara collaboration.",
+            "source": "The Business of Fashion",
+            "url": "https://www.businessoffashion.com/articles/retail/the-state-of-fashion-2027-report-inditex-interview-oscar-garcia-maceiras/",
+            "collected_at": "2026-12-11T10:34:13.024046+00:00",
+            "category": "Fashion Business"
+        },
+        {
+            "title": "Strategies for Riding US Growth in 2027",
+            "description": "American consumers are powering global fashion sales, but winning in such a vast and varied market will require a considered approach to business model and geography.",
+            "source": "The Business of Fashion",
+            "url": "https://www.businessoffashion.com/articles/retail/the-state-of-fashion-2027-report-us-america-market/",
+            "collected_at": "2026-12-11T10:34:13.024046+00:00",
+            "category": "Fashion Business"
+        },
+        {
+            "title": "Lululemon Faces Quarterly Test as New CEO Seeks to Revive Sales",
+            "description": "Recently hired chief executive Heidi O’Neill will offer the latest on efforts to regain ground lost to newer competitors as the athleticwear maker heads for its first annual revenue decline.",
+            "source": "The Business of Fashion",
+            "url": "https://www.businessoffashion.com/briefings/retail/lululemon-faces-quarterly-test-as-new-ceo-seeks-to-revive-sales/",
+            "collected_at": "2026-12-11T10:34:13.024046+00:00",
+            "category": "Fashion Business"
+        },
+        {
+            "title": "Winning Formulas for Fashion’s Changing Landscape",
+            "description": "At VOICES 2026, Joanne Crevoiserat, Angelica Cheung, Michelle Gass and others weighed in on what it takes to win over shoppers in a shifting environment.",
+            "source": "The Business of Fashion",
+            "url": "https://www.businessoffashion.com/articles/news-analysis/winning-formulas-for-fashions-changing-landscape/",
+            "collected_at": "2026-12-11T10:34:13.024046+00:00",
+            "category": "Other"
+        },
+        {
+            "title": "The Must-Watch Talks From BoF VOICES 2026",
+            "description": "Explore the standout moments from The Business of Fashion’s 11th annual gathering for big thinkers, featuring Dario Vitale, Lena Waithe, Luca de Meo, Mary Robinson and more.",
+            "source": "The Business of Fashion",
+            "url": "https://www.businessoffashion.com/briefings/news-analysis/the-must-watch-talks-from-bof-voices-2026/",
+            "collected_at": "2026-12-11T10:34:13.024046+00:00",
+            "category": "Fashion Business"
+        },
+        {
+            "title": "Paul Smith on Why He’s Giving It All Away",
+            "description": "The British designer tells Imran Amed why he’s pledging his entire fortune to teaching young creatives the business lessons he lacked at 21 and how an industry fixated on getting bigger has ‘blown it.’",
+            "source": "The Business of Fashion",
+            "url": "https://www.businessoffashion.com/podcasts/luxury/paul-smith-on-why-hes-giving-it-all-away/",
+            "collected_at": "2026-12-11T10:34:13.024046+00:00",
+            "category": "Fashion Business"
+        },
+        {
+            "title": "Can Virality Create a Sportswear Empire?",
+            "description": "Streaming sensation IShowSpeed debuted his new sportswear brand, Balun, this week, a move that could prove disruptive, writes Mike Sykes.",
+            "source": "The Business of Fashion",
+            "url": "https://www.businessoffashion.com/briefings/sports/can-virality-create-a-sportswear-empire/",
+            "collected_at": "2026-12-11T10:34:13.024046+00:00",
+            "category": "Designers & Brands"
+        },
+        {
+            "title": "BoF VOICES 2026 Global Livestream Full Agenda",
+            "description": "Join us on the global livestream to experience a transformative programme of provocative talks and unforgettable learning moments.",
+            "source": "The Business of Fashion",
+            "url": "https://www.businessoffashion.com/events/news-analysis/bof-voices-2026-full-agenda/",
+            "collected_at": "2026-12-11T10:34:13.024046+00:00",
+            "category": "Other"
+        },
+        {
+            "title": "Zara Owner Inditex Reports Strong Start to Peak Trading Season",
+            "description": "The Spanish giant withstood ⁠the pressures of resurgent inflation and cautious consumers, delivering a stronger-than-expected start to its fourth quarter.",
+            "source": "The Business of Fashion",
+            "url": "https://www.businessoffashion.com/news/retail/zara-owner-inditex-reports-strong-start-to-peak-trading-season/",
+            "collected_at": "2026-12-11T10:34:13.024046+00:00",
+            "category": "Fashion Trends"
+        },
+        {
+            "title": "Five Top CEOs Will Take the Stage at BoF VOICES 2026",
+            "description": "In five separate, in-depth conversations, Kering’s Luca de Meo, LVMH’s Sidney Toledano, Levi’s Michelle Gass, Tapestry’s Joanne Crevoiserat and Saks Global’s Geoffroy van Raemdonck will share their strategies at BoF’s annual gathering for big thinkers, from Dec. 1-4, 2026 in Oxfordshire, UK.",
+            "source": "The Business of Fashion",
+            "url": "https://www.businessoffashion.com/events/news-analysis/bof-voices-2026-first-speakers-announced/",
+            "collected_at": "2026-12-11T10:34:13.024046+00:00",
+            "category": "Fashion Business"
+        },
+        {
+            "title": "Mary Robinson, Dario Vitale, Willy Chavarria and Angelica Cheung to Speak at BoF VOICES 2026",
+            "description": "They join previously announced speakers including Kering’s Luca de Meo, LVMH’s Sidney Toledano, Levi’s Michelle Gass, Tapestry’s Joanne Crevoiserat and Exemplar Luxury Group’s Geoffroy van Raemdonck at BoF’s annual gathering for big thinkers, taking place Dec. 1-4 in Oxfordshire, UK.",
+            "source": "The Business of Fashion",
+            "url": "https://www.businessoffashion.com/events/news-analysis/bof-voices-2026-speakers-mary-robinson-dario-vitale/",
+            "collected_at": "2026-12-11T10:34:13.024046+00:00",
+            "category": "Other"
+        },
+        {
+            "title": "Artistry, AI and the Future of Luxury: New Speakers Join BoF VOICES 2026",
+            "description": "Lesley Lokko, Andrew Zuckerman and Frederik Bille Brahe join previously announced speakers including former President of Ireland Mary Robinson, Kering’s Luca de Meo and creative director Dario Vitale at BoF’s annual gathering for big thinkers, taking place Dec. 1–4 in Oxfordshire, UK.",
+            "source": "The Business of Fashion",
+            "url": "https://www.businessoffashion.com/events/news-analysis/bof-voices-2026-speakers-lesley-lokko-andrew-zuckerman/",
+            "collected_at": "2026-12-11T10:34:13.024046+00:00",
+            "category": "Designers & Brands"
+        },
+        {
+            "title": "Why I’m Excited About BoF VOICES 2026",
+            "description": "Less than a month to go, and only a limited number of places remain for BoF’s annual gathering for big thinkers.",
+            "source": "The Business of Fashion",
+            "url": "https://www.businessoffashion.com/events/news-analysis/why-im-excited-about-bof-voices-2026/",
+            "collected_at": "2026-12-11T10:34:13.024046+00:00",
+            "category": "Other"
+        },
+        {
+            "title": "Sir Paul Smith, Lena Waithe, Debbie Millman, Carlos Nazario and More Join the BoF VOICES 2026 Line-Up",
+            "description": "Our latest confirmed speakers for BoF’s annual gathering for big thinkers, taking place Dec. 1–4 in Oxfordshire, UK, will share valuable perspectives from fashion and the wider world.",
+            "source": "The Business of Fashion",
+            "url": "https://www.businessoffashion.com/events/news-analysis/bof-voices-2026-speakers-sir-paul-smith-lena-waithe/",
+            "collected_at": "2026-12-11T10:34:13.024046+00:00",
+            "category": "Other"
+        },
+        {
+            "title": "Fashion in an Age of Disorder",
+            "description": "At BoF VOICES 2026, Mary Robinson, Tenzin Seldon, Sidney Toledano and more discussed the disruptive forces reshaping the world order.",
+            "source": "The Business of Fashion",
+            "url": "https://www.businessoffashion.com/articles/news-analysis/bof-voices-2026-fashion-in-an-age-of-disorder/",
+            "collected_at": "2026-12-11T10:34:13.024046+00:00",
+            "category": "Other"
+        },
+        {
+            "title": "Can AI Give Fashion’s Workers ‘Superpowers’?",
+            "description": "At BoF VOICES 2026, Geoffroy van Raemdonck, Sougwen Chung, Titouan Bernicot and more spoke about the ways AI and technology can supercharge human abilities in service of people and even the planet.",
+            "source": "The Business of Fashion",
+            "url": "https://www.businessoffashion.com/articles/news-analysis/can-ai-give-fashions-workers-superpowers/",
+            "collected_at": "2026-12-11T10:34:13.024046+00:00",
+            "category": "Other"
+        },
+        {
+            "title": "Challenging the Conventions of Creativity",
+            "description": "At BoF VOICES 2026, Lena Waithe, Francesco Risso and more shared their own approaches to creation and how fashion can better harness its creative power.",
+            "source": "The Business of Fashion",
+            "url": "https://www.businessoffashion.com/articles/news-analysis/challenging-the-conventions-of-creativity/",
+            "collected_at": "2026-12-11T10:34:13.024046+00:00",
+            "category": "Other"
+        },
+        {
+            "title": "Lessons in Living Well",
+            "description": "At BoF VOICES 2026 Kering CEO Luca de Meo, designer Paul Smith and paralympic athlete Lauren Rowles shared their learnings on how to navigate a disordered world.",
+            "source": "The Business of Fashion",
+            "url": "https://www.businessoffashion.com/articles/news-analysis/lessons-in-living-well/",
+            "collected_at": "2026-12-11T10:34:13.024046+00:00",
+            "category": "Designers & Brands"
+        },
+        {
+            "title": "Zara’s Ortega Now Richer Than Arnault on Luxury Slump",
+            "description": "Amancio Ortega, co-founder of Zara, has become wealthier than LVMH chief Bernard Arnault, reflecting the allure of more affordable fashion as the luxury sector suffers.",
+            "source": "The Business of Fashion",
+            "url": "https://www.businessoffashion.com/news/retail/zara-founder-ortega-becomes-richer-than-arnault-on-luxury-slump/",
+            "collected_at": "2026-12-11T10:34:13.024046+00:00",
+            "category": "Other"
+        },
+        {
+            "title": "Inside Kering’s Designer Reset",
+            "description": "'Creativity is not something that belongs only to the designer,’ Kering CEO Luca de Meo said at BoF VOICES 2026. The veteran car executive is rethinking how the group’s fashion brands work with designers as he overhauls its creative director ranks.",
+            "source": "The Business of Fashion",
+            "url": "https://www.businessoffashion.com/articles/luxury/inside-kerings-designer-reset/",
+            "collected_at": "2026-12-11T10:34:13.024046+00:00",
+            "category": "Designers & Brands"
+        },
+        {
+            "title": "Ulta Beauty Raises 2026 Outlook, Partners With NFL",
+            "description": "The US beauty retailer increased its full-year projection, having beaten Wall Street estimates for the quarter.",
+            "source": "The Business of Fashion",
+            "url": "https://www.businessoffashion.com/news/beauty/ulta-beauty-raises-2026-outlook-partners-with-nfl/",
+            "collected_at": "2026-12-11T10:34:13.024046+00:00",
+            "category": "Fashion Business"
+        },
+        {
+            "title": "What Beauty Can Learn From Fashion",
+            "description": "This week, Priya Rao offers a dispatch from BoF VOICES.",
+            "source": "The Business of Fashion",
+            "url": "https://www.businessoffashion.com/articles/beauty/what-beauty-can-learn-from-fashion/",
+            "collected_at": "2026-12-11T10:34:13.024046+00:00",
+            "category": "Other"
+        },
+        {
+            "title": "Vinted in Talks to Fundraise at €16 Billion Value",
+            "description": "The online marketplace for secondhand clothing is looking to raise equity funding that would value it at $17.3 billion, a figure subject to change.",
+            "source": "The Business of Fashion",
+            "url": "https://www.businessoffashion.com/news/retail/vinted-in-talks-to-fundraise-at-16-billion-value/",
+            "collected_at": "2026-12-11T10:34:13.024046+00:00",
+            "category": "Fashion Business"
+        },
+        {
+            "title": "American Eagle’s Denim Weakness Clouds Holiday Forecast",
+            "description": "The company’s shares slid 10 percent Wednesday after it missed third-quarter sales expectations.",
+            "source": "The Business of Fashion",
+            "url": "https://www.businessoffashion.com/news/retail/american-eagles-denim-weakness-clouds-holiday-forecast/",
+            "collected_at": "2026-12-11T10:34:13.024046+00:00",
+            "category": "Accessories & Products"
+        },
+        {
+            "title": "Victoria’s Secret Shuts Down Plus-Size Brand Adore Me",
+            "description": "The lingerie maker's shares also plunged on its first earnings miss in years.",
+            "source": "The Business of Fashion",
+            "url": "https://www.businessoffashion.com/news/retail/victorias-secret-shuts-down-plus-size-brand-adore-me/",
+            "collected_at": "2026-12-11T10:34:13.024046+00:00",
+            "category": "Designers & Brands"
+        },
+        {
+            "title": "Beauty Bets Hyrox Will Do What Other Sports Can’t",
+            "description": "Cosmetics makers are banking on the endurance sport craze to promote their products, but not all brands are positioned to win.",
+            "source": "The Business of Fashion",
+            "url": "https://www.businessoffashion.com/articles/beauty/beauty-bets-hyrox-will-do-what-other-sports-cant/",
+            "collected_at": "2026-12-11T10:34:13.024046+00:00",
+            "category": "Designers & Brands"
+        },
+        {
+            "title": "Hershey to Buy Built Protein Bars for $2.8 Billion",
+            "description": "The confectionary group has agreed buy protein-bar maker Built Brands for $2.8 billion in cash, expanding its offerings for consumers increasingly seeking more of the nutrient.",
+            "source": "The Business of Fashion",
+            "url": "https://www.businessoffashion.com/news/beauty/hershey-to-buy-built-protein-bars-for-28-billion/",
+            "collected_at": "2026-12-11T10:34:13.024046+00:00",
+            "category": "Designers & Brands"
+        },
+        {
+            "title": "Levi’s CEO Confirms Saint Laurent Denim Collaboration",
+            "description": "The styles will be sold exclusively in 50 Saint Laurent stores, said Levi’s chief executive Michelle Gass, debuting the jeans on stage at BoF VOICES 2026 after several weeks of online speculation.",
+            "source": "The Business of Fashion",
+            "url": "https://www.businessoffashion.com/articles/luxury/levis-ceo-confirms-saint-laurent-denim-collaboration/",
+            "collected_at": "2026-12-11T10:34:13.024046+00:00",
+            "category": "Fashion Trends"
+        },
+        {
+            "title": "Dario Vitale at Armani: A Fashion ‘Pope’ in the Making?",
+            "description": "Ever-questioning yet self-assured, Vitale is taking his time to reimagine Armani’s world after bursting into fashion’s spotlight during a short-lived tenure at Versace.",
+            "source": "The Business of Fashion",
+            "url": "https://www.businessoffashion.com/articles/luxury/dario-vitale-sets-first-emporio-armani-show-for-september-2027/",
+            "collected_at": "2026-12-11T10:34:13.024046+00:00",
+            "category": "Other"
+        },
+        {
+            "title": "Sidney Toledano on What Makes a Good Fashion CEO",
+            "description": "At BoF Voices 2026, the veteran LVMH executive shared lessons on investing in products, people and ideas from his career leading Christian Dior and LVMH Fashion Group.",
+            "source": "The Business of Fashion",
+            "url": "https://www.businessoffashion.com/articles/luxury/sidney-toledano-on-what-makes-a-good-fashion-ceo/",
+            "collected_at": "2026-12-11T10:34:13.024046+00:00",
+            "category": "Fashion Business"
+        },
+        {
+            "title": "Walmart Names Former BlackRock Director as CEO of Flipkart",
+            "description": "The retailer appointed Rohit Bhagat to lead Flipkart as it seeks to exert more control on its loss-making Indian e-commerce unit.",
+            "source": "The Business of Fashion",
+            "url": "https://www.businessoffashion.com/news/retail/walmart-names-former-blackrock-director-as-ceo-of-flipkart/",
+            "collected_at": "2026-12-11T10:34:13.024046+00:00",
+            "category": "Fashion Business"
+        },
+        {
+            "title": "Chanel’s Golden Boy Goes Baroque in Rome",
+            "description": "‘I wanted to get out of my comfort zone and do something more extravagant,’ said designer Matthieu Blazy, taking cues from Gabrielle Chanel’s own Roman sojourn. But did he forget her rule to ‘take one thing off’?",
+            "source": "The Business of Fashion",
+            "url": "https://www.businessoffashion.com/reviews/fashion-week/chanels-golden-boy-goes-baroque-in-rome/",
+            "collected_at": "2026-12-11T10:34:13.024046+00:00",
+            "category": "Designers & Brands"
+        },
+        {
+            "title": "How Brands Can Evolve Without Losing Their Heritage",
+            "description": "Tapestry’s Joanne Crevoiserat and Levi’s chief executive Michelle Gass both spoke about their respective reinventions of their decades-old brands on stage at BoF VOICES 2026.",
+            "source": "The Business of Fashion",
+            "url": "https://www.businessoffashion.com/articles/luxury/how-brands-can-evolve-without-losing-their-heritage/",
+            "collected_at": "2026-12-11T10:34:13.024046+00:00",
+            "category": "Designers & Brands"
+        },
+        {
+            "title": "Kering Flags Soft Luxury Sector on China Woes, French Riots",
+            "description": "‘Demand for luxury has softened again,’ CEO Luca de Meo said at a presentation for the group’s jewellery business, outlining plans to double jewellery sales by 2030.",
+            "source": "The Business of Fashion",
+            "url": "https://www.businessoffashion.com/news/luxury/kering-flags-soft-luxury-sector-on-china-woes-french-riots/",
+            "collected_at": "2026-12-11T10:34:13.024046+00:00",
+            "category": "Fashion Business"
+        },
+        {
+            "title": "Can Slow and Steady Win the Race for Macy’s?",
+            "description": "Nearly three years into his turnaround plan, chief executive Tony Spring believes better merchandising and store experiences will drive growth, even as questions linger about Macy’s ability to reclaim its fashion relevance.",
+            "source": "The Business of Fashion",
+            "url": "https://www.businessoffashion.com/articles/retail/macys-earnings-stock-price/",
+            "collected_at": "2026-12-11T10:34:13.024046+00:00",
+            "category": "Other"
+        },
+        {
+            "title": "How RoC Skincare Is Making Skin Longevity More Accessible",
+            "description": "The 69-year-old French-born beauty brand is challenging conventional narratives around ageing, championing long-term skin health through clinically backed innovation at accessible prices. BoF speaks to chief executive Fernando Acosta about the strategy behind its approach.",
+            "source": "The Business of Fashion",
+            "url": "https://www.businessoffashion.com/articles/beauty/how-roc-skincare-is-bringing-skin-longevity-more-accessible/",
+            "collected_at": "2026-12-11T10:34:13.024046+00:00",
+            "category": "Designers & Brands"
+        },
+        {
+            "title": "The New Wave of Australian Fashion Brands Betting on the US",
+            "description": "While brands like Zimmermann and Rebecca Vallance paved the way in the 2010s, a new guard of labels from down under have become some of American wholesalers’ top sellers, thanks to smart social selling skills and a crowd-pleasing aesthetic for less.",
+            "source": "The Business of Fashion",
+            "url": "https://www.businessoffashion.com/articles/global-markets/new-wave-of-australian-brands-betting-on-us/",
+            "collected_at": "2026-12-11T10:34:13.024046+00:00",
+            "category": "Designers & Brands"
+        },
+        {
+            "title": "Models.com Launches First-Ever Fashion Awards",
+            "description": "The industry website, known for its Model of the Year honours, has announced nine new award categories to highlight creatives across fashion industry disciplines.",
+            "source": "The Business of Fashion",
+            "url": "https://www.businessoffashion.com/news/media/modelscom-launches-first-fashion-awards/",
+            "collected_at": "2026-12-11T10:34:13.024046+00:00",
+            "category": "Fashion Business"
+        },
+        {
+            "title": "Are Viral Beauty Machines Worth the Cost?",
+            "description": "Medical device companies are working to give machines like XERF and Morpheus8 Botox-size brand recognition.",
+            "source": "The Business of Fashion",
+            "url": "https://www.businessoffashion.com/articles/beauty/are-viral-beauty-machines-worth-the-cost/",
+            "collected_at": "2026-12-11T10:34:13.024046+00:00",
+            "category": "Designers & Brands"
+        },
+        {
+            "title": "Premium Haircare Brand Jupiter Names CEO",
+            "description": "Former Supergoop! and Herbivore Botanicals executive, Britany LeBlanc, has been appointed at the scalp-focused line.",
+            "source": "The Business of Fashion",
+            "url": "https://www.businessoffashion.com/news/beauty/jupiter-haircare-ceo-britany-leblanc-target-ulta/",
+            "collected_at": "2026-12-11T10:34:13.024046+00:00",
+            "category": "Designers & Brands"
+        },
+        {
+            "title": "Armani Must Remain Independent, L’Oréal CFO Says",
+            "description": "Italian fashion house Armani must remain independent, even as it seeks outside investment, L’Oréal finance ​chief Christophe Babule said on Tuesday.",
+            "source": "The Business of Fashion",
+            "url": "https://www.businessoffashion.com/news/beauty/armani-independence-loreal-cfo/",
+            "collected_at": "2026-12-11T10:34:13.024046+00:00",
+            "category": "Designers & Brands"
+        },
+        {
+            "title": "L’Oréal Not Interested in Taking Over All of Galderma",
+            "description": "French cosmetics group L’Oréal is not interested in taking ​full ownership of Galderma, finance chief Christophe Babule ​said on Tuesday.",
+            "source": "The Business of Fashion",
+            "url": "https://www.businessoffashion.com/news/beauty/loreal-not-buying-galderma-outright/",
+            "collected_at": "2026-12-11T10:34:13.024046+00:00",
+            "category": "Other"
+        }
+    ]
+}

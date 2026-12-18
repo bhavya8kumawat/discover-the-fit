@@ -1,0 +1,66 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-ivory text-cocoa font-sans antialiased;
+  }
+  ::selection {
+    @apply bg-rose text-white;
+  }
+}
+
+@layer utilities {
+  /* Editorial masonry via CSS columns */
+  .masonry {
+    column-gap: 1.25rem;
+    columns: 1;
+  }
+  @media (min-width: 640px) {
+    .masonry {
+      columns: 2;
+      column-gap: 1.5rem;
+    }
+  }
+  @media (min-width: 1024px) {
+    .masonry {
+      columns: 3;
+    }
+  }
+  @media (min-width: 1440px) {
+    .masonry {
+      columns: 4;
+    }
+  }
+  .masonry > * {
+    break-inside: avoid;
+    margin-bottom: 1.5rem;
+  }
+
+  .scrollbar-none {
+    scrollbar-width: none;
+  }
+
+  .scrollbar-none::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-marquee {
+    animation: none !important;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
